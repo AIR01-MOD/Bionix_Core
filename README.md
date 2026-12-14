@@ -1,10 +1,10 @@
 # BioniXe Core
 
-Mod RimWorld 1.7 par Air01 : des implants bioniques personnalisables avec des modules améliorables, une gestion de l'énergie et le Nichrome.
+RimWorld 1.7 mod by Air01: customizable bionic implants with upgradeable modules, energy management, and Nichrome.
 
-- [Guide du mod](DOCUMENTATION.md)
-- [Présentation et images du Workshop](Workshop/README.md)
-- [Description prête à publier sur Steam](Workshop/STEAM_DESCRIPTION.txt)
-- [Description Steam avec les images hébergées sur GitHub](Workshop/STEAM_DESCRIPTION_IMAGES.txt)
+- [Mod guide (French)](DOCUMENTATION.md)
+- [Workshop assets and instructions](Workshop/README.md)
+- [Steam description](Workshop/STEAM_DESCRIPTION.txt)
+- [Steam description with hosted images](Workshop/STEAM_DESCRIPTION_IMAGES.txt)
 
-Le mod jouable se trouve dans `About`, `Assemblies`, `Defs`, `Languages`, `Patches` et `Textures`. `Source` contient le code C# ; `ArtSource` contient les sources graphiques ; `Workshop` contient les éléments de présentation.
+The playable mod is in `About`, `Assemblies`, `Defs`, `Languages`, `Patches`, and `Textures`. `Source` holds the C# code; `ArtSource` holds the artwork sources; `Workshop` holds the presentation assets.

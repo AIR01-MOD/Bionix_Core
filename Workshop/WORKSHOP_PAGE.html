@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="fr">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>BioniXe Core — page Workshop</title>
+  <title>BioniXe Core — Workshop preview</title>
   <style>
     :root { color-scheme: dark; font-family: system-ui, Segoe UI, sans-serif; background: #10181d; color: #e7eef0; }
     * { box-sizing: border-box; }
@@ -13,131 +13,68 @@
     h2 { margin: 0 0 14px; font-size: 1.7rem; }
     h3 { margin: 0 0 8px; font-size: 1.15rem; color: #71d5d0; }
     p { margin: 0 0 14px; }
-    a { color: #80d7d4; }
+    .hero, .panel { border: 1px solid #41636b; border-radius: 10px; overflow: hidden; }
+    .hero { padding: 30px; background: radial-gradient(circle at 75% 0, #205d63 0, #182d36 42%, #162128 75%); }
+    .hero img { display: block; width: 100%; max-height: 330px; object-fit: cover; border: 1px solid #41636b; border-radius: 8px; margin-bottom: 20px; }
     .eyebrow { color: #74d4cf; text-transform: uppercase; letter-spacing: .15em; font-weight: 700; font-size: .75rem; }
-    .hero { border: 1px solid #41636b; border-radius: 12px; padding: 32px; background: radial-gradient(circle at 75% 0, #205d63 0, #182d36 42%, #162128 75%); }
-    .hero-image { display: block; width: 100%; max-height: 330px; object-fit: cover; border: 1px solid #41636b; border-radius: 8px; margin-bottom: 22px; }
-    .hero strong { color: #91e5de; }
     .lede { max-width: 78ch; font-size: 1.1rem; }
-    .section { margin-top: 32px; }
-    .panel { background: #172229; border: 1px solid #415760; border-radius: 9px; overflow: hidden; }
-    .panel-head { display: grid; grid-template-columns: minmax(160px, 250px) 1fr; gap: 20px; align-items: center; padding: 22px; background: #1c2b34; }
-    .sprite { width: 100%; max-height: 175px; object-fit: contain; image-rendering: auto; }
-    .sprite.tall { max-height: 230px; }
-    .cost { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0; }
-    .chip { display: inline-flex; gap: 6px; align-items: center; border: 1px solid #50646d; border-radius: 5px; background: #263640; padding: 5px 9px; white-space: nowrap; }
-    .chip img { width: 25px; height: 25px; object-fit: contain; }
-    .chip b { color: #eaca76; }
-    ul { margin: 9px 0 0; padding-left: 21px; }
-    li { margin: 4px 0; }
-    .panel-body { padding: 22px; }
-    .screen { display: block; width: 100%; height: auto; border: 1px solid #4a626c; border-radius: 5px; margin: 12px 0 16px; }
-    .caption { color: #b6c8ce; }
-    .columns { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
-    .columns.settings { display: block; }
-    .columns.settings .mini + .mini { margin-top: 60px; }
-    .mini { background: #1b2a32; border: 1px solid #39525b; border-radius: 7px; padding: 16px; }
-    .item-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
-    .item { background: #1b2a32; border: 1px solid #38535d; border-radius: 7px; padding: 14px; }
-    .item img { width: 58px; height: 58px; object-fit: contain; float: left; margin-right: 11px; }
-    .item small { display: block; color: #b0c1c6; }
-    .item p { clear: both; padding-top: 8px; margin-bottom: 0; }
-    .bar-preview { max-width: 228px; background: #0e171c; padding: 10px; border: 1px solid #44616b; }
-    .bar-preview img { width: 100%; display: block; image-rendering: auto; }
-    .small { font-size: .92rem; color: #bdd0d3; }
-    .note { border-left: 3px solid #ce8848; padding: 10px 14px; background: #2b2925; }
+    .panel { background: #172229; margin-top: 30px; padding: 22px; }
+    .panel img.card { display: block; width: 100%; height: auto; border: 1px solid #4a626c; border-radius: 5px; }
+    .panel p:last-child { margin-bottom: 0; }
+    .columns { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .mini { background: #1b2a32; border: 1px solid #39525b; border-radius: 7px; padding: 18px; }
+    .mini p { margin-bottom: 0; }
+    .spaced { margin-top: 55px; }
+    .note { border-left: 3px solid #ce8848; padding: 10px 14px; background: #2b2925; margin-top: 20px; }
     .footer { margin-top: 34px; padding-top: 22px; border-top: 1px solid #3e5860; }
-    @media (max-width: 680px) { .panel-head, .columns { grid-template-columns: 1fr; } .hero { padding: 23px; } .panel-head { gap: 8px; } .sprite { max-width: 260px; } }
+    @media (max-width: 680px) { .columns { grid-template-columns: 1fr; } .hero { padding: 20px; } }
   </style>
 </head>
 <body>
 <main>
   <header class="hero">
-    <img class="hero-image" src="BioniXe-cover.png" alt="Visuel du mod BioniXe Core">
-    <div class="eyebrow">RimWorld 1.7 · Mod par Air01</div>
+    <img src="BioniXe-cover.png" alt="BioniXe Core cover">
+    <div class="eyebrow">RimWorld 1.7 · Mod by Air01</div>
     <h1>BioniXe Core</h1>
-    <p class="lede"><strong>Des implants bioniques personnalisables.</strong> Équipez-les de modules améliorables, gérez leur énergie et fournissez-leur du Nichrome, la ressource essentielle du mod.</p>
+    <p class="lede"><strong>Customizable bionic implants.</strong> Equip them with upgradeable modules, manage their energy, and keep them supplied with Nichrome, the mod's essential resource.</p>
   </header>
 
-  <section class="section panel panel-body">
-    <h2>Les BioniXe</h2>
+  <section class="panel">
+    <h2>BioniXe implants</h2>
     <div class="columns">
-      <div class="mini"><h3>Des emplacements à personnaliser</h3><p>Les petites pièces, comme les yeux ou les oreilles, ont 3 emplacements ; les grandes, comme les bras, les jambes ou le cœur, en ont 5. Une partie est ouverte dès la fabrication, les autres demandent des ressources.</p></div>
-      <div class="mini"><h3>Rareté et consommation</h3><p>Un emplacement rare améliore le module qu'il accueille. Installer plusieurs exemplaires d'un même module dans une seule pièce multiplie leur coût énergétique : ×2 pour deux, ×3 pour trois par défaut. Ce réglage est modifiable.</p></div>
+      <div class="mini"><h3>Build your own implants</h3><p>Small body parts such as eyes and ears have 3 module slots; larger parts such as arms and legs have 5. Some slots are available immediately, while the rest must be unlocked with resources.</p></div>
+      <div class="mini"><h3>Rarity and energy</h3><p>A slot can gain a rarity bonus when crafted. Multiple copies of the same module in one implant use more energy. The penalty and many other values are configurable.</p></div>
     </div>
   </section>
 
-  <section class="section panel">
-    <div class="panel-head">
-      <img class="sprite" src="assets/BionixWorkbench_south.png" alt="Sprite de la BioniXe workbench">
-      <div><h2>BioniXe workbench</h2>
-        <div class="small">Recette de construction</div>
-        <div class="cost"><span class="chip">Composant avancé <b>×1</b></span><span class="chip">Plasteel <b>×60</b></span><span class="chip"><img src="assets/NichromeRaw.png" alt="">Nichrome brut <b>×100</b></span></div>
-        <ul><li>Fabriquer des BioniXe et un Energy core.</li><li>Installer ou retirer leurs modules et débloquer des emplacements.</li><li>Raffiner le Nichrome et fabriquer ses consommables.</li></ul>
-      </div>
-    </div>
-    <div class="panel-body">
-      <p class="small">Grande pièce : 3 composants avancés + 10 plasteel + 2 Nichrome purs. Petite pièce : 2 composants avancés + 5 plasteel + 1 Nichrome pur. Energy core : 20 acier + 6 composants.</p>
-      <img class="screen" src="workbench-menu.png" alt="Menu de configuration des implants BioniXe">
-      <p class="caption">Les implants présents sur la carte sont à gauche, les modules à droite. Au centre, examinez les emplacements, les statistiques totales et la NiXe Energy utilisée. Survolez un emplacement coloré pour connaître son bonus de rareté. Lorsqu'un emplacement fermé est sélectionné, son contour devient orange et le coût de déverrouillage apparaît plus bas. Les sites d'installation indiquent les parties du corps compatibles. Une tâche préparée peut être annulée.</p>
-    </div>
+  <section class="panel">
+    <img class="card" src="section-workbench.png" alt="BioniXe workbench, construction cost and implant configuration menu">
+    <p>Craft BioniXe implants and an Energy core, install or remove modules, unlock slots, refine Nichrome, and make capsules. The menu shows implants on the left, modules on the right, and slots, stats, energy use, and install sites in the center.</p>
   </section>
 
-  <section class="section panel">
-    <div class="panel-head">
-      <img class="sprite tall" src="assets/BionixOperationTable_south.png" alt="Sprite de la BioniXe operation table">
-      <div><h2>BioniXe operation table</h2>
-        <div class="small">Recette de construction</div>
-        <div class="cost"><span class="chip">Composant <b>×5</b></span><span class="chip"><img src="assets/NichromeRefined.png" alt="">Nichrome pur <b>×2</b></span></div>
-        <ul><li>Planifier la pose ou le retrait des BioniXe.</li><li>Modifier les modules des implants déjà installés.</li><li>Les opérations par le menu médical habituel restent possibles.</li><li>Les ingrédients d'une opération BioniXe ratée sont restitués.</li></ul>
-      </div>
-    </div>
-    <div class="panel-body">
-      <img class="screen" src="operation-menu.png" alt="Menu de la table d'opération avec le colon sélectionné et son énergie">
-      <p class="caption">En haut, sélectionnez un colon et comparez sa NiXe Energy utilisée à sa capacité maximale. Les implants disponibles ou déjà installés apparaissent à gauche ; les modules disponibles sont à droite. Le centre détaille les emplacements, les statistiques et l'opération prévue. Les médecins réalisent ensuite l'intervention.</p>
-    </div>
+  <section class="panel">
+    <img class="card" src="section-operation.png" alt="BioniXe operation table and surgery planning menu">
+    <p>Plan implant installation and removal, or change modules in an implant already installed on a pawn. Select a pawn to compare its NiXe Energy use with maximum capacity. Ingredients are refunded if a BioniXe operation fails.</p>
   </section>
 
-  <section class="section panel">
-    <div class="panel-head">
-      <img class="sprite" src="assets/BionixModuleWorkbench_south.png" alt="Sprite de la BioniXe module workbench">
-      <div><h2>BioniXe module workbench</h2>
-        <div class="small">Recette de construction</div>
-        <div class="cost"><span class="chip">Composant avancé <b>×1</b></span><span class="chip">Plasteel <b>×40</b></span><span class="chip"><img src="assets/NichromeRefined.png" alt="">Nichrome pur <b>×5</b></span></div>
-        <ul><li>Fabriquer des modules Mk.1 : 1 Nichrome pur + 10 acier chacun.</li><li>Améliorer les modules grâce à des matériaux de plus en plus rares.</li><li>La plupart atteignent Mk.5 ; Performance s'arrête à Mk.4 et Battery à Mk.10 par défaut.</li></ul>
-      </div>
-    </div>
-    <div class="panel-body">
-      <img class="screen" src="module-upgrades.png" alt="Menu d'amélioration d'un module BioniXe">
-      <p class="caption">Choisissez un module dans la liste de gauche, puis le niveau Mk souhaité. La page affiche ses futures statistiques, ses parties compatibles et les matériaux nécessaires. Les améliorations peuvent être mises en attente, y compris sous forme de tâche répétée.</p>
-    </div>
+  <section class="panel">
+    <img class="card" src="section-modules.png" alt="BioniXe module workbench and upgrade menu">
+    <p>Craft Mk.1 modules and upgrade them with increasingly rare materials. The menu shows the selected Mk level, resulting stats, compatible parts, and required ingredients. Most modules reach Mk.5 by default.</p>
   </section>
 
-  <section class="section panel panel-body">
-    <h2>Nichrome</h2>
-    <p>Le Nichrome ne remonte pas naturellement. Les BioniXe et leurs modules en consomment chaque jour ; choisissez une réserve cible et les produits que chaque colon peut utiliser. Tous les produits ci-dessous présentent un risque de dépendance, particulièrement le minerai brut.</p>
-    <div class="item-grid">
-      <div class="item"><img src="assets/NichromeRaw.png" alt="Nichrome brut"><h3>Nichrome brut</h3><small>Extrait des filons naturels</small><p>Restaure <b>100</b>. Pendant un jour, rapproche les seuils de 20 points et augmente le risque de Nichrome Psycho. Risque de dépendance élevé.</p></div>
-      <div class="item"><img src="assets/NichromeRefined.png" alt="Nichrome pur"><h3>Nichrome pur</h3><small>12 bruts + 1 argent → 1 pur</small><p>Composant principal des BioniXe et modules. Peut être consommé pour restaurer <b>50</b>.</p></div>
-      <div class="item"><img src="assets/NichromeCut.png" alt="Capsule coupée"><h3>Capsule coupée</h3><small>5 bruts + 5 acier → 5 capsules</small><p>Restaure <b>10</b> et rapproche les seuils de 10 points pendant un jour.</p></div>
-      <div class="item"><img src="assets/NichromeCapsule.png" alt="Capsule normale"><h3>Capsule normale</h3><small>10 bruts → 5 capsules</small><p>Restaure <b>10</b> sans autre effet temporaire.</p></div>
-      <div class="item"><img src="assets/NichromePure.png" alt="Capsule pure"><h3>Capsule pure</h3><small>1 pur + 5 plasteel → 5 capsules</small><p>Restaure <b>10</b> et donne <b>+10 % de performance</b> aux BioniXe et modules installés pendant un jour.</p></div>
-    </div>
-    <p class="small" style="margin-top:16px">Plusieurs capsules peuvent être prises pour atteindre la cible. Leur restauration s'additionne, mais le dernier effet temporaire remplace les précédents.</p>
-    <div class="bar-preview"><img src="nichrome-bar.png" alt="Barres Nichrome et Energy"></div>
-    <p class="caption" style="margin-top:12px">La zone grise réduit la performance de 40 % sous le seuil bas, puis de 80 % à zéro. La zone bleue correspond au fonctionnement normal. La zone orange augmente la performance de 20 %, avec un risque de Nichrome Psycho. Le bouton à droite de la barre choisit les produits autorisés ; son marqueur définit la réserve cible.</p>
+  <section class="panel">
+    <img class="card" src="section-nichrome.png" alt="Nichrome products, supply zones and pawn energy bar">
+    <p>Nichrome does not replenish naturally. Set each pawn's target supply and choose which products they may consume. Low Nichrome reduces BioniXe performance; a high supply boosts it but risks Nichrome Psycho. Raw Nichrome, pure Nichrome, and three capsule types restore different amounts and may have temporary effects.</p>
   </section>
 
-  <section class="section panel panel-body">
-    <h2>Personnalisation et compatibilité</h2>
-    <div class="columns settings">
-      <div class="mini"><h3>Personnalisation</h3><p>Jusqu'à 10 emplacements par BioniXe, les emplacements ouverts au départ, leur rareté et la consommation de base. Modifiez chaque module : statistiques, bonus par Mk, énergie, niveau maximal, parties compatibles et doublons. Créez jusqu'à 32 modules personnalisés fabricables. Le Nichrome, ses seuils et la crise peuvent aussi être configurés ou désactivés.</p></div>
-      <div class="mini"><h3>Compatibilité</h3><p><b>Nice Bill Tab</b> est facultatif et améliore la lecture des recettes. Avec <b>Humanoid Alien Races</b>, BioniXe détecte les nouveaux sites d'installation et génère des pièces adaptées. Le mode unifié rassemble les sites de même nom entre races. Les bioniques liés à deux sites sont ignorés ; la détection automatique peut manquer certains mods de race.</p></div>
-    </div>
-    <p class="note" style="margin-top:16px"><b>Prochaine mise à jour prévue :</b> Combat Extended.</p>
+  <section class="panel">
+    <h2>Customization and compatibility</h2>
+    <div class="mini"><h3>Customization</h3><p>Adjust slots, rarities, energy use, module stats and Mk limits. Create up to 32 craftable custom modules. The Nichrome system and its crisis settings can also be configured or disabled.</p></div>
+    <div class="mini spaced"><h3>Compatibility</h3><p>Nice Bill Tab provides optional recipe integration. Humanoid Alien Races support can create BioniXe implants for some new alien install sites; unified mode groups matching sites across races. Automatic detection may miss some race mods.</p></div>
+    <p class="note"><strong>Planned next update:</strong> Combat Extended.</p>
   </section>
 
-  <footer class="footer"><h2>Retours et crédits</h2><p>Vous rencontrez un bug ou un problème de compatibilité ? Laissez un commentaire avec la version du jeu, les mods concernés et, si possible, un extrait du journal d'erreurs.</p><p><b>Auteur : Air01.</b> Ce mod a été développé avec l'aide d'outils d'intelligence artificielle.</p></footer>
+  <footer class="footer"><h2>Feedback and credits</h2><p>Found a bug or compatibility issue? Leave a comment with your game version, affected mods, and an error log excerpt if possible.</p><p><strong>Created by Air01</strong> with the help of AI tools.</p></footer>
 </main>
 </body>
 </html>

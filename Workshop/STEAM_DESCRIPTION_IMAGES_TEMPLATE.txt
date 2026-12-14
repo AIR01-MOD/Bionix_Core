@@ -1,80 +1,76 @@
 [h1]BioniXe Core[/h1]
 
-[b]Des implants bioniques personnalisables.[/b] Équipez-les de modules améliorables, gérez leur énergie et fournissez-leur du Nichrome, la ressource essentielle du mod.
+[b]Customizable bionic implants.[/b] Equip them with upgradeable modules, manage their energy, and keep them supplied with Nichrome, the mod's essential resource.
 
 [hr][/hr]
-[h2]Les BioniXe[/h2]
-Chaque pièce commence à 100 % d'efficacité. Les petites pièces, comme les yeux et les oreilles, ont 3 emplacements de modules ; les grandes, comme les bras et les jambes, en ont 5. Une partie est ouverte dès la fabrication, les autres demandent des ressources.
+[h2]BioniXe implants[/h2]
+Each implant starts at 100% efficiency. Small parts, such as eyes and ears, have 3 module slots; larger parts, such as arms and legs, have 5. Some slots are available immediately, while the rest must be unlocked with resources.
 
-Un emplacement peut recevoir une rareté qui améliore les performances de son module. Plusieurs modules identiques dans une même pièce consomment davantage d'énergie. Ces valeurs sont configurables.
+A slot can gain a rarity bonus when the implant is crafted, improving the performance of its module. Installing several copies of the same module in one implant increases their energy use. These values can be configured.
 
 [hr][/hr]
 [h2]BioniXe workbench[/h2]
 [img]URL_DIRECTE_IMAGE_WORKBENCH[/img]
-
-[b]Construction :[/b] 1 composant avancé + 60 plasteel + 100 Nichrome bruts.
+[b]Construction:[/b] 1 advanced component + 60 plasteel + 100 raw Nichrome.
 [list]
-[*]Fabriquer des BioniXe et un Energy core.
-[*]Installer ou retirer leurs modules et débloquer des emplacements.
-[*]Raffiner le Nichrome et préparer les capsules.
+[*]Craft BioniXe implants and an Energy core.
+[*]Install or remove modules and unlock slots.
+[*]Refine Nichrome and make capsules.
 [/list]
-[b]Dans le menu :[/b] implants disponibles à gauche, modules disponibles à droite. Au centre, les emplacements, les statistiques totales, la consommation d'énergie et les sites d'installation. Survolez un emplacement rare pour voir son bonus ; sélectionnez un emplacement fermé pour afficher son coût de déverrouillage.
+[b]In the menu:[/b] available implants are on the left and modules on the right. The center shows slots, total stats, energy use, and install sites. Hover over a rare slot to see its bonus; select a locked slot to see its unlock cost.
 
 [hr][/hr]
 [h2]BioniXe operation table[/h2]
 [img]URL_DIRECTE_IMAGE_OPERATION[/img]
-
-[b]Construction :[/b] 5 composants + 2 Nichrome purs.
+[b]Construction:[/b] 5 components + 2 pure Nichrome.
 [list]
-[*]Planifier l'installation et le retrait des BioniXe.
-[*]Modifier les modules d'un implant déjà installé.
-[*]Utiliser aussi les opérations médicales habituelles.
+[*]Plan BioniXe installation and removal.
+[*]Change modules in an implant already installed on a pawn.
+[*]Use the standard medical operation menu as well.
 [/list]
-Choisissez le colon en haut du menu : la barre compare sa NiXe Energy utilisée à sa capacité maximale. Les implants sont à gauche, les modules à droite et les statistiques prévues au centre. Les ingrédients consommés sont restitués si une opération BioniXe échoue.
+Select a pawn at the top of the menu. The bar compares NiXe Energy use with maximum capacity. Implants appear on the left, modules on the right, and planned stats in the center. Ingredients are refunded if a BioniXe operation fails.
 
 [hr][/hr]
 [h2]BioniXe module workbench[/h2]
 [img]URL_DIRECTE_IMAGE_MODULES[/img]
+[b]Construction:[/b] 1 advanced component + 40 plasteel + 5 pure Nichrome.
 
-[b]Construction :[/b] 1 composant avancé + 40 plasteel + 5 Nichrome purs.
-
-Fabriquez des modules Mk.1, puis améliorez-les avec des ressources de plus en plus rares. La plupart atteignent Mk.5 par défaut ; Performance s'arrête à Mk.4 et Battery à Mk.10. Le menu montre les statistiques après amélioration, les parties compatibles et les matériaux nécessaires. Les améliorations peuvent être répétées par bill.
+Craft Mk.1 modules, then upgrade them with increasingly rare resources. Most reach Mk.5 by default; Performance stops at Mk.4 and Battery reaches Mk.10. The menu shows the stats after upgrading, compatible body parts, and required materials. Upgrade bills can be repeated.
 
 [hr][/hr]
 [h2]Nichrome[/h2]
 [img]URL_DIRECTE_IMAGE_NICHROME[/img]
-
-Le Nichrome ne remonte pas naturellement. Réglez la réserve cible du colon et choisissez les produits qu'il peut consommer. Tous présentent un risque de dépendance, surtout le minerai brut.
+Nichrome does not replenish naturally. Set each pawn's target supply and choose which products they may consume. All carry a risk of addiction, especially raw Nichrome.
 [list]
-[*][b]Nichrome brut :[/b] restaure 100 ; modifie les seuils et augmente le risque de Nichrome Psycho pendant un jour.
-[*][b]Nichrome pur :[/b] composant principal du mod ; restaure 50.
-[*][b]Capsule coupée :[/b] restaure 10 et modifie les seuils pendant un jour.
-[*][b]Capsule normale :[/b] restaure 10.
-[*][b]Capsule pure :[/b] restaure 10 et donne +10 % de performance aux BioniXe et modules pendant un jour.
+[*][b]Raw Nichrome:[/b] restores 100; shifts the thresholds and raises the chance of Nichrome Psycho for one day.
+[*][b]Pure Nichrome:[/b] the mod's main crafting material; restores 50.
+[*][b]Cut capsule:[/b] restores 10 and shifts the thresholds for one day.
+[*][b]Standard capsule:[/b] restores 10.
+[*][b]Pure capsule:[/b] restores 10 and grants +10% performance to BioniXe implants and their modules for one day.
 [/list]
-La barre du colon comporte trois zones : [b]grise[/b] lorsque les performances sont réduites, [b]bleue[/b] pour le fonctionnement normal et [b]orange[/b] pour un bonus de performance accompagné d'un risque de Nichrome Psycho. Le bouton à droite choisit les produits autorisés.
+The pawn's Nichrome bar has three zones: [b]gray[/b] for reduced performance, [b]blue[/b] for normal operation, and [b]orange[/b] for a performance boost with a risk of Nichrome Psycho. Use the button beside the bar to choose allowed products.
 
 [hr][/hr]
-[h2]Personnalisation et compatibilité[/h2]
-[h3]Personnalisation[/h3]
+[h2]Customization and compatibility[/h2]
+[h3]Customization[/h3]
 [list]
-[*]Réglez les emplacements, les raretés et la consommation de chaque BioniXe.
-[*]Modifiez les statistiques, les niveaux Mk, l'énergie et les parties compatibles de chaque module ; créez jusqu'à 32 modules personnalisés fabricables.
-[*]Configurez ou désactivez la mécanique du Nichrome.
+[*]Adjust each BioniXe's slots, rarities, and energy use.
+[*]Edit each module's stats, Mk levels, energy use, and compatible parts; create up to 32 craftable custom modules.
+[*]Configure or disable the Nichrome system.
 [/list]
 
 [hr][/hr]
 
-[h3]Compatibilité[/h3]
+[h3]Compatibility[/h3]
 [list]
-[*]Nice Bill Tab : intégration facultative qui améliore la lecture des recettes.
-[*]Humanoid Alien Races : création automatique de BioniXe pour certains nouveaux sites d'installation des races ; mode unifié disponible.
+[*]Nice Bill Tab: optional integration that makes recipes easier to read.
+[*]Humanoid Alien Races: automatically creates BioniXe implants for some new alien install sites; a unified mode is available.
 [/list]
 
-[b]Prochaine mise à jour prévue :[/b] Combat Extended.
+[b]Planned next update:[/b] Combat Extended.
 
 [hr][/hr]
-[h2]Retours et crédits[/h2]
-Un bug ou un problème de compatibilité ? Laissez un commentaire avec la version du jeu, les mods concernés et, si possible, un extrait du journal d'erreurs.
+[h2]Feedback and credits[/h2]
+Found a bug or compatibility issue? Leave a comment with your game version, the affected mods, and, if possible, an excerpt from the error log.
 
-Mod créé par Air01 avec l'aide d'outils d'intelligence artificielle.
+Created by Air01 with the help of AI tools.

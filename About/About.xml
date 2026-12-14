@@ -5,5 +5,5 @@
   <packageId>bionix.core</packageId>
   <supportedVersions><li>1.7</li></supportedVersions>
   <loadAfter><li>Andromeda.NiceBillTab</li><li>erdelf.humanoidalienraces</li></loadAfter>
-  <description>BioniXe Core ajoute des implants bioniques personnalisables. Équipez-les de modules améliorables, gérez leur énergie et fournissez-leur du Nichrome, la ressource essentielle du mod.</description>
+  <description>BioniXe Core adds customizable bionic implants. Equip them with upgradeable modules, manage their energy, and keep them supplied with Nichrome, the mod's essential resource.</description>
 </ModMetaData>
