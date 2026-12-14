@@ -1,6 +1,6 @@
-# BioniXe Core — guide du joueur
+# BioniXe — Modular Bionics — guide du joueur
 
-BioniXe Core est un mod pour **RimWorld 1.7** créé par **Air01**. Il ajoute des implants modulaires, un Energy core, des modules améliorables et une ressource d'entretien, le Nichrome. Le projet de recherche **BioniXe replacements** coûte 2 000 points et demande d'abord la recherche vanilla **Bionics**.
+BioniXe — Modular Bionics est un mod pour **RimWorld 1.7** créé par **Air01**. Il ajoute des implants modulaires, un Energy core, des modules améliorables et une ressource d'entretien, le Nichrome. Le projet de recherche **BioniXe replacements** coûte 2 000 points et demande d'abord la recherche vanilla **Bionics**.
 
 ## Commencer une partie
 

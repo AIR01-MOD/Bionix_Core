@@ -1,7 +1,5 @@
-Source/bin/
-Source/obj/
-Assemblies/*.pdb
-Assets.zip
-Assets.zip.fingerprint
-Assets.zip.roles
-Assets.zip.stamps
+dev/Source/bin/
+dev/Source/obj/
+dev/Source/*.pdb
+prod/Assemblies/*.pdb
+dev/Assets.zip*

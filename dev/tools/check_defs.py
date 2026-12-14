@@ -4,7 +4,7 @@ import xml.etree.ElementTree as ET
 import os
 from pathlib import Path
 
-root = Path(__file__).resolve().parents[1]
+root = Path(__file__).resolve().parents[2] / "prod"
 paths = list((root / "Defs").rglob("*.xml")) + list((root / "Languages").rglob("*.xml")) + list((root / "Patches").rglob("*.xml"))
 for path in paths:
     ET.parse(path)

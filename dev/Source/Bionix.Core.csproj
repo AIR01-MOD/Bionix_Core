@@ -8,7 +8,9 @@
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     <GenerateDependencyFile>false</GenerateDependencyFile>
     <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
-    <OutputPath>../Assemblies/</OutputPath>
+    <OutputPath Condition="'$(Configuration)' == 'Release'">../../prod/Assemblies/</OutputPath>
+    <OutputPath Condition="'$(Configuration)' != 'Release'">bin/$(Configuration)/</OutputPath>
+    <DebugType Condition="'$(Configuration)' == 'Release'">none</DebugType>
     <RimWorldDir Condition="'$(RimWorldDir)' == ''">C:/Program Files (x86)/Steam/steamapps/common/RimWorld</RimWorldDir>
   </PropertyGroup>
   <ItemGroup>

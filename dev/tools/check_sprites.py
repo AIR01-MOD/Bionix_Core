@@ -3,7 +3,8 @@ from pathlib import Path
 import xml.etree.ElementTree as ET
 from PIL import Image
 
-root = Path(__file__).resolve().parents[1]
+project = Path(__file__).resolve().parents[2]
+root = project / "prod"
 textures = root / "Textures"
 references = []
 for path in (root / "Defs").rglob("*.xml"):
@@ -30,7 +31,7 @@ assert len(list((textures / "Bionix" / "Modules").glob("*.png"))) == 38
 for name, south_size in (("BionixWorkbench", (768, 256)),
                          ("BionixModuleWorkbench", (512, 256)),
                          ("BionixOperationTable", (256, 512))):
-    originals = root / "ArtSource" / "BuildingComplete"
+    originals = project / "dev" / "ArtSource" / "BuildingComplete"
     for direction in ("north", "south", "east", "west"):
         assert (originals / f"{name}_{direction}.png").exists(), (name, direction)
         expected = south_size[::-1] if direction in ("east", "west") else south_size

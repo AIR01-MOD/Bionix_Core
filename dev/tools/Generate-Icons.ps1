@@ -1,7 +1,8 @@
 # Reproducible, code-drawn PNG icons for RimWorld's Graphic_Single renderer.
 Add-Type -AssemblyName System.Drawing
 
-$iconDir = Join-Path (Split-Path $PSScriptRoot -Parent) 'Textures\Bionix'
+$projectRoot = Split-Path (Split-Path $PSScriptRoot -Parent) -Parent
+$iconDir = Join-Path $projectRoot 'prod\Textures\Bionix'
 New-Item -ItemType Directory -Path $iconDir -Force | Out-Null
 
 function New-IconCanvas {

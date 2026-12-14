@@ -7,9 +7,9 @@ from PIL import Image, ImageFilter
 import resvg_py
 
 
-ROOT = Path(__file__).resolve().parents[1]
-ART = ROOT / "ArtSource"
-TEXTURES = ROOT / "Textures" / "Bionix"
+ROOT = Path(__file__).resolve().parents[2]
+ART = ROOT / "dev" / "ArtSource"
+TEXTURES = ROOT / "prod" / "Textures" / "Bionix"
 MODULES = TEXTURES / "Modules"
 SOURCES = ART / "Lucide"
 for folder in (MODULES, SOURCES):

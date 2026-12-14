@@ -1,10 +1,12 @@
-# BioniXe Core
+# BioniXe — Modular Bionics
 
 RimWorld 1.7 mod by Air01: customizable bionic implants with upgradeable modules, energy management, and Nichrome.
 
-- [Mod guide (French)](DOCUMENTATION.md)
-- [Workshop assets and instructions](Workshop/README.md)
-- [Steam description](Workshop/STEAM_DESCRIPTION.txt)
-- [Steam description with hosted images](Workshop/STEAM_DESCRIPTION_IMAGES.txt)
+- [Mod guide (French)](dev/DOCUMENTATION.md)
+- [Workshop assets and instructions](dev/Workshop/README.md)
+- [Steam description](dev/Workshop/STEAM_DESCRIPTION.txt)
+- [Steam description with hosted images](dev/Workshop/STEAM_DESCRIPTION_IMAGES.txt)
 
-The playable mod is in `About`, `Assemblies`, `Defs`, `Languages`, `Patches`, and `Textures`. `Source` holds the C# code; `ArtSource` holds the artwork sources; `Workshop` holds the presentation assets.
+`prod/` is the installable mod. `dev/` contains the C# source, art sources, documentation, build tools, and Workshop materials. The small root `Workshop/` directory retains public image URLs already used by the live Steam description.
+
+Build the release assembly with `dotnet build dev/Source/Bionix.Core.csproj -c Release`. For a Steam upload, use `prod/` as the mod folder; it contains the existing Workshop ID in `prod/About/PublishedFileId.txt`. Do not upload the repository root or `dev/`.

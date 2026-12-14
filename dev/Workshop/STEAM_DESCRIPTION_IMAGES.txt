@@ -1,4 +1,4 @@
-[h1]BioniXe Core[/h1]
+[h1]BioniXe — Modular Bionics[/h1]
 
 [b]Customizable bionic implants.[/b] Equip them with upgradeable modules, manage their energy, and keep them supplied with Nichrome, the mod's essential resource.
 
@@ -8,8 +8,11 @@ Each implant starts at 100% efficiency. Small parts, such as eyes and ears, have
 
 A slot can gain a rarity bonus when the implant is crafted, improving the performance of its module. Installing several copies of the same module in one implant increases their energy use. These values can be configured.
 
+[img]https://raw.githubusercontent.com/AIR01-MOD/Bionix_Core/main/Workshop/implant-stats.png[/img]
+
 [hr][/hr]
 [h2]BioniXe workbench[/h2]
+[img]https://raw.githubusercontent.com/AIR01-MOD/Bionix_Core/main/Workshop/section-workbench.png[/img]
 [b]Construction:[/b] 1 advanced component + 60 plasteel + 100 raw Nichrome.
 [list]
 [*]Craft BioniXe implants and an Energy core.
@@ -20,6 +23,7 @@ A slot can gain a rarity bonus when the implant is crafted, improving the perfor
 
 [hr][/hr]
 [h2]BioniXe operation table[/h2]
+[img]https://raw.githubusercontent.com/AIR01-MOD/Bionix_Core/main/Workshop/section-operation.png[/img]
 [b]Construction:[/b] 5 components + 2 pure Nichrome.
 [list]
 [*]Plan BioniXe installation and removal.
@@ -30,12 +34,14 @@ Select a pawn at the top of the menu. The bar compares NiXe Energy use with maxi
 
 [hr][/hr]
 [h2]BioniXe module workbench[/h2]
+[img]https://raw.githubusercontent.com/AIR01-MOD/Bionix_Core/main/Workshop/section-modules.png[/img]
 [b]Construction:[/b] 1 advanced component + 40 plasteel + 5 pure Nichrome.
 
 Craft Mk.1 modules, then upgrade them with increasingly rare resources. Most reach Mk.5 by default; Performance stops at Mk.4 and Battery reaches Mk.10. The menu shows the stats after upgrading, compatible body parts, and required materials. Upgrade bills can be repeated.
 
 [hr][/hr]
 [h2]Nichrome[/h2]
+[img]https://raw.githubusercontent.com/AIR01-MOD/Bionix_Core/main/Workshop/section-nichrome.png[/img]
 Nichrome does not replenish naturally. Set each pawn's target supply and choose which products they may consume. All carry a risk of addiction, especially raw Nichrome.
 [list]
 [*][b]Raw Nichrome:[/b] restores 100; shifts the thresholds and raises the chance of Nichrome Psycho for one day.

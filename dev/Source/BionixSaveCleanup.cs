@@ -133,7 +133,8 @@ internal static class BionixSaveCleanup
                      string.Equals(e.Value.Trim(), "bionix.core", StringComparison.OrdinalIgnoreCase)).ToList()
                      ?? Enumerable.Empty<XElement>()) id.Remove();
         foreach (XElement name in meta?.Element("modNames")?.Elements("li").Where(e =>
-                     string.Equals(e.Value.Trim(), "BioniXe Core", StringComparison.OrdinalIgnoreCase)).ToList()
+                     string.Equals(e.Value.Trim(), "BioniXe Core", StringComparison.OrdinalIgnoreCase)
+                     || string.Equals(e.Value.Trim(), "BioniXe — Modular Bionics", StringComparison.OrdinalIgnoreCase)).ToList()
                      ?? Enumerable.Empty<XElement>()) name.Remove();
 
         // Refuse to create an apparently clean copy while a BioniXe def/class is

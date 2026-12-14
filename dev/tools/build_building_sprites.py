@@ -4,9 +4,9 @@ from pathlib import Path
 from PIL import Image
 
 
-ROOT = Path(__file__).resolve().parents[1]
-SOURCE = ROOT / "ArtSource" / "BuildingComplete"
-OUTPUT = ROOT / "Textures" / "Bionix" / "Buildings"
+ROOT = Path(__file__).resolve().parents[2]
+SOURCE = ROOT / "dev" / "ArtSource" / "BuildingComplete"
+OUTPUT = ROOT / "prod" / "Textures" / "Bionix" / "Buildings"
 SIZES = {
     "BionixWorkbench": (768, 256),
     "BionixModuleWorkbench": (512, 256),

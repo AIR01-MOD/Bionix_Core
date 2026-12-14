@@ -1,4 +1,4 @@
-[h1]BioniXe Core[/h1]
+[h1]BioniXe — Modular Bionics[/h1]
 
 [b]Customizable bionic implants.[/b] Equip them with upgradeable modules, manage their energy, and keep them supplied with Nichrome, the mod's essential resource.
 
@@ -7,6 +7,8 @@
 Each implant starts at 100% efficiency. Small parts, such as eyes and ears, have 3 module slots; larger parts, such as arms and legs, have 5. Some slots are available immediately, while the rest must be unlocked with resources.
 
 A slot can gain a rarity bonus when the implant is crafted, improving the performance of its module. Installing several copies of the same module in one implant increases their energy use. These values can be configured.
+
+[img]URL_DIRECTE_IMAGE_IMPLANT_STATS[/img]
 
 [hr][/hr]
 [h2]BioniXe workbench[/h2]
