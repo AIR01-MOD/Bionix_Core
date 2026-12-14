@@ -4,4 +4,4 @@ Patch 1 — Workshop presentation
 - Improved the overview of BioniXe implants, modules, energy, and Nichrome.
 - Added clearer screenshots of the workbench, operation table, module upgrades, and Nichrome system.
 
-This update changes the presentation of the mod; it does not change gameplay.
+
