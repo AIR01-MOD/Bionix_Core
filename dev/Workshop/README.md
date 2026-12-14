@@ -11,6 +11,7 @@
 - `implant-stats.png`: in-game BioniXe stat and slot example, also hosted in the root `Workshop/` directory for a stable Steam image URL.
 - `workbench-menu.png`, `operation-menu.png`, `module-upgrades.png`, `nichrome-bar.png`: original game captures.
 - `assets/`: mod sprites used by the local preview.
+- `PATCH_01.txt` and `PATCH_02.txt`: short English update notes for the first two Workshop patches.
 
 To update the published Steam page, open its author controls and select **Edit title & description**. Paste `STEAM_DESCRIPTION_IMAGES.txt`, save, and check the public rendering. If Steam does not display the externally hosted `[img]` links, add the four section images to the Workshop gallery instead.
 

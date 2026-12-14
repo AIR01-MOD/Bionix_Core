@@ -1,0 +1,9 @@
+Patch 2 — Cleaner mod files
+
+- Renamed the mod to BioniXe — Modular Bionics.
+- Added a screenshot showing an installed BioniXe and its stats.
+- Separated the playable mod (prod) from development files (dev).
+- Removed source artwork, documentation, and build tools from the release folder.
+- Updated build paths and rebuilt the assembly for RimWorld 1.7.
+
+The package ID remains bionix.core, so existing subscriptions and saves keep using the same mod.
