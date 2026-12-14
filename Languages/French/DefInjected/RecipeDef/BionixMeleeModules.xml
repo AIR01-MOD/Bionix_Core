@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BionixMakeModuleMeleePenetration.label>fabriquer un module de pénétration en mêlée</BionixMakeModuleMeleePenetration.label>
+  <BionixMakeModuleMeleeCooldown.label>fabriquer un module de récupération en mêlée</BionixMakeModuleMeleeCooldown.label>
+  <BionixMakeModuleMeleeHit.label>fabriquer un module de précision en mêlée</BionixMakeModuleMeleeHit.label>
+  <BionixMakeModuleMeleeDps.label>fabriquer un module de dégâts par seconde en mêlée</BionixMakeModuleMeleeDps.label>
+</LanguageData>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RecipeDef>
+    <defName>BionixUpgradeBionixModuleMeleePenetration</defName><label>upgrade Melee penetration module</label>
+    <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+    <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+    <ingredients><li><filter><thingDefs><li>BionixModuleMeleePenetration</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>BionixModuleMeleePenetration</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><BionixModuleMeleePenetration>1</BionixModuleMeleePenetration></products><uiIconThing>BionixModuleMeleePenetration</uiIconThing>
+  </RecipeDef>
+  <RecipeDef>
+    <defName>BionixUpgradeBionixModuleMeleeCooldown</defName><label>upgrade Melee cooldown module</label>
+    <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+    <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+    <ingredients><li><filter><thingDefs><li>BionixModuleMeleeCooldown</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>BionixModuleMeleeCooldown</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><BionixModuleMeleeCooldown>1</BionixModuleMeleeCooldown></products><uiIconThing>BionixModuleMeleeCooldown</uiIconThing>
+  </RecipeDef>
+  <RecipeDef>
+    <defName>BionixUpgradeBionixModuleMeleeHit</defName><label>upgrade Melee hit module</label>
+    <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+    <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+    <ingredients><li><filter><thingDefs><li>BionixModuleMeleeHit</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>BionixModuleMeleeHit</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><BionixModuleMeleeHit>1</BionixModuleMeleeHit></products><uiIconThing>BionixModuleMeleeHit</uiIconThing>
+  </RecipeDef>
+  <RecipeDef>
+    <defName>BionixUpgradeBionixModuleMeleeDps</defName><label>upgrade Melee DPS module</label>
+    <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+    <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+    <ingredients><li><filter><thingDefs><li>BionixModuleMeleeDps</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>BionixModuleMeleeDps</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><BionixModuleMeleeDps>1</BionixModuleMeleeDps></products><uiIconThing>BionixModuleMeleeDps</uiIconThing>
+  </RecipeDef>
+</Defs>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BionixNichromeRefined.label>Nichrome pur</BionixNichromeRefined.label>
+  <BionixNichromeRefined.description>Nichrome brut raffiné en cube lisse et dense pour fabriquer les BioniXe et leurs modules. Consommé comme drogue, il restaure 50 Nichrome sans effet temporaire sur les performances.</BionixNichromeRefined.description>
+  <BionixNichromeRaw.label>Nichrome brut</BionixNichromeRaw.label>
+  <BionixNichromeRaw.description>Minerai métallique pâle. Restaure 100 Nichrome, décale les deux seuils de 20 points et augmente le risque de Nichrome Psycho pendant un jour.</BionixNichromeRaw.description>
+  <BionixNichromeCut.label>capsule de Nichrome coupé</BionixNichromeCut.label>
+  <BionixNichromeCut.description>Restaure 10 Nichrome et décale les marges de 10 points pendant un jour.</BionixNichromeCut.description>
+  <BionixNichromeCapsule.label>capsule de Nichrome</BionixNichromeCapsule.label>
+  <BionixNichromeCapsule.description>Restaure 10 Nichrome sans modifier les marges.</BionixNichromeCapsule.description>
+  <BionixNichromePure.label>capsule de Nichrome pur</BionixNichromePure.label>
+  <BionixNichromePure.description>Restaure 10 Nichrome et augmente de 10 % les performances BioniXe et modules pendant un jour.</BionixNichromePure.description>
+  <BionixMineableNichrome.label>Nichrome compacté</BionixMineableNichrome.label>
+  <BionixMineableNichrome.description>Un filon de minerai de Nichrome pâle.</BionixMineableNichrome.description>
+</LanguageData>

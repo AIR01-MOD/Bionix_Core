@@ -1,0 +1,829 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="BodyPartBase">
+    <defName>BionixCore</defName><label>Energy core</label>
+    <description>A compact thoracic reactor on a dedicated socket. It does not replace the torso. Maximum NiXe Energy: 500.</description>
+    <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+    <thingCategories><li>BodyPartsBionic</li></thingCategories>
+    <!-- Match the vanilla bionic item texture, size, and color. -->
+    <graphicData><texPath>Things/Item/Health/HealthItem</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.80</drawSize><color>(189,169,118)</color></graphicData>
+    <!-- A non-durable item must neither deteriorate nor burn indefinitely. -->
+    <statBases><Mass>2</Mass><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+    <costList><Steel>20</Steel><ComponentIndustrial>6</ComponentIndustrial></costList>
+    <comps><li Class="Bionix.Core.CompProperties_BionixSlots"/></comps>
+    <modExtensions><li Class="Bionix.Core.BionixPartExtension"><baseConsumption>0</baseConsumption><baseCapacity>500</baseCapacity><itemDef>BionixCore</itemDef></li></modExtensions>
+  </ThingDef>
+
+  <RecipeDef>
+    <defName>BionixMakeCore</defName>
+    <label>make Energy core</label><jobString>Making Energy core.</jobString>
+    <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat>
+    <unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+    <workSkill>Crafting</workSkill><effectWorking>Smith</effectWorking>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>20</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>6</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><BionixCore>1</BionixCore></products>
+    <uiIconThing>BionixCore</uiIconThing>
+  </RecipeDef>
+
+  <HediffDef ParentName="ImplantHediffBase">
+    <defName>BionixCore</defName><label>Energy core</label><description>&#8203;</description>
+    <hediffClass>Bionix.Core.Hediff_BionixCore</hediffClass>
+    <comps><li Class="Bionix.Core.HediffCompProperties_BionixStatus"/></comps>
+    <modExtensions><li Class="Bionix.Core.BionixPartExtension"><baseConsumption>0</baseConsumption><baseCapacity>500</baseCapacity><itemDef>BionixCore</itemDef></li></modExtensions>
+  </HediffDef>
+
+  <RecipeDef ParentName="SurgeryInstallImplantBase">
+    <defName>BionixInstallCore</defName><label>install Energy core</label>
+    <workerClass>Bionix.Core.Recipe_InstallBionixCore</workerClass><jobString>Installing Energy core.</jobString>
+    <ingredients><li><filter><thingDefs><li>BionixCore</li></thingDefs></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>BionixCore</li></thingDefs></fixedIngredientFilter>
+    <appliedOnFixedBodyParts><li>BionixEnergySocket</li></appliedOnFixedBodyParts>
+    <addsHediff>BionixCore</addsHediff>
+  </RecipeDef>
+
+  <ThingDef ParentName="BodyPartBase">
+    <defName>BionixArm</defName><label>BioniXe arm</label>
+    <description>Base efficiency: 100%. Base NiXe Energy: 100.</description>
+    <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+    <thingCategories><li>BodyPartsBionic</li></thingCategories>
+    <!-- Match the vanilla bionic item texture, size, and color. -->
+    <graphicData><texPath>Things/Item/Health/HealthItem</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.80</drawSize><color>(189,169,118)</color></graphicData>
+    <!-- A non-durable item must neither deteriorate nor burn indefinitely. -->
+    <statBases><Mass>2</Mass><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+    <costList><Steel>18</Steel><ComponentIndustrial>5</ComponentIndustrial></costList>
+    <comps><li Class="Bionix.Core.CompProperties_BionixSlots"/></comps>
+    <modExtensions><li Class="Bionix.Core.BionixPartExtension"><baseConsumption>100</baseConsumption><baseCapacity>0</baseCapacity><itemDef>BionixArm</itemDef></li></modExtensions>
+  </ThingDef>
+
+  <RecipeDef>
+    <defName>BionixMakeArm</defName>
+    <label>make BioniXe arm</label><jobString>Making BioniXe arm.</jobString>
+    <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat>
+    <unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+    <workSkill>Crafting</workSkill><effectWorking>Smith</effectWorking>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>18</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>5</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><BionixArm>1</BionixArm></products>
+    <uiIconThing>BionixArm</uiIconThing>
+  </RecipeDef>
+
+  <HediffDef ParentName="AddedBodyPartBase">
+    <defName>BionixArm</defName><label>BioniXe arm</label><description>&#8203;</description>
+    <hediffClass>Bionix.Core.Hediff_BionixLimb</hediffClass><addedPartProps><solid>true</solid><partEfficiency>1</partEfficiency><betterThanNatural>true</betterThanNatural></addedPartProps>
+    <comps><li Class="Bionix.Core.HediffCompProperties_BionixStatus"/></comps>
+    <modExtensions><li Class="Bionix.Core.BionixPartExtension"><baseConsumption>100</baseConsumption><baseCapacity>0</baseCapacity><itemDef>BionixArm</itemDef></li></modExtensions>
+  </HediffDef>
+
+  <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
+    <defName>BionixInstallArm</defName><label>install BioniXe arm</label>
+    <workerClass>Bionix.Core.Recipe_InstallBionixLimb</workerClass><jobString>Installing BioniXe arm.</jobString>
+    <ingredients><li><filter><thingDefs><li>BionixArm</li></thingDefs></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>BionixArm</li></thingDefs></fixedIngredientFilter>
+    <appliedOnFixedBodyParts><li>Shoulder</li></appliedOnFixedBodyParts>
+    <addsHediff>BionixArm</addsHediff>
+  </RecipeDef>
+
+  <ThingDef ParentName="BodyPartBase">
+    <defName>BionixLeg</defName><label>BioniXe leg</label>
+    <description>Base efficiency: 100%. Base NiXe Energy: 100.</description>
+    <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+    <thingCategories><li>BodyPartsBionic</li></thingCategories>
+    <!-- Match the vanilla bionic item texture, size, and color. -->
+    <graphicData><texPath>Things/Item/Health/HealthItem</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.80</drawSize><color>(189,169,118)</color></graphicData>
+    <!-- A non-durable item must neither deteriorate nor burn indefinitely. -->
+    <statBases><Mass>2</Mass><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+    <costList><Steel>18</Steel><ComponentIndustrial>5</ComponentIndustrial></costList>
+    <comps><li Class="Bionix.Core.CompProperties_BionixSlots"/></comps>
+    <modExtensions><li Class="Bionix.Core.BionixPartExtension"><baseConsumption>100</baseConsumption><baseCapacity>0</baseCapacity><itemDef>BionixLeg</itemDef></li></modExtensions>
+  </ThingDef>
+
+  <RecipeDef>
+    <defName>BionixMakeLeg</defName>
+    <label>make BioniXe leg</label><jobString>Making BioniXe leg.</jobString>
+    <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat>
+    <unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+    <workSkill>Crafting</workSkill><effectWorking>Smith</effectWorking>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>18</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>5</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><BionixLeg>1</BionixLeg></products>
+    <uiIconThing>BionixLeg</uiIconThing>
+  </RecipeDef>
+
+  <HediffDef ParentName="AddedBodyPartBase">
+    <defName>BionixLeg</defName><label>BioniXe leg</label><description>&#8203;</description>
+    <hediffClass>Bionix.Core.Hediff_BionixLimb</hediffClass><addedPartProps><solid>true</solid><partEfficiency>1</partEfficiency><betterThanNatural>true</betterThanNatural></addedPartProps>
+    <comps><li Class="Bionix.Core.HediffCompProperties_BionixStatus"/></comps>
+    <modExtensions><li Class="Bionix.Core.BionixPartExtension"><baseConsumption>100</baseConsumption><baseCapacity>0</baseCapacity><itemDef>BionixLeg</itemDef></li></modExtensions>
+  </HediffDef>
+
+  <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
+    <defName>BionixInstallLeg</defName><label>install BioniXe leg</label>
+    <workerClass>Bionix.Core.Recipe_InstallBionixLimb</workerClass><jobString>Installing BioniXe leg.</jobString>
+    <ingredients><li><filter><thingDefs><li>BionixLeg</li></thingDefs></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>BionixLeg</li></thingDefs></fixedIngredientFilter>
+    <appliedOnFixedBodyParts><li>Leg</li></appliedOnFixedBodyParts>
+    <addsHediff>BionixLeg</addsHediff>
+  </RecipeDef>
+
+  <ThingDef ParentName="BodyPartBase">
+    <defName>BionixEye</defName><label>BioniXe eye</label>
+    <description>Base efficiency: 100%. Base NiXe Energy: 100.</description>
+    <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+    <thingCategories><li>BodyPartsBionic</li></thingCategories>
+    <!-- Match the vanilla bionic item texture, size, and color. -->
+    <graphicData><texPath>Things/Item/Health/HealthItem</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.80</drawSize><color>(189,169,118)</color></graphicData>
+    <!-- A non-durable item must neither deteriorate nor burn indefinitely. -->
+    <statBases><Mass>2</Mass><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+    <costList><Steel>18</Steel><ComponentIndustrial>5</ComponentIndustrial></costList>
+    <comps><li Class="Bionix.Core.CompProperties_BionixSlots"/></comps>
+    <modExtensions><li Class="Bionix.Core.BionixPartExtension"><baseConsumption>100</baseConsumption><baseCapacity>0</baseCapacity><itemDef>BionixEye</itemDef></li></modExtensions>
+  </ThingDef>
+
+  <RecipeDef>
+    <defName>BionixMakeEye</defName>
+    <label>make BioniXe eye</label><jobString>Making BioniXe eye.</jobString>
+    <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat>
+    <unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+    <workSkill>Crafting</workSkill><effectWorking>Smith</effectWorking>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>18</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>5</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><BionixEye>1</BionixEye></products>
+    <uiIconThing>BionixEye</uiIconThing>
+  </RecipeDef>
+
+  <HediffDef ParentName="AddedBodyPartBase">
+    <defName>BionixEye</defName><label>BioniXe eye</label><description>&#8203;</description>
+    <hediffClass>Bionix.Core.Hediff_BionixLimb</hediffClass><addedPartProps><solid>true</solid><partEfficiency>1</partEfficiency><betterThanNatural>true</betterThanNatural></addedPartProps>
+    <comps><li Class="Bionix.Core.HediffCompProperties_BionixStatus"/></comps>
+    <modExtensions><li Class="Bionix.Core.BionixPartExtension"><baseConsumption>100</baseConsumption><baseCapacity>0</baseCapacity><itemDef>BionixEye</itemDef></li></modExtensions>
+  </HediffDef>
+
+  <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
+    <defName>BionixInstallEye</defName><label>install BioniXe eye</label>
+    <workerClass>Bionix.Core.Recipe_InstallBionixLimb</workerClass><jobString>Installing BioniXe eye.</jobString>
+    <ingredients><li><filter><thingDefs><li>BionixEye</li></thingDefs></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>BionixEye</li></thingDefs></fixedIngredientFilter>
+    <appliedOnFixedBodyParts><li>Eye</li></appliedOnFixedBodyParts>
+    <addsHediff>BionixEye</addsHediff>
+  </RecipeDef>
+
+  <ThingDef ParentName="BodyPartBase">
+    <defName>BionixSpine</defName><label>BioniXe spine</label>
+    <description>Base efficiency: 100%. Base NiXe Energy: 100.</description>
+    <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+    <thingCategories><li>BodyPartsBionic</li></thingCategories>
+    <!-- Match the vanilla bionic item texture, size, and color. -->
+    <graphicData><texPath>Things/Item/Health/HealthItem</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.80</drawSize><color>(189,169,118)</color></graphicData>
+    <!-- A non-durable item must neither deteriorate nor burn indefinitely. -->
+    <statBases><Mass>2</Mass><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+    <costList><Steel>20</Steel><ComponentIndustrial>6</ComponentIndustrial></costList>
+    <comps><li Class="Bionix.Core.CompProperties_BionixSlots"/></comps>
+    <modExtensions><li Class="Bionix.Core.BionixPartExtension"><baseConsumption>100</baseConsumption><baseCapacity>0</baseCapacity><itemDef>BionixSpine</itemDef></li></modExtensions>
+  </ThingDef>
+
+  <RecipeDef>
+    <defName>BionixMakeSpine</defName>
+    <label>make BioniXe spine</label><jobString>Making BioniXe spine.</jobString>
+    <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat>
+    <unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+    <workSkill>Crafting</workSkill><effectWorking>Smith</effectWorking>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>20</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>6</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><BionixSpine>1</BionixSpine></products>
+    <uiIconThing>BionixSpine</uiIconThing>
+  </RecipeDef>
+
+  <HediffDef ParentName="AddedBodyPartBase">
+    <defName>BionixSpine</defName><label>BioniXe spine</label><description>&#8203;</description>
+    <hediffClass>Bionix.Core.Hediff_BionixLimb</hediffClass><addedPartProps><solid>true</solid><partEfficiency>1</partEfficiency><betterThanNatural>true</betterThanNatural></addedPartProps>
+    <comps><li Class="Bionix.Core.HediffCompProperties_BionixStatus"/></comps>
+    <modExtensions><li Class="Bionix.Core.BionixPartExtension"><baseConsumption>100</baseConsumption><baseCapacity>0</baseCapacity><itemDef>BionixSpine</itemDef></li></modExtensions>
+  </HediffDef>
+
+  <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
+    <defName>BionixInstallSpine</defName><label>install BioniXe spine</label>
+    <workerClass>Bionix.Core.Recipe_InstallBionixLimb</workerClass><jobString>Installing BioniXe spine.</jobString>
+    <ingredients><li><filter><thingDefs><li>BionixSpine</li></thingDefs></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>BionixSpine</li></thingDefs></fixedIngredientFilter>
+    <appliedOnFixedBodyParts><li>Spine</li></appliedOnFixedBodyParts>
+    <addsHediff>BionixSpine</addsHediff>
+  </RecipeDef>
+
+  <ThingDef ParentName="BodyPartBase">
+    <defName>BionixHeart</defName><label>BioniXe heart</label>
+    <description>Base efficiency: 100%. Base NiXe Energy: 100.</description>
+    <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+    <thingCategories><li>BodyPartsBionic</li></thingCategories>
+    <!-- Match the vanilla bionic item texture, size, and color. -->
+    <graphicData><texPath>Things/Item/Health/HealthItem</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.80</drawSize><color>(189,169,118)</color></graphicData>
+    <!-- A non-durable item must neither deteriorate nor burn indefinitely. -->
+    <statBases><Mass>2</Mass><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+    <costList><Steel>18</Steel><ComponentIndustrial>5</ComponentIndustrial></costList>
+    <comps><li Class="Bionix.Core.CompProperties_BionixSlots"/></comps>
+    <modExtensions><li Class="Bionix.Core.BionixPartExtension"><baseConsumption>100</baseConsumption><baseCapacity>0</baseCapacity><itemDef>BionixHeart</itemDef></li></modExtensions>
+  </ThingDef>
+
+  <RecipeDef>
+    <defName>BionixMakeHeart</defName>
+    <label>make BioniXe heart</label><jobString>Making BioniXe heart.</jobString>
+    <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat>
+    <unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+    <workSkill>Crafting</workSkill><effectWorking>Smith</effectWorking>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>18</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>5</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><BionixHeart>1</BionixHeart></products>
+    <uiIconThing>BionixHeart</uiIconThing>
+  </RecipeDef>
+
+  <HediffDef ParentName="AddedBodyPartBase">
+    <defName>BionixHeart</defName><label>BioniXe heart</label><description>&#8203;</description>
+    <hediffClass>Bionix.Core.Hediff_BionixLimb</hediffClass><addedPartProps><solid>true</solid><partEfficiency>1</partEfficiency><betterThanNatural>true</betterThanNatural></addedPartProps>
+    <comps><li Class="Bionix.Core.HediffCompProperties_BionixStatus"/></comps>
+    <modExtensions><li Class="Bionix.Core.BionixPartExtension"><baseConsumption>100</baseConsumption><baseCapacity>0</baseCapacity><itemDef>BionixHeart</itemDef></li></modExtensions>
+  </HediffDef>
+
+  <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
+    <defName>BionixInstallHeart</defName><label>install BioniXe heart</label>
+    <workerClass>Bionix.Core.Recipe_InstallBionixLimb</workerClass><jobString>Installing BioniXe heart.</jobString>
+    <ingredients><li><filter><thingDefs><li>BionixHeart</li></thingDefs></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>BionixHeart</li></thingDefs></fixedIngredientFilter>
+    <appliedOnFixedBodyParts><li>Heart</li></appliedOnFixedBodyParts>
+    <addsHediff>BionixHeart</addsHediff>
+  </RecipeDef>
+
+  <ThingDef ParentName="BodyPartBase">
+    <defName>BionixStomach</defName><label>BioniXe stomach</label>
+    <description>Base efficiency: 100%. Base NiXe Energy: 100.</description>
+    <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+    <thingCategories><li>BodyPartsBionic</li></thingCategories>
+    <!-- Match the vanilla bionic item texture, size, and color. -->
+    <graphicData><texPath>Things/Item/Health/HealthItem</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.80</drawSize><color>(189,169,118)</color></graphicData>
+    <!-- A non-durable item must neither deteriorate nor burn indefinitely. -->
+    <statBases><Mass>2</Mass><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+    <costList><Steel>18</Steel><ComponentIndustrial>5</ComponentIndustrial></costList>
+    <comps><li Class="Bionix.Core.CompProperties_BionixSlots"/></comps>
+    <modExtensions><li Class="Bionix.Core.BionixPartExtension"><baseConsumption>100</baseConsumption><baseCapacity>0</baseCapacity><itemDef>BionixStomach</itemDef></li></modExtensions>
+  </ThingDef>
+
+  <RecipeDef>
+    <defName>BionixMakeStomach</defName>
+    <label>make BioniXe stomach</label><jobString>Making BioniXe stomach.</jobString>
+    <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat>
+    <unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+    <workSkill>Crafting</workSkill><effectWorking>Smith</effectWorking>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>18</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>5</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><BionixStomach>1</BionixStomach></products>
+    <uiIconThing>BionixStomach</uiIconThing>
+  </RecipeDef>
+
+  <HediffDef ParentName="AddedBodyPartBase">
+    <defName>BionixStomach</defName><label>BioniXe stomach</label><description>&#8203;</description>
+    <hediffClass>Bionix.Core.Hediff_BionixLimb</hediffClass><addedPartProps><solid>true</solid><partEfficiency>1</partEfficiency><betterThanNatural>true</betterThanNatural></addedPartProps>
+    <comps><li Class="Bionix.Core.HediffCompProperties_BionixStatus"/></comps>
+    <modExtensions><li Class="Bionix.Core.BionixPartExtension"><baseConsumption>100</baseConsumption><baseCapacity>0</baseCapacity><itemDef>BionixStomach</itemDef></li></modExtensions>
+  </HediffDef>
+
+  <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
+    <defName>BionixInstallStomach</defName><label>install BioniXe stomach</label>
+    <workerClass>Bionix.Core.Recipe_InstallBionixLimb</workerClass><jobString>Installing BioniXe stomach.</jobString>
+    <ingredients><li><filter><thingDefs><li>BionixStomach</li></thingDefs></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>BionixStomach</li></thingDefs></fixedIngredientFilter>
+    <appliedOnFixedBodyParts><li>Stomach</li></appliedOnFixedBodyParts>
+    <addsHediff>BionixStomach</addsHediff>
+  </RecipeDef>
+
+  <ThingDef ParentName="BodyPartBase">
+    <defName>BionixEar</defName><label>BioniXe ear</label>
+    <description>Base efficiency: 100%. Base NiXe Energy: 100.</description>
+    <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+    <thingCategories><li>BodyPartsBionic</li></thingCategories>
+    <!-- Match the vanilla bionic item texture, size, and color. -->
+    <graphicData><texPath>Things/Item/Health/HealthItem</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.80</drawSize><color>(189,169,118)</color></graphicData>
+    <!-- A non-durable item must neither deteriorate nor burn indefinitely. -->
+    <statBases><Mass>2</Mass><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+    <costList><Steel>18</Steel><ComponentIndustrial>5</ComponentIndustrial></costList>
+    <comps><li Class="Bionix.Core.CompProperties_BionixSlots"/></comps>
+    <modExtensions><li Class="Bionix.Core.BionixPartExtension"><baseConsumption>100</baseConsumption><baseCapacity>0</baseCapacity><itemDef>BionixEar</itemDef></li></modExtensions>
+  </ThingDef>
+
+  <RecipeDef>
+    <defName>BionixMakeEar</defName>
+    <label>make BioniXe ear</label><jobString>Making BioniXe ear.</jobString>
+    <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat>
+    <unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+    <workSkill>Crafting</workSkill><effectWorking>Smith</effectWorking>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>18</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>5</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><BionixEar>1</BionixEar></products>
+    <uiIconThing>BionixEar</uiIconThing>
+  </RecipeDef>
+
+  <HediffDef ParentName="AddedBodyPartBase">
+    <defName>BionixEar</defName><label>BioniXe ear</label><description>&#8203;</description>
+    <hediffClass>Bionix.Core.Hediff_BionixLimb</hediffClass><addedPartProps><solid>true</solid><partEfficiency>1</partEfficiency><betterThanNatural>true</betterThanNatural></addedPartProps>
+    <comps><li Class="Bionix.Core.HediffCompProperties_BionixStatus"/></comps>
+    <modExtensions><li Class="Bionix.Core.BionixPartExtension"><baseConsumption>100</baseConsumption><baseCapacity>0</baseCapacity><itemDef>BionixEar</itemDef></li></modExtensions>
+  </HediffDef>
+
+  <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
+    <defName>BionixInstallEar</defName><label>install BioniXe ear</label>
+    <workerClass>Bionix.Core.Recipe_InstallBionixLimb</workerClass><jobString>Installing BioniXe ear.</jobString>
+    <ingredients><li><filter><thingDefs><li>BionixEar</li></thingDefs></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>BionixEar</li></thingDefs></fixedIngredientFilter>
+    <appliedOnFixedBodyParts><li>Ear</li></appliedOnFixedBodyParts>
+    <addsHediff>BionixEar</addsHediff>
+  </RecipeDef>
+
+  <ThingDef ParentName="BodyPartBase">
+    <defName>BionixTongue</defName><label>BioniXe tongue</label>
+    <description>Base efficiency: 100%. Base NiXe Energy: 100.</description>
+    <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+    <thingCategories><li>BodyPartsBionic</li></thingCategories>
+    <!-- Match the vanilla bionic item texture, size, and color. -->
+    <graphicData><texPath>Things/Item/Health/HealthItem</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.80</drawSize><color>(189,169,118)</color></graphicData>
+    <!-- A non-durable item must neither deteriorate nor burn indefinitely. -->
+    <statBases><Mass>2</Mass><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+    <costList><Steel>18</Steel><ComponentIndustrial>5</ComponentIndustrial></costList>
+    <comps><li Class="Bionix.Core.CompProperties_BionixSlots"/></comps>
+    <modExtensions><li Class="Bionix.Core.BionixPartExtension"><baseConsumption>100</baseConsumption><baseCapacity>0</baseCapacity><itemDef>BionixTongue</itemDef></li></modExtensions>
+  </ThingDef>
+
+  <RecipeDef>
+    <defName>BionixMakeTongue</defName>
+    <label>make BioniXe tongue</label><jobString>Making BioniXe tongue.</jobString>
+    <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat>
+    <unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+    <workSkill>Crafting</workSkill><effectWorking>Smith</effectWorking>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>18</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>5</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><BionixTongue>1</BionixTongue></products>
+    <uiIconThing>BionixTongue</uiIconThing>
+  </RecipeDef>
+
+  <HediffDef ParentName="AddedBodyPartBase">
+    <defName>BionixTongue</defName><label>BioniXe tongue</label><description>&#8203;</description>
+    <hediffClass>Bionix.Core.Hediff_BionixLimb</hediffClass><addedPartProps><solid>true</solid><partEfficiency>1</partEfficiency><betterThanNatural>true</betterThanNatural></addedPartProps>
+    <comps><li Class="Bionix.Core.HediffCompProperties_BionixStatus"/></comps>
+    <modExtensions><li Class="Bionix.Core.BionixPartExtension"><baseConsumption>100</baseConsumption><baseCapacity>0</baseCapacity><itemDef>BionixTongue</itemDef></li></modExtensions>
+  </HediffDef>
+
+  <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
+    <defName>BionixInstallTongue</defName><label>install BioniXe tongue</label>
+    <workerClass>Bionix.Core.Recipe_InstallBionixLimb</workerClass><jobString>Installing BioniXe tongue.</jobString>
+    <ingredients><li><filter><thingDefs><li>BionixTongue</li></thingDefs></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>BionixTongue</li></thingDefs></fixedIngredientFilter>
+    <appliedOnFixedBodyParts><li>Tongue</li></appliedOnFixedBodyParts>
+    <addsHediff>BionixTongue</addsHediff>
+  </RecipeDef>
+
+  <ThingDef ParentName="BodyPartBase">
+    <defName>BionixJaw</defName><label>BioniXe jaw</label>
+    <description>Base efficiency: 100%. Base NiXe Energy: 100.</description>
+    <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+    <thingCategories><li>BodyPartsBionic</li></thingCategories>
+    <!-- Match the vanilla bionic item texture, size, and color. -->
+    <graphicData><texPath>Things/Item/Health/HealthItem</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.80</drawSize><color>(189,169,118)</color></graphicData>
+    <!-- A non-durable item must neither deteriorate nor burn indefinitely. -->
+    <statBases><Mass>2</Mass><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+    <costList><Steel>18</Steel><ComponentIndustrial>5</ComponentIndustrial></costList>
+    <comps><li Class="Bionix.Core.CompProperties_BionixSlots"/></comps>
+    <modExtensions><li Class="Bionix.Core.BionixPartExtension"><baseConsumption>100</baseConsumption><baseCapacity>0</baseCapacity><itemDef>BionixJaw</itemDef></li></modExtensions>
+  </ThingDef>
+
+  <RecipeDef>
+    <defName>BionixMakeJaw</defName>
+    <label>make BioniXe jaw</label><jobString>Making BioniXe jaw.</jobString>
+    <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat>
+    <unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+    <workSkill>Crafting</workSkill><effectWorking>Smith</effectWorking>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>18</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>5</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><BionixJaw>1</BionixJaw></products>
+    <uiIconThing>BionixJaw</uiIconThing>
+  </RecipeDef>
+
+  <HediffDef ParentName="AddedBodyPartBase">
+    <defName>BionixJaw</defName><label>BioniXe jaw</label><description>&#8203;</description>
+    <hediffClass>Bionix.Core.Hediff_BionixLimb</hediffClass><addedPartProps><solid>true</solid><partEfficiency>1</partEfficiency><betterThanNatural>true</betterThanNatural></addedPartProps>
+    <comps><li Class="Bionix.Core.HediffCompProperties_BionixStatus"/></comps>
+    <modExtensions><li Class="Bionix.Core.BionixPartExtension"><baseConsumption>100</baseConsumption><baseCapacity>0</baseCapacity><itemDef>BionixJaw</itemDef></li></modExtensions>
+  </HediffDef>
+
+  <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
+    <defName>BionixInstallJaw</defName><label>install BioniXe jaw</label>
+    <workerClass>Bionix.Core.Recipe_InstallBionixLimb</workerClass><jobString>Installing BioniXe jaw.</jobString>
+    <ingredients><li><filter><thingDefs><li>BionixJaw</li></thingDefs></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>BionixJaw</li></thingDefs></fixedIngredientFilter>
+    <appliedOnFixedBodyParts><li>Jaw</li></appliedOnFixedBodyParts>
+    <addsHediff>BionixJaw</addsHediff>
+  </RecipeDef>
+
+  <ThingDef ParentName="BodyPartBase">
+    <defName>BionixNose</defName><label>BioniXe nose</label>
+    <description>Base efficiency: 100%. Base NiXe Energy: 100.</description>
+    <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+    <thingCategories><li>BodyPartsBionic</li></thingCategories>
+    <!-- Match the vanilla bionic item texture, size, and color. -->
+    <graphicData><texPath>Things/Item/Health/HealthItem</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.80</drawSize><color>(189,169,118)</color></graphicData>
+    <!-- A non-durable item must neither deteriorate nor burn indefinitely. -->
+    <statBases><Mass>2</Mass><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+    <costList><Steel>18</Steel><ComponentIndustrial>5</ComponentIndustrial></costList>
+    <comps><li Class="Bionix.Core.CompProperties_BionixSlots"/></comps>
+    <modExtensions><li Class="Bionix.Core.BionixPartExtension"><baseConsumption>100</baseConsumption><baseCapacity>0</baseCapacity><itemDef>BionixNose</itemDef></li></modExtensions>
+  </ThingDef>
+
+  <RecipeDef>
+    <defName>BionixMakeNose</defName>
+    <label>make BioniXe nose</label><jobString>Making BioniXe nose.</jobString>
+    <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat>
+    <unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+    <workSkill>Crafting</workSkill><effectWorking>Smith</effectWorking>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>18</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>5</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><BionixNose>1</BionixNose></products>
+    <uiIconThing>BionixNose</uiIconThing>
+  </RecipeDef>
+
+  <HediffDef ParentName="AddedBodyPartBase">
+    <defName>BionixNose</defName><label>BioniXe nose</label><description>&#8203;</description>
+    <hediffClass>Bionix.Core.Hediff_BionixLimb</hediffClass><addedPartProps><solid>true</solid><partEfficiency>1</partEfficiency><betterThanNatural>true</betterThanNatural></addedPartProps>
+    <comps><li Class="Bionix.Core.HediffCompProperties_BionixStatus"/></comps>
+    <modExtensions><li Class="Bionix.Core.BionixPartExtension"><baseConsumption>100</baseConsumption><baseCapacity>0</baseCapacity><itemDef>BionixNose</itemDef></li></modExtensions>
+  </HediffDef>
+
+  <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
+    <defName>BionixInstallNose</defName><label>install BioniXe nose</label>
+    <workerClass>Bionix.Core.Recipe_InstallBionixLimb</workerClass><jobString>Installing BioniXe nose.</jobString>
+    <ingredients><li><filter><thingDefs><li>BionixNose</li></thingDefs></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>BionixNose</li></thingDefs></fixedIngredientFilter>
+    <appliedOnFixedBodyParts><li>Nose</li></appliedOnFixedBodyParts>
+    <addsHediff>BionixNose</addsHediff>
+  </RecipeDef>
+
+  <ThingDef ParentName="BodyPartBase">
+    <defName>BionixHand</defName><label>BioniXe hand</label>
+    <description>Base efficiency: 100%. Base NiXe Energy: 100.</description>
+    <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+    <thingCategories><li>BodyPartsBionic</li></thingCategories>
+    <!-- Match the vanilla bionic item texture, size, and color. -->
+    <graphicData><texPath>Things/Item/Health/HealthItem</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.80</drawSize><color>(189,169,118)</color></graphicData>
+    <!-- A non-durable item must neither deteriorate nor burn indefinitely. -->
+    <statBases><Mass>2</Mass><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+    <costList><Steel>18</Steel><ComponentIndustrial>5</ComponentIndustrial></costList>
+    <comps><li Class="Bionix.Core.CompProperties_BionixSlots"/></comps>
+    <modExtensions><li Class="Bionix.Core.BionixPartExtension"><baseConsumption>100</baseConsumption><baseCapacity>0</baseCapacity><itemDef>BionixHand</itemDef></li></modExtensions>
+  </ThingDef>
+
+  <RecipeDef>
+    <defName>BionixMakeHand</defName>
+    <label>make BioniXe hand</label><jobString>Making BioniXe hand.</jobString>
+    <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat>
+    <unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+    <workSkill>Crafting</workSkill><effectWorking>Smith</effectWorking>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>18</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>5</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><BionixHand>1</BionixHand></products>
+    <uiIconThing>BionixHand</uiIconThing>
+  </RecipeDef>
+
+  <HediffDef ParentName="AddedBodyPartBase">
+    <defName>BionixHand</defName><label>BioniXe hand</label><description>&#8203;</description>
+    <hediffClass>Bionix.Core.Hediff_BionixLimb</hediffClass><addedPartProps><solid>true</solid><partEfficiency>1</partEfficiency><betterThanNatural>true</betterThanNatural></addedPartProps>
+    <comps><li Class="Bionix.Core.HediffCompProperties_BionixStatus"/></comps>
+    <modExtensions><li Class="Bionix.Core.BionixPartExtension"><baseConsumption>100</baseConsumption><baseCapacity>0</baseCapacity><itemDef>BionixHand</itemDef></li></modExtensions>
+  </HediffDef>
+
+  <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
+    <defName>BionixInstallHand</defName><label>install BioniXe hand</label>
+    <workerClass>Bionix.Core.Recipe_InstallBionixLimb</workerClass><jobString>Installing BioniXe hand.</jobString>
+    <ingredients><li><filter><thingDefs><li>BionixHand</li></thingDefs></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>BionixHand</li></thingDefs></fixedIngredientFilter>
+    <appliedOnFixedBodyParts><li>Hand</li></appliedOnFixedBodyParts>
+    <addsHediff>BionixHand</addsHediff>
+  </RecipeDef>
+
+  <ThingDef ParentName="BodyPartBase">
+    <defName>BionixKidney</defName><label>BioniXe kidney</label>
+    <description>Base efficiency: 100%. Base NiXe Energy: 100.</description>
+    <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+    <thingCategories><li>BodyPartsBionic</li></thingCategories>
+    <!-- Match the vanilla bionic item texture, size, and color. -->
+    <graphicData><texPath>Things/Item/Health/HealthItem</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.80</drawSize><color>(189,169,118)</color></graphicData>
+    <!-- A non-durable item must neither deteriorate nor burn indefinitely. -->
+    <statBases><Mass>2</Mass><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+    <costList><Steel>18</Steel><ComponentIndustrial>5</ComponentIndustrial></costList>
+    <comps><li Class="Bionix.Core.CompProperties_BionixSlots"/></comps>
+    <modExtensions><li Class="Bionix.Core.BionixPartExtension"><baseConsumption>100</baseConsumption><baseCapacity>0</baseCapacity><itemDef>BionixKidney</itemDef></li></modExtensions>
+  </ThingDef>
+
+  <RecipeDef>
+    <defName>BionixMakeKidney</defName>
+    <label>make BioniXe kidney</label><jobString>Making BioniXe kidney.</jobString>
+    <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat>
+    <unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+    <workSkill>Crafting</workSkill><effectWorking>Smith</effectWorking>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>18</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>5</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><BionixKidney>1</BionixKidney></products>
+    <uiIconThing>BionixKidney</uiIconThing>
+  </RecipeDef>
+
+  <HediffDef ParentName="AddedBodyPartBase">
+    <defName>BionixKidney</defName><label>BioniXe kidney</label><description>&#8203;</description>
+    <hediffClass>Bionix.Core.Hediff_BionixLimb</hediffClass><addedPartProps><solid>true</solid><partEfficiency>1</partEfficiency><betterThanNatural>true</betterThanNatural></addedPartProps>
+    <comps><li Class="Bionix.Core.HediffCompProperties_BionixStatus"/></comps>
+    <modExtensions><li Class="Bionix.Core.BionixPartExtension"><baseConsumption>100</baseConsumption><baseCapacity>0</baseCapacity><itemDef>BionixKidney</itemDef></li></modExtensions>
+  </HediffDef>
+
+  <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
+    <defName>BionixInstallKidney</defName><label>install BioniXe kidney</label>
+    <workerClass>Bionix.Core.Recipe_InstallBionixLimb</workerClass><jobString>Installing BioniXe kidney.</jobString>
+    <ingredients><li><filter><thingDefs><li>BionixKidney</li></thingDefs></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>BionixKidney</li></thingDefs></fixedIngredientFilter>
+    <appliedOnFixedBodyParts><li>Kidney</li></appliedOnFixedBodyParts>
+    <addsHediff>BionixKidney</addsHediff>
+  </RecipeDef>
+
+  <ThingDef ParentName="BodyPartBase">
+    <defName>BionixLung</defName><label>BioniXe lung</label>
+    <description>Base efficiency: 100%. Base NiXe Energy: 100.</description>
+    <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+    <thingCategories><li>BodyPartsBionic</li></thingCategories>
+    <!-- Match the vanilla bionic item texture, size, and color. -->
+    <graphicData><texPath>Things/Item/Health/HealthItem</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.80</drawSize><color>(189,169,118)</color></graphicData>
+    <!-- A non-durable item must neither deteriorate nor burn indefinitely. -->
+    <statBases><Mass>2</Mass><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+    <costList><Steel>18</Steel><ComponentIndustrial>5</ComponentIndustrial></costList>
+    <comps><li Class="Bionix.Core.CompProperties_BionixSlots"/></comps>
+    <modExtensions><li Class="Bionix.Core.BionixPartExtension"><baseConsumption>100</baseConsumption><baseCapacity>0</baseCapacity><itemDef>BionixLung</itemDef></li></modExtensions>
+  </ThingDef>
+
+  <RecipeDef>
+    <defName>BionixMakeLung</defName>
+    <label>make BioniXe lung</label><jobString>Making BioniXe lung.</jobString>
+    <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat>
+    <unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+    <workSkill>Crafting</workSkill><effectWorking>Smith</effectWorking>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>18</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>5</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><BionixLung>1</BionixLung></products>
+    <uiIconThing>BionixLung</uiIconThing>
+  </RecipeDef>
+
+  <HediffDef ParentName="AddedBodyPartBase">
+    <defName>BionixLung</defName><label>BioniXe lung</label><description>&#8203;</description>
+    <hediffClass>Bionix.Core.Hediff_BionixLimb</hediffClass><addedPartProps><solid>true</solid><partEfficiency>1</partEfficiency><betterThanNatural>true</betterThanNatural></addedPartProps>
+    <comps><li Class="Bionix.Core.HediffCompProperties_BionixStatus"/></comps>
+    <modExtensions><li Class="Bionix.Core.BionixPartExtension"><baseConsumption>100</baseConsumption><baseCapacity>0</baseCapacity><itemDef>BionixLung</itemDef></li></modExtensions>
+  </HediffDef>
+
+  <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
+    <defName>BionixInstallLung</defName><label>install BioniXe lung</label>
+    <workerClass>Bionix.Core.Recipe_InstallBionixLimb</workerClass><jobString>Installing BioniXe lung.</jobString>
+    <ingredients><li><filter><thingDefs><li>BionixLung</li></thingDefs></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>BionixLung</li></thingDefs></fixedIngredientFilter>
+    <appliedOnFixedBodyParts><li>Lung</li></appliedOnFixedBodyParts>
+    <addsHediff>BionixLung</addsHediff>
+  </RecipeDef>
+
+  <ThingDef ParentName="BodyPartBase">
+    <defName>BionixBrain</defName><label>BioniXe brain interface</label>
+    <description>Base efficiency: 100%. Base NiXe Energy: 100.</description>
+    <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+    <thingCategories><li>BodyPartsBionic</li></thingCategories>
+    <!-- Match the vanilla bionic item texture, size, and color. -->
+    <graphicData><texPath>Things/Item/Health/HealthItem</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.80</drawSize><color>(189,169,118)</color></graphicData>
+    <!-- A non-durable item must neither deteriorate nor burn indefinitely. -->
+    <statBases><Mass>2</Mass><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+    <costList><Steel>20</Steel><ComponentIndustrial>6</ComponentIndustrial></costList>
+    <comps><li Class="Bionix.Core.CompProperties_BionixSlots"/></comps>
+    <modExtensions><li Class="Bionix.Core.BionixPartExtension"><baseConsumption>100</baseConsumption><baseCapacity>0</baseCapacity><itemDef>BionixBrain</itemDef><allowGenericModules>false</allowGenericModules></li></modExtensions>
+  </ThingDef>
+
+  <RecipeDef>
+    <defName>BionixMakeBrain</defName>
+    <label>make BioniXe brain interface</label><jobString>Making BioniXe brain interface.</jobString>
+    <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat>
+    <unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+    <workSkill>Crafting</workSkill><effectWorking>Smith</effectWorking>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>20</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>6</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><BionixBrain>1</BionixBrain></products>
+    <uiIconThing>BionixBrain</uiIconThing>
+  </RecipeDef>
+
+  <HediffDef ParentName="ImplantHediffBase">
+    <defName>BionixBrain</defName><label>BioniXe brain interface</label><description>&#8203;</description>
+    <hediffClass>Bionix.Core.Hediff_BionixCore</hediffClass>
+    <comps><li Class="Bionix.Core.HediffCompProperties_BionixStatus"/></comps>
+    <modExtensions><li Class="Bionix.Core.BionixPartExtension"><baseConsumption>100</baseConsumption><baseCapacity>0</baseCapacity><itemDef>BionixBrain</itemDef><allowGenericModules>false</allowGenericModules></li></modExtensions>
+  </HediffDef>
+
+  <RecipeDef ParentName="SurgeryInstallImplantBase">
+    <defName>BionixInstallBrain</defName><label>install BioniXe brain interface</label>
+    <workerClass>Bionix.Core.Recipe_InstallBionixCore</workerClass><jobString>Installing BioniXe brain interface.</jobString>
+    <ingredients><li><filter><thingDefs><li>BionixBrain</li></thingDefs></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>BionixBrain</li></thingDefs></fixedIngredientFilter>
+    <appliedOnFixedBodyParts><li>Brain</li></appliedOnFixedBodyParts>
+    <addsHediff>BionixBrain</addsHediff>
+  </RecipeDef>
+
+  <ThingDef ParentName="BodyPartBase">
+    <defName>BionixEfficiency1</defName><label>efficiency module</label>
+    <!-- Legacy numerical defNames are kept so existing saves retain their add-ons. -->
+    <ignoreConfigErrors>true</ignoreConfigErrors>
+    <description>Reduces NiXe Energy use by a percentage. The exact value follows mod settings.</description>
+    <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+    <thingCategories><li>BodyPartsBionic</li></thingCategories>
+    <graphicData><texPath>Bionix/Modules/BionixEfficiency1</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+    <costList><Steel>8</Steel><ComponentIndustrial>2</ComponentIndustrial></costList>
+    <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+    <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Efficiency</kind><hasMk>true</hasMk><energyCost>5</energyCost></li></modExtensions>
+  </ThingDef>
+
+  <RecipeDef>
+    <defName>BionixMakeEfficiency1</defName>
+    <label>make efficiency module</label><jobString>Making efficiency module.</jobString>
+    <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat>
+    <unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+    <workSkill>Crafting</workSkill><effectWorking>Smith</effectWorking>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>8</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><BionixEfficiency1>1</BionixEfficiency1></products>
+  </RecipeDef>
+
+  <ThingDef ParentName="BodyPartBase">
+    <defName>BionixPerformance1</defName><label>performance module</label>
+    <!-- Legacy numerical defNames are kept so existing saves retain their add-ons. -->
+    <ignoreConfigErrors>true</ignoreConfigErrors>
+    <description>Increases efficiency and NiXe Energy use. The exact values follow mod settings.</description>
+    <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+    <thingCategories><li>BodyPartsBionic</li></thingCategories>
+    <graphicData><texPath>Bionix/Modules/BionixPerformance1</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+    <costList><Steel>8</Steel><ComponentIndustrial>2</ComponentIndustrial></costList>
+    <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+    <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Performance</kind><hasMk>true</hasMk><energyCost>10</energyCost></li></modExtensions>
+  </ThingDef>
+
+  <RecipeDef>
+    <defName>BionixMakePerformance1</defName>
+    <label>make performance module</label><jobString>Making performance module.</jobString>
+    <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat>
+    <unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+    <workSkill>Crafting</workSkill><effectWorking>Smith</effectWorking>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>8</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><BionixPerformance1>1</BionixPerformance1></products>
+  </RecipeDef>
+
+  <ThingDef ParentName="BodyPartBase">
+    <defName>BionixBattery1</defName><label>battery</label>
+    <!-- Legacy numerical defNames are kept so existing saves retain their add-ons. -->
+    <ignoreConfigErrors>true</ignoreConfigErrors>
+    <description>Increases maximum NiXe Energy. The exact value follows mod settings.</description>
+    <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+    <thingCategories><li>BodyPartsBionic</li></thingCategories>
+    <graphicData><texPath>Bionix/Modules/BionixBattery1</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+    <costList><Steel>10</Steel><ComponentIndustrial>3</ComponentIndustrial></costList>
+    <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+    <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Battery</kind><hasMk>true</hasMk><allowedParts>BionixCore,BionixHeart</allowedParts></li></modExtensions>
+  </ThingDef>
+
+  <RecipeDef>
+    <defName>BionixMakeBattery1</defName>
+    <label>make battery</label><jobString>Making battery.</jobString>
+    <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat>
+    <unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+    <workSkill>Crafting</workSkill><effectWorking>Smith</effectWorking>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>10</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>3</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><BionixBattery1>1</BionixBattery1></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="SurgeryFlesh">
+    <defName>BionixChangeSlot1</defName><label>change BioniXe slot 1</label>
+    <workerClass>Bionix.Core.Recipe_ChangeBionixSlot</workerClass>
+    <workAmount>1800</workAmount><workSkill>Medicine</workSkill><workSpeedStat>MedicalOperationSpeed</workSpeedStat>
+    <surgeryOutcomeEffect>SurgeryOutcomeBase</surgeryOutcomeEffect>
+    <jobString>Configuring BioniXe module.</jobString>
+    <ingredients><li><filter><categories><li>Medicine</li></categories></filter><count>1</count></li><li><filter><thingDefs><li>BionixEfficiency1</li><li>BionixPerformance1</li><li>BionixBattery1</li></thingDefs></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><categories><li>Medicine</li></categories><thingDefs><li>BionixEfficiency1</li><li>BionixPerformance1</li><li>BionixBattery1</li></thingDefs></fixedIngredientFilter>
+    <appliedOnFixedBodyParts><li>BionixEnergySocket</li><li>Shoulder</li><li>Leg</li><li>Eye</li><li>Spine</li><li>Heart</li><li>Stomach</li><li>Ear</li><li>Tongue</li><li>Jaw</li><li>Nose</li><li>Hand</li><li>Kidney</li><li>Lung</li><li>Brain</li></appliedOnFixedBodyParts>
+  </RecipeDef>
+
+  <RecipeDef ParentName="SurgeryFlesh">
+    <defName>BionixClearSlot1</defName><label>clear BioniXe slot 1</label>
+    <workerClass>Bionix.Core.Recipe_ClearBionixSlot</workerClass>
+    <workAmount>1800</workAmount><workSkill>Medicine</workSkill><workSpeedStat>MedicalOperationSpeed</workSpeedStat>
+    <surgeryOutcomeEffect>SurgeryOutcomeBase</surgeryOutcomeEffect>
+    <jobString>Removing BioniXe module.</jobString>
+    <ingredients><li><filter><categories><li>Medicine</li></categories></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><categories><li>Medicine</li></categories></fixedIngredientFilter>
+    <appliedOnFixedBodyParts><li>BionixEnergySocket</li><li>Shoulder</li><li>Leg</li><li>Eye</li><li>Spine</li><li>Heart</li><li>Stomach</li><li>Ear</li><li>Tongue</li><li>Jaw</li><li>Nose</li><li>Hand</li><li>Kidney</li><li>Lung</li><li>Brain</li></appliedOnFixedBodyParts>
+  </RecipeDef>
+
+  <RecipeDef ParentName="SurgeryFlesh">
+    <defName>BionixChangeSlot2</defName><label>change BioniXe slot 2</label>
+    <workerClass>Bionix.Core.Recipe_ChangeBionixSlot</workerClass>
+    <workAmount>1800</workAmount><workSkill>Medicine</workSkill><workSpeedStat>MedicalOperationSpeed</workSpeedStat>
+    <surgeryOutcomeEffect>SurgeryOutcomeBase</surgeryOutcomeEffect>
+    <jobString>Configuring BioniXe module.</jobString>
+    <ingredients><li><filter><categories><li>Medicine</li></categories></filter><count>1</count></li><li><filter><thingDefs><li>BionixEfficiency1</li><li>BionixPerformance1</li><li>BionixBattery1</li></thingDefs></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><categories><li>Medicine</li></categories><thingDefs><li>BionixEfficiency1</li><li>BionixPerformance1</li><li>BionixBattery1</li></thingDefs></fixedIngredientFilter>
+    <appliedOnFixedBodyParts><li>BionixEnergySocket</li><li>Shoulder</li><li>Leg</li><li>Eye</li><li>Spine</li><li>Heart</li><li>Stomach</li><li>Ear</li><li>Tongue</li><li>Jaw</li><li>Nose</li><li>Hand</li><li>Kidney</li><li>Lung</li><li>Brain</li></appliedOnFixedBodyParts>
+  </RecipeDef>
+
+  <RecipeDef ParentName="SurgeryFlesh">
+    <defName>BionixClearSlot2</defName><label>clear BioniXe slot 2</label>
+    <workerClass>Bionix.Core.Recipe_ClearBionixSlot</workerClass>
+    <workAmount>1800</workAmount><workSkill>Medicine</workSkill><workSpeedStat>MedicalOperationSpeed</workSpeedStat>
+    <surgeryOutcomeEffect>SurgeryOutcomeBase</surgeryOutcomeEffect>
+    <jobString>Removing BioniXe module.</jobString>
+    <ingredients><li><filter><categories><li>Medicine</li></categories></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><categories><li>Medicine</li></categories></fixedIngredientFilter>
+    <appliedOnFixedBodyParts><li>BionixEnergySocket</li><li>Shoulder</li><li>Leg</li><li>Eye</li><li>Spine</li><li>Heart</li><li>Stomach</li><li>Ear</li><li>Tongue</li><li>Jaw</li><li>Nose</li><li>Hand</li><li>Kidney</li><li>Lung</li><li>Brain</li></appliedOnFixedBodyParts>
+  </RecipeDef>
+
+  <RecipeDef ParentName="SurgeryFlesh">
+    <defName>BionixConfigureSlots</defName><label>configure BioniXe slots</label>
+    <workerClass>Bionix.Core.Recipe_ConfigureBionix</workerClass>
+    <workAmount>2000</workAmount><workSkill>Medicine</workSkill><workSpeedStat>MedicalOperationSpeed</workSpeedStat>
+    <surgeryOutcomeEffect>SurgeryOutcomeBase</surgeryOutcomeEffect>
+    <jobString>Configuring BioniXe add-ons.</jobString>
+    <!-- Modules are uniqueRequiredIngredients on the medical bill. -->
+    <ingredients><li><filter><categories><li>Medicine</li></categories></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><categories><li>Medicine</li></categories></fixedIngredientFilter>
+    <appliedOnFixedBodyParts><li>BionixEnergySocket</li><li>Shoulder</li><li>Leg</li><li>Eye</li><li>Spine</li><li>Heart</li><li>Stomach</li><li>Ear</li><li>Tongue</li><li>Jaw</li><li>Nose</li><li>Hand</li><li>Kidney</li><li>Lung</li><li>Brain</li></appliedOnFixedBodyParts>
+  </RecipeDef>
+
+  <RecipeDef ParentName="SurgeryFlesh">
+    <defName>BionixRemove</defName><label>remove BioniXe implant</label>
+    <workerClass>Bionix.Core.Recipe_RemoveBionix</workerClass>
+    <workAmount>2500</workAmount><workSkill>Medicine</workSkill><workSpeedStat>MedicalOperationSpeed</workSpeedStat>
+    <surgeryOutcomeEffect>SurgeryOutcomeBase</surgeryOutcomeEffect>
+    <jobString>Removing BioniXe implant.</jobString>
+    <ingredients><li><filter><categories><li>Medicine</li></categories></filter><count>2</count></li></ingredients>
+    <fixedIngredientFilter><categories><li>Medicine</li></categories></fixedIngredientFilter>
+    <appliedOnFixedBodyParts><li>BionixEnergySocket</li><li>Shoulder</li><li>Leg</li><li>Eye</li><li>Spine</li><li>Heart</li><li>Stomach</li><li>Ear</li><li>Tongue</li><li>Jaw</li><li>Nose</li><li>Hand</li><li>Kidney</li><li>Lung</li><li>Brain</li></appliedOnFixedBodyParts>
+  </RecipeDef>
+</Defs>

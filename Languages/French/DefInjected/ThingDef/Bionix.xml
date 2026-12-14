@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BionixWorkbench.label>établi BioniXe</BionixWorkbench.label>
+  <BionixWorkbench.description>Fabrique les pièces BioniXe et permet de configurer leurs deux emplacements d'add-ons.</BionixWorkbench.description>
+  <BionixOperationTable.label>table d'opération BioniXe</BionixOperationTable.label>
+  <BionixOperationTable.description>Lit médical permettant de planifier l'installation, le retrait et la modification des pièces BioniXe.</BionixOperationTable.description>
+  <BionixModuleWorkbench.label>établi de modules BioniXe</BionixModuleWorkbench.label>
+  <BionixModuleWorkbench.description>Fabrique les add-ons Mk.1 et ceux sans niveau Mk. L'amélioration des niveaux sera ajoutée plus tard.</BionixModuleWorkbench.description>
+  <BionixCore.label>Energy core</BionixCore.label>
+  <BionixCore.description>Un réacteur bionique implanté dans son propre socket thoracique, sans remplacer le torse. Il fournit 500 unités de NiXe Energy maximale aux pièces BioniXe du porteur. Deux batteries peuvent augmenter cette capacité.</BionixCore.description>
+  <BionixArm.label>bras BioniXe</BionixArm.label>
+  <BionixArm.description>Consommation : 100 NiXe Energy. Efficacité de base : 100 %.</BionixArm.description>
+  <BionixLeg.label>jambe BioniXe</BionixLeg.label>
+  <BionixLeg.description>Consommation : 100 NiXe Energy. Efficacité de base : 100 %.</BionixLeg.description>
+  <BionixEye.label>œil BioniXe</BionixEye.label><BionixEye.description>Consommation : 100 NiXe Energy. Efficacité de base : 100 %.</BionixEye.description>
+  <BionixSpine.label>colonne BioniXe</BionixSpine.label><BionixSpine.description>Consommation : 100 NiXe Energy. Efficacité de base : 100 %.</BionixSpine.description>
+  <BionixHeart.label>cœur BioniXe</BionixHeart.label><BionixHeart.description>Consommation : 100 NiXe Energy. Efficacité de base : 100 %.</BionixHeart.description>
+  <BionixStomach.label>estomac BioniXe</BionixStomach.label><BionixStomach.description>Consommation : 100 NiXe Energy. Efficacité de base : 100 %.</BionixStomach.description>
+  <BionixEar.label>oreille BioniXe</BionixEar.label><BionixEar.description>Consommation : 100 NiXe Energy. Efficacité de base : 100 %.</BionixEar.description>
+  <BionixTongue.label>langue BioniXe</BionixTongue.label><BionixTongue.description>Consommation : 100 NiXe Energy. Efficacité de base : 100 %.</BionixTongue.description>
+  <BionixJaw.label>mâchoire BioniXe</BionixJaw.label><BionixJaw.description>Consommation : 100 NiXe Energy. Efficacité de base : 100 %.</BionixJaw.description>
+  <BionixNose.label>nez BioniXe</BionixNose.label><BionixNose.description>Consommation : 100 NiXe Energy. Efficacité de base : 100 %.</BionixNose.description>
+  <BionixHand.label>main BioniXe</BionixHand.label><BionixHand.description>Consommation : 100 NiXe Energy. Efficacité de base : 100 %.</BionixHand.description>
+  <BionixKidney.label>rein BioniXe</BionixKidney.label><BionixKidney.description>Consommation : 100 NiXe Energy. Efficacité de base : 100 %.</BionixKidney.description>
+  <BionixLung.label>poumon BioniXe</BionixLung.label><BionixLung.description>Consommation : 100 NiXe Energy. Efficacité de base : 100 %.</BionixLung.description>
+  <BionixBrain.label>interface cérébrale BioniXe</BionixBrain.label><BionixBrain.description>Consommation : 100 NiXe Energy. Interface neurale BioniXe sans bonus d'efficacité de base.</BionixBrain.description>
+  <BionixEfficiency1.label>module d'efficacité</BionixEfficiency1.label>
+  <BionixEfficiency1.description>Réduit la consommation de NiXe Energy. La valeur par niveau est définie dans les options du mod.</BionixEfficiency1.description>
+  <BionixPerformance1.label>module de performance</BionixPerformance1.label>
+  <BionixPerformance1.description>Augmente l'efficacité et la consommation de NiXe Energy. La valeur par niveau est définie dans les options du mod.</BionixPerformance1.description>
+  <BionixBattery1.label>batterie</BionixBattery1.label>
+  <BionixBattery1.description>Augmente l'NiXe Energy maximale. La valeur par niveau est définie dans les options du mod.</BionixBattery1.description>
+</LanguageData>

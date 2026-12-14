@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>BioniXe Core</name>
+  <author>Air01</author>
+  <packageId>bionix.core</packageId>
+  <supportedVersions><li>1.7</li></supportedVersions>
+  <loadAfter><li>Andromeda.NiceBillTab</li><li>erdelf.humanoidalienraces</li></loadAfter>
+  <description>BioniXe Core ajoute des implants bioniques personnalisables. Équipez-les de modules améliorables, gérez leur énergie et fournissez-leur du Nichrome, la ressource essentielle du mod.</description>
+</ModMetaData>

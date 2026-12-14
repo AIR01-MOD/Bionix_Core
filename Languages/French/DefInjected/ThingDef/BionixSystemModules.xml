@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BionixModuleGlobalEnergy.label>module d'efficacité globale</BionixModuleGlobalEnergy.label>
+  <BionixModuleGlobalEnergy.description>Réduit de 5 % par Mk la consommation totale de NiXe Energy du pawn. Un seul peut être installé sur l'Energy core.</BionixModuleGlobalEnergy.description>
+  <BionixModuleNichromeUse.label>module d'économie de Nichrome</BionixModuleNichromeUse.label>
+  <BionixModuleNichromeUse.description>Réduit de 5 % par Mk la consommation quotidienne de Nichrome.</BionixModuleNichromeUse.description>
+  <BionixModuleNichromeMargin.label>module de seuils Nichrome</BionixModuleNichromeMargin.label>
+  <BionixModuleNichromeMargin.description>Abaisse les seuils de carence et de surcharge de 2 points par Mk.</BionixModuleNichromeMargin.description>
+  <BionixModuleNichromeRisk.label>module stabilisateur Nichrome</BionixModuleNichromeRisk.label>
+  <BionixModuleNichromeRisk.description>Réduit de 10 % par Mk le risque de Nichrome Psycho.</BionixModuleNichromeRisk.description>
+</LanguageData>

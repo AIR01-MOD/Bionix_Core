@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+<BionixModuleDrill.label>module drill</BionixModuleDrill.label>
+<BionixModuleDrill.description>Améliore les statistiques de métier indiquées dans la section Module BioniXe.</BionixModuleDrill.description>
+<BionixModuleDeepDrill.label>module deep drill</BionixModuleDeepDrill.label>
+<BionixModuleDeepDrill.description>Améliore les statistiques de métier indiquées dans la section Module BioniXe.</BionixModuleDeepDrill.description>
+<BionixModuleField.label>module field</BionixModuleField.label>
+<BionixModuleField.description>Améliore les statistiques de métier indiquées dans la section Module BioniXe.</BionixModuleField.description>
+<BionixModuleBuild.label>module build</BionixModuleBuild.label>
+<BionixModuleBuild.description>Améliore les statistiques de métier indiquées dans la section Module BioniXe.</BionixModuleBuild.description>
+<BionixModuleDoctor.label>module doctor</BionixModuleDoctor.label>
+<BionixModuleDoctor.description>Améliore les statistiques de métier indiquées dans la section Module BioniXe.</BionixModuleDoctor.description>
+<BionixModuleChef.label>module chef</BionixModuleChef.label>
+<BionixModuleChef.description>Améliore les statistiques de métier indiquées dans la section Module BioniXe.</BionixModuleChef.description>
+<BionixModuleButcher.label>module butcher</BionixModuleButcher.label>
+<BionixModuleButcher.description>Améliore les statistiques de métier indiquées dans la section Module BioniXe.</BionixModuleButcher.description>
+<BionixModuleWorker.label>module worker</BionixModuleWorker.label>
+<BionixModuleWorker.description>Améliore les statistiques de métier indiquées dans la section Module BioniXe.</BionixModuleWorker.description>
+<BionixModuleResearch.label>module research</BionixModuleResearch.label>
+<BionixModuleResearch.description>Améliore les statistiques de métier indiquées dans la section Module BioniXe.</BionixModuleResearch.description>
+<BionixModuleExtractor.label>module extractor</BionixModuleExtractor.label>
+<BionixModuleExtractor.description>Améliore les statistiques de métier indiquées dans la section Module BioniXe.</BionixModuleExtractor.description>
+<BionixModuleHarvester.label>module harvester</BionixModuleHarvester.label>
+<BionixModuleHarvester.description>Améliore les statistiques de métier indiquées dans la section Module BioniXe.</BionixModuleHarvester.description>
+<BionixModuleTrader.label>module trader</BionixModuleTrader.label>
+<BionixModuleTrader.description>Améliore les statistiques de métier indiquées dans la section Module BioniXe.</BionixModuleTrader.description>
+<BionixModulePsyfocus.label>module psyfocus</BionixModulePsyfocus.label>
+<BionixModulePsyfocus.description>Améliore les statistiques de métier indiquées dans la section Module BioniXe.</BionixModulePsyfocus.description>
+<BionixModuleHearing.label>module hearing</BionixModuleHearing.label>
+<BionixModuleHearing.description>Améliore les statistiques de métier indiquées dans la section Module BioniXe.</BionixModuleHearing.description>
+<BionixModulePrecision.label>module precision</BionixModulePrecision.label>
+<BionixModulePrecision.description>Améliore les statistiques de métier indiquées dans la section Module BioniXe.</BionixModulePrecision.description>
+<BionixModuleCrafting.label>module crafting</BionixModuleCrafting.label>
+<BionixModuleCrafting.description>Améliore les statistiques de métier indiquées dans la section Module BioniXe.</BionixModuleCrafting.description>
+<BionixModuleStability.label>module stability</BionixModuleStability.label>
+<BionixModuleStability.description>Améliore les statistiques de métier indiquées dans la section Module BioniXe.</BionixModuleStability.description>
+<BionixModuleStamina.label>Life module</BionixModuleStamina.label>
+<BionixModuleStamina.description>Améliore la vitesse de gain d’immunité et la fertilité à chaque Mk.</BionixModuleStamina.description>
+<BionixModuleLearner.label>module learner</BionixModuleLearner.label>
+<BionixModuleLearner.description>Améliore les statistiques de métier indiquées dans la section Module BioniXe.</BionixModuleLearner.description>
+<BionixModuleConversion.label>module conversion</BionixModuleConversion.label>
+<BionixModuleConversion.description>Améliore les statistiques de métier indiquées dans la section Module BioniXe.</BionixModuleConversion.description>
+<BionixModuleConsciousness.label>module consciousness</BionixModuleConsciousness.label>
+<BionixModuleConsciousness.description>Améliore les statistiques de métier indiquées dans la section Module BioniXe.</BionixModuleConsciousness.description>
+<BionixModuleHeal.label>module heal</BionixModuleHeal.label>
+<BionixModuleHeal.description>Améliore les statistiques de métier indiquées dans la section Module BioniXe.</BionixModuleHeal.description>
+<BionixModuleAntiPain.label>module anti-pain</BionixModuleAntiPain.label>
+<BionixModuleAntiPain.description>Améliore les statistiques de métier indiquées dans la section Module BioniXe.</BionixModuleAntiPain.description>
+<BionixModuleCarrying.label>module carrying</BionixModuleCarrying.label>
+<BionixModuleCarrying.description>Améliore les statistiques de métier indiquées dans la section Module BioniXe.</BionixModuleCarrying.description>
+<BionixModuleMoving.label>module moving</BionixModuleMoving.label>
+<BionixModuleMoving.description>Améliore les statistiques de métier indiquées dans la section Module BioniXe.</BionixModuleMoving.description>
+<BionixModuleArmor.label>module armor</BionixModuleArmor.label>
+<BionixModuleArmor.description>Améliore les statistiques de métier indiquées dans la section Module BioniXe.</BionixModuleArmor.description>
+<BionixModuleManipulation.label>module manipulation</BionixModuleManipulation.label>
+<BionixModuleManipulation.description>Améliore les statistiques de métier indiquées dans la section Module BioniXe.</BionixModuleManipulation.description>
+<BionixModuleMovement.label>module movement</BionixModuleMovement.label>
+<BionixModuleMovement.description>Améliore les statistiques de métier indiquées dans la section Module BioniXe.</BionixModuleMovement.description>
+<BionixModuleDodge.label>module dodge</BionixModuleDodge.label>
+<BionixModuleDodge.description>Améliore les statistiques de métier indiquées dans la section Module BioniXe.</BionixModuleDodge.description>
+<BionixModuleToxic.label>module toxic</BionixModuleToxic.label>
+<BionixModuleToxic.description>Améliore les statistiques de métier indiquées dans la section Module BioniXe.</BionixModuleToxic.description>
+<BionixModuleBlood.label>module blood</BionixModuleBlood.label>
+<BionixModuleBlood.description>Améliore les statistiques de métier indiquées dans la section Module BioniXe.</BionixModuleBlood.description>
+<BionixModuleShooting.label>module shooting</BionixModuleShooting.label>
+<BionixModuleShooting.description>Améliore les statistiques de métier indiquées dans la section Module BioniXe.</BionixModuleShooting.description>
+<BionixModuleAiming.label>module aiming</BionixModuleAiming.label>
+<BionixModuleAiming.description>Améliore les statistiques de métier indiquées dans la section Module BioniXe.</BionixModuleAiming.description>
+<BionixModuleAssembler.label>module assembler</BionixModuleAssembler.label>
+<BionixModuleAssembler.description>Améliore les statistiques de métier indiquées dans la section Module BioniXe.</BionixModuleAssembler.description>
+<BionixModuleCalibration.label>module calibration</BionixModuleCalibration.label>
+<BionixModuleCalibration.description>Améliore les statistiques de métier indiquées dans la section Module BioniXe.</BionixModuleCalibration.description>
+</LanguageData>

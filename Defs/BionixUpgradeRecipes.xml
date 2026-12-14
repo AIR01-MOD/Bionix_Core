@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+<RecipeDef>
+      <defName>BionixUpgradeBionixEfficiency1</defName><label>upgrade BioniXe efficiency module</label>
+      <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+      <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+      <ingredients><li><filter><thingDefs><li>BionixEfficiency1</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>8</count></li>
+        <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>2</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>BionixEfficiency1</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+      <products><BionixEfficiency1>1</BionixEfficiency1></products><uiIconThing>BionixEfficiency1</uiIconThing>
+    </RecipeDef>
+<RecipeDef>
+      <defName>BionixUpgradeBionixPerformance1</defName><label>upgrade BioniXe performance module</label>
+      <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+      <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+      <ingredients><li><filter><thingDefs><li>BionixPerformance1</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>8</count></li>
+        <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>2</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>BionixPerformance1</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+      <products><BionixPerformance1>1</BionixPerformance1></products><uiIconThing>BionixPerformance1</uiIconThing>
+    </RecipeDef>
+<RecipeDef>
+      <defName>BionixUpgradeBionixBattery1</defName><label>upgrade BioniXe battery module</label>
+      <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+      <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+      <ingredients><li><filter><thingDefs><li>BionixBattery1</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>10</count></li>
+        <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>3</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>BionixBattery1</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+      <products><BionixBattery1>1</BionixBattery1></products><uiIconThing>BionixBattery1</uiIconThing>
+    </RecipeDef>
+<RecipeDef>
+      <defName>BionixUpgradeBionixModuleDrill</defName><label>upgrade BioniXe drill module</label>
+      <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+      <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+      <ingredients><li><filter><thingDefs><li>BionixModuleDrill</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+        <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>BionixModuleDrill</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+      <products><BionixModuleDrill>1</BionixModuleDrill></products><uiIconThing>BionixModuleDrill</uiIconThing>
+    </RecipeDef>
+<RecipeDef>
+      <defName>BionixUpgradeBionixModuleDeepDrill</defName><label>upgrade BioniXe deep drill module</label>
+      <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+      <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+      <ingredients><li><filter><thingDefs><li>BionixModuleDeepDrill</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+        <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>BionixModuleDeepDrill</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+      <products><BionixModuleDeepDrill>1</BionixModuleDeepDrill></products><uiIconThing>BionixModuleDeepDrill</uiIconThing>
+    </RecipeDef>
+<RecipeDef>
+      <defName>BionixUpgradeBionixModuleField</defName><label>upgrade BioniXe field module</label>
+      <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+      <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+      <ingredients><li><filter><thingDefs><li>BionixModuleField</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+        <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>BionixModuleField</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+      <products><BionixModuleField>1</BionixModuleField></products><uiIconThing>BionixModuleField</uiIconThing>
+    </RecipeDef>
+<RecipeDef>
+      <defName>BionixUpgradeBionixModuleBuild</defName><label>upgrade BioniXe build module</label>
+      <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+      <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+      <ingredients><li><filter><thingDefs><li>BionixModuleBuild</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+        <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>BionixModuleBuild</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+      <products><BionixModuleBuild>1</BionixModuleBuild></products><uiIconThing>BionixModuleBuild</uiIconThing>
+    </RecipeDef>
+<RecipeDef>
+      <defName>BionixUpgradeBionixModuleDoctor</defName><label>upgrade BioniXe doctor module</label>
+      <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+      <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+      <ingredients><li><filter><thingDefs><li>BionixModuleDoctor</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+        <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>BionixModuleDoctor</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+      <products><BionixModuleDoctor>1</BionixModuleDoctor></products><uiIconThing>BionixModuleDoctor</uiIconThing>
+    </RecipeDef>
+<RecipeDef>
+      <defName>BionixUpgradeBionixModuleChef</defName><label>upgrade BioniXe chef module</label>
+      <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+      <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+      <ingredients><li><filter><thingDefs><li>BionixModuleChef</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+        <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>BionixModuleChef</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+      <products><BionixModuleChef>1</BionixModuleChef></products><uiIconThing>BionixModuleChef</uiIconThing>
+    </RecipeDef>
+<RecipeDef>
+      <defName>BionixUpgradeBionixModuleButcher</defName><label>upgrade BioniXe butcher module</label>
+      <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+      <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+      <ingredients><li><filter><thingDefs><li>BionixModuleButcher</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+        <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>BionixModuleButcher</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+      <products><BionixModuleButcher>1</BionixModuleButcher></products><uiIconThing>BionixModuleButcher</uiIconThing>
+    </RecipeDef>
+<RecipeDef>
+      <defName>BionixUpgradeBionixModuleWorker</defName><label>upgrade BioniXe worker module</label>
+      <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+      <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+      <ingredients><li><filter><thingDefs><li>BionixModuleWorker</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+        <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>BionixModuleWorker</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+      <products><BionixModuleWorker>1</BionixModuleWorker></products><uiIconThing>BionixModuleWorker</uiIconThing>
+    </RecipeDef>
+<RecipeDef>
+      <defName>BionixUpgradeBionixModuleResearch</defName><label>upgrade BioniXe research module</label>
+      <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+      <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+      <ingredients><li><filter><thingDefs><li>BionixModuleResearch</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+        <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>BionixModuleResearch</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+      <products><BionixModuleResearch>1</BionixModuleResearch></products><uiIconThing>BionixModuleResearch</uiIconThing>
+    </RecipeDef>
+<RecipeDef>
+      <defName>BionixUpgradeBionixModuleExtractor</defName><label>upgrade BioniXe extractor module</label>
+      <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+      <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+      <ingredients><li><filter><thingDefs><li>BionixModuleExtractor</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+        <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>BionixModuleExtractor</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+      <products><BionixModuleExtractor>1</BionixModuleExtractor></products><uiIconThing>BionixModuleExtractor</uiIconThing>
+    </RecipeDef>
+<RecipeDef>
+      <defName>BionixUpgradeBionixModuleHarvester</defName><label>upgrade BioniXe harvester module</label>
+      <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+      <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+      <ingredients><li><filter><thingDefs><li>BionixModuleHarvester</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+        <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>BionixModuleHarvester</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+      <products><BionixModuleHarvester>1</BionixModuleHarvester></products><uiIconThing>BionixModuleHarvester</uiIconThing>
+    </RecipeDef>
+<RecipeDef>
+      <defName>BionixUpgradeBionixModuleTrader</defName><label>upgrade BioniXe trader module</label>
+      <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+      <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+      <ingredients><li><filter><thingDefs><li>BionixModuleTrader</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+        <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>BionixModuleTrader</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+      <products><BionixModuleTrader>1</BionixModuleTrader></products><uiIconThing>BionixModuleTrader</uiIconThing>
+    </RecipeDef>
+<RecipeDef>
+      <defName>BionixUpgradeBionixModulePsyfocus</defName><label>upgrade BioniXe psyfocus module</label>
+      <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+      <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+      <ingredients><li><filter><thingDefs><li>BionixModulePsyfocus</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+        <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>BionixModulePsyfocus</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+      <products><BionixModulePsyfocus>1</BionixModulePsyfocus></products><uiIconThing>BionixModulePsyfocus</uiIconThing>
+    </RecipeDef>
+<RecipeDef>
+      <defName>BionixUpgradeBionixModuleHearing</defName><label>upgrade BioniXe hearing module</label>
+      <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+      <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+      <ingredients><li><filter><thingDefs><li>BionixModuleHearing</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+        <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>BionixModuleHearing</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+      <products><BionixModuleHearing>1</BionixModuleHearing></products><uiIconThing>BionixModuleHearing</uiIconThing>
+    </RecipeDef>
+<RecipeDef>
+      <defName>BionixUpgradeBionixModulePrecision</defName><label>upgrade BioniXe precision module</label>
+      <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+      <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+      <ingredients><li><filter><thingDefs><li>BionixModulePrecision</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+        <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>BionixModulePrecision</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+      <products><BionixModulePrecision>1</BionixModulePrecision></products><uiIconThing>BionixModulePrecision</uiIconThing>
+    </RecipeDef>
+<RecipeDef>
+      <defName>BionixUpgradeBionixModuleCrafting</defName><label>upgrade BioniXe crafting module</label>
+      <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+      <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+      <ingredients><li><filter><thingDefs><li>BionixModuleCrafting</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+        <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>BionixModuleCrafting</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+      <products><BionixModuleCrafting>1</BionixModuleCrafting></products><uiIconThing>BionixModuleCrafting</uiIconThing>
+    </RecipeDef>
+<RecipeDef>
+      <defName>BionixUpgradeBionixModuleStability</defName><label>upgrade BioniXe stability module</label>
+      <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+      <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+      <ingredients><li><filter><thingDefs><li>BionixModuleStability</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+        <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>BionixModuleStability</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+      <products><BionixModuleStability>1</BionixModuleStability></products><uiIconThing>BionixModuleStability</uiIconThing>
+    </RecipeDef>
+<RecipeDef>
+      <defName>BionixUpgradeBionixModuleStamina</defName><label>upgrade BioniXe Life module</label>
+      <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+      <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+      <ingredients><li><filter><thingDefs><li>BionixModuleStamina</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+        <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>BionixModuleStamina</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+      <products><BionixModuleStamina>1</BionixModuleStamina></products><uiIconThing>BionixModuleStamina</uiIconThing>
+    </RecipeDef>
+<RecipeDef>
+      <defName>BionixUpgradeBionixModuleLearner</defName><label>upgrade BioniXe learner module</label>
+      <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+      <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+      <ingredients><li><filter><thingDefs><li>BionixModuleLearner</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+        <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>BionixModuleLearner</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+      <products><BionixModuleLearner>1</BionixModuleLearner></products><uiIconThing>BionixModuleLearner</uiIconThing>
+    </RecipeDef>
+<RecipeDef MayRequire="ludeon.rimworld.ideology">
+      <defName>BionixUpgradeBionixModuleConversion</defName><label>upgrade BioniXe conversion module</label>
+      <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+      <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+      <ingredients><li><filter><thingDefs><li>BionixModuleConversion</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+        <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>BionixModuleConversion</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+      <products><BionixModuleConversion>1</BionixModuleConversion></products><uiIconThing>BionixModuleConversion</uiIconThing>
+    </RecipeDef>
+<RecipeDef>
+      <defName>BionixUpgradeBionixModuleConsciousness</defName><label>upgrade BioniXe consciousness module</label>
+      <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+      <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+      <ingredients><li><filter><thingDefs><li>BionixModuleConsciousness</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+        <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>BionixModuleConsciousness</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+      <products><BionixModuleConsciousness>1</BionixModuleConsciousness></products><uiIconThing>BionixModuleConsciousness</uiIconThing>
+    </RecipeDef>
+<RecipeDef>
+      <defName>BionixUpgradeBionixModuleHeal</defName><label>upgrade BioniXe heal module</label>
+      <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+      <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+      <ingredients><li><filter><thingDefs><li>BionixModuleHeal</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+        <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>BionixModuleHeal</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+      <products><BionixModuleHeal>1</BionixModuleHeal></products><uiIconThing>BionixModuleHeal</uiIconThing>
+    </RecipeDef>
+<RecipeDef>
+      <defName>BionixUpgradeBionixModuleAntiPain</defName><label>upgrade BioniXe anti pain module</label>
+      <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+      <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+      <ingredients><li><filter><thingDefs><li>BionixModuleAntiPain</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+        <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>BionixModuleAntiPain</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+      <products><BionixModuleAntiPain>1</BionixModuleAntiPain></products><uiIconThing>BionixModuleAntiPain</uiIconThing>
+    </RecipeDef>
+<RecipeDef>
+      <defName>BionixUpgradeBionixModuleCarrying</defName><label>upgrade BioniXe carrying module</label>
+      <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+      <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+      <ingredients><li><filter><thingDefs><li>BionixModuleCarrying</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+        <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>BionixModuleCarrying</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+      <products><BionixModuleCarrying>1</BionixModuleCarrying></products><uiIconThing>BionixModuleCarrying</uiIconThing>
+    </RecipeDef>
+<RecipeDef>
+      <defName>BionixUpgradeBionixModuleMoving</defName><label>upgrade BioniXe moving module</label>
+      <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+      <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+      <ingredients><li><filter><thingDefs><li>BionixModuleMoving</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+        <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>BionixModuleMoving</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+      <products><BionixModuleMoving>1</BionixModuleMoving></products><uiIconThing>BionixModuleMoving</uiIconThing>
+    </RecipeDef>
+<RecipeDef>
+      <defName>BionixUpgradeBionixModuleArmor</defName><label>upgrade BioniXe armor module</label>
+      <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+      <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+      <ingredients><li><filter><thingDefs><li>BionixModuleArmor</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+        <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>BionixModuleArmor</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+      <products><BionixModuleArmor>1</BionixModuleArmor></products><uiIconThing>BionixModuleArmor</uiIconThing>
+    </RecipeDef>
+<RecipeDef>
+      <defName>BionixUpgradeBionixModuleManipulation</defName><label>upgrade BioniXe manipulation module</label>
+      <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+      <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+      <ingredients><li><filter><thingDefs><li>BionixModuleManipulation</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+        <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>BionixModuleManipulation</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+      <products><BionixModuleManipulation>1</BionixModuleManipulation></products><uiIconThing>BionixModuleManipulation</uiIconThing>
+    </RecipeDef>
+<RecipeDef>
+      <defName>BionixUpgradeBionixModuleMovement</defName><label>upgrade BioniXe movement module</label>
+      <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+      <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+      <ingredients><li><filter><thingDefs><li>BionixModuleMovement</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+        <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>BionixModuleMovement</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+      <products><BionixModuleMovement>1</BionixModuleMovement></products><uiIconThing>BionixModuleMovement</uiIconThing>
+    </RecipeDef>
+<RecipeDef>
+      <defName>BionixUpgradeBionixModuleDodge</defName><label>upgrade BioniXe dodge module</label>
+      <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+      <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+      <ingredients><li><filter><thingDefs><li>BionixModuleDodge</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+        <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>BionixModuleDodge</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+      <products><BionixModuleDodge>1</BionixModuleDodge></products><uiIconThing>BionixModuleDodge</uiIconThing>
+    </RecipeDef>
+<RecipeDef>
+      <defName>BionixUpgradeBionixModuleToxic</defName><label>upgrade BioniXe toxic module</label>
+      <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+      <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+      <ingredients><li><filter><thingDefs><li>BionixModuleToxic</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+        <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>BionixModuleToxic</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+      <products><BionixModuleToxic>1</BionixModuleToxic></products><uiIconThing>BionixModuleToxic</uiIconThing>
+    </RecipeDef>
+<RecipeDef>
+      <defName>BionixUpgradeBionixModuleBlood</defName><label>upgrade BioniXe blood module</label>
+      <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+      <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+      <ingredients><li><filter><thingDefs><li>BionixModuleBlood</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+        <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>BionixModuleBlood</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+      <products><BionixModuleBlood>1</BionixModuleBlood></products><uiIconThing>BionixModuleBlood</uiIconThing>
+    </RecipeDef>
+<RecipeDef>
+      <defName>BionixUpgradeBionixModuleShooting</defName><label>upgrade BioniXe shooting module</label>
+      <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+      <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+      <ingredients><li><filter><thingDefs><li>BionixModuleShooting</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+        <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>BionixModuleShooting</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+      <products><BionixModuleShooting>1</BionixModuleShooting></products><uiIconThing>BionixModuleShooting</uiIconThing>
+    </RecipeDef>
+<RecipeDef>
+      <defName>BionixUpgradeBionixModuleAiming</defName><label>upgrade BioniXe aiming module</label>
+      <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+      <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+      <ingredients><li><filter><thingDefs><li>BionixModuleAiming</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+        <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>BionixModuleAiming</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+      <products><BionixModuleAiming>1</BionixModuleAiming></products><uiIconThing>BionixModuleAiming</uiIconThing>
+    </RecipeDef>
+<RecipeDef>
+      <defName>BionixUpgradeBionixModuleAssembler</defName><label>upgrade BioniXe assembler module</label>
+      <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+      <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+      <ingredients><li><filter><thingDefs><li>BionixModuleAssembler</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+        <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>BionixModuleAssembler</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+      <products><BionixModuleAssembler>1</BionixModuleAssembler></products><uiIconThing>BionixModuleAssembler</uiIconThing>
+    </RecipeDef>
+<RecipeDef>
+      <defName>BionixUpgradeBionixModuleCalibration</defName><label>upgrade BioniXe calibration module</label>
+      <jobString>Upgrading a BioniXe module.</jobString><workAmount>1200</workAmount>
+      <workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+      <ingredients><li><filter><thingDefs><li>BionixModuleCalibration</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li>
+        <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>BionixModuleCalibration</li><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+      <products><BionixModuleCalibration>1</BionixModuleCalibration></products><uiIconThing>BionixModuleCalibration</uiIconThing>
+    </RecipeDef>
+</Defs>

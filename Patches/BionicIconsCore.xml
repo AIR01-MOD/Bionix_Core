@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods><li>Bionic icons</li></mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs</xpath>
+          <value>
+            <!-- Bionic icons combines its existing bionic box with our existing core symbol. -->
+            <BionicIconsIconDef>
+              <defName>BionixEnergyCoreIcon</defName>
+              <bodyPart>BionixEnergySocket</bodyPart>
+              <texture>Bionix/Core</texture>
+            </BionicIconsIconDef>
+          </value>
+        </li>
+        <!-- Recipe menus need a texture; their default item icon drops Bionic icons' mask. -->
+        <li Class="PatchOperationAdd"><xpath>Defs/RecipeDef[defName="BionixMakeCore"]</xpath><value><uiIconPath>Bionix/Core</uiIconPath></value></li>
+        <li Class="PatchOperationAdd"><xpath>Defs/RecipeDef[defName="BionixMakeArm"]</xpath><value><uiIconPath>BionicIcons/BodyParts/Shoulder</uiIconPath></value></li>
+        <li Class="PatchOperationAdd"><xpath>Defs/RecipeDef[defName="BionixMakeLeg"]</xpath><value><uiIconPath>BionicIcons/BodyParts/Leg</uiIconPath></value></li>
+        <li Class="PatchOperationAdd"><xpath>Defs/RecipeDef[defName="BionixMakeEye"]</xpath><value><uiIconPath>BionicIcons/BodyParts/Eye</uiIconPath></value></li>
+        <li Class="PatchOperationAdd"><xpath>Defs/RecipeDef[defName="BionixMakeSpine"]</xpath><value><uiIconPath>BionicIcons/BodyParts/Spine</uiIconPath></value></li>
+        <li Class="PatchOperationAdd"><xpath>Defs/RecipeDef[defName="BionixMakeHeart"]</xpath><value><uiIconPath>BionicIcons/BodyParts/Heart</uiIconPath></value></li>
+        <li Class="PatchOperationAdd"><xpath>Defs/RecipeDef[defName="BionixMakeStomach"]</xpath><value><uiIconPath>BionicIcons/BodyParts/Stomach</uiIconPath></value></li>
+        <li Class="PatchOperationAdd"><xpath>Defs/RecipeDef[defName="BionixMakeEar"]</xpath><value><uiIconPath>BionicIcons/BodyParts/Ear</uiIconPath></value></li>
+        <li Class="PatchOperationAdd"><xpath>Defs/RecipeDef[defName="BionixMakeTongue"]</xpath><value><uiIconPath>BionicIcons/BodyParts/Tongue</uiIconPath></value></li>
+        <li Class="PatchOperationAdd"><xpath>Defs/RecipeDef[defName="BionixMakeJaw"]</xpath><value><uiIconPath>BionicIcons/BodyParts/Jaw</uiIconPath></value></li>
+        <li Class="PatchOperationAdd"><xpath>Defs/RecipeDef[defName="BionixMakeNose"]</xpath><value><uiIconPath>BionicIcons/BodyParts/Nose</uiIconPath></value></li>
+        <li Class="PatchOperationAdd"><xpath>Defs/RecipeDef[defName="BionixMakeHand"]</xpath><value><uiIconPath>BionicIcons/BodyParts/Hand</uiIconPath></value></li>
+        <li Class="PatchOperationAdd"><xpath>Defs/RecipeDef[defName="BionixMakeKidney"]</xpath><value><uiIconPath>BionicIcons/BodyParts/Kidney</uiIconPath></value></li>
+        <li Class="PatchOperationAdd"><xpath>Defs/RecipeDef[defName="BionixMakeLung"]</xpath><value><uiIconPath>BionicIcons/BodyParts/Lung</uiIconPath></value></li>
+        <li Class="PatchOperationAdd"><xpath>Defs/RecipeDef[defName="BionixMakeBrain"]</xpath><value><uiIconPath>BionicIcons/BodyParts/Brain</uiIconPath></value></li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

@@ -1,0 +1,80 @@
+[h1]BioniXe Core[/h1]
+
+[b]Des implants bioniques personnalisables.[/b] Équipez-les de modules améliorables, gérez leur énergie et fournissez-leur du Nichrome, la ressource essentielle du mod.
+
+[hr][/hr]
+[h2]Les BioniXe[/h2]
+Chaque pièce commence à 100 % d'efficacité. Les petites pièces, comme les yeux et les oreilles, ont 3 emplacements de modules ; les grandes, comme les bras et les jambes, en ont 5. Une partie est ouverte dès la fabrication, les autres demandent des ressources.
+
+Un emplacement peut recevoir une rareté qui améliore les performances de son module. Plusieurs modules identiques dans une même pièce consomment davantage d'énergie. Ces valeurs sont configurables.
+
+[hr][/hr]
+[h2]BioniXe workbench[/h2]
+[img]URL_DIRECTE_IMAGE_WORKBENCH[/img]
+
+[b]Construction :[/b] 1 composant avancé + 60 plasteel + 100 Nichrome bruts.
+[list]
+[*]Fabriquer des BioniXe et un Energy core.
+[*]Installer ou retirer leurs modules et débloquer des emplacements.
+[*]Raffiner le Nichrome et préparer les capsules.
+[/list]
+[b]Dans le menu :[/b] implants disponibles à gauche, modules disponibles à droite. Au centre, les emplacements, les statistiques totales, la consommation d'énergie et les sites d'installation. Survolez un emplacement rare pour voir son bonus ; sélectionnez un emplacement fermé pour afficher son coût de déverrouillage.
+
+[hr][/hr]
+[h2]BioniXe operation table[/h2]
+[img]URL_DIRECTE_IMAGE_OPERATION[/img]
+
+[b]Construction :[/b] 5 composants + 2 Nichrome purs.
+[list]
+[*]Planifier l'installation et le retrait des BioniXe.
+[*]Modifier les modules d'un implant déjà installé.
+[*]Utiliser aussi les opérations médicales habituelles.
+[/list]
+Choisissez le colon en haut du menu : la barre compare sa NiXe Energy utilisée à sa capacité maximale. Les implants sont à gauche, les modules à droite et les statistiques prévues au centre. Les ingrédients consommés sont restitués si une opération BioniXe échoue.
+
+[hr][/hr]
+[h2]BioniXe module workbench[/h2]
+[img]URL_DIRECTE_IMAGE_MODULES[/img]
+
+[b]Construction :[/b] 1 composant avancé + 40 plasteel + 5 Nichrome purs.
+
+Fabriquez des modules Mk.1, puis améliorez-les avec des ressources de plus en plus rares. La plupart atteignent Mk.5 par défaut ; Performance s'arrête à Mk.4 et Battery à Mk.10. Le menu montre les statistiques après amélioration, les parties compatibles et les matériaux nécessaires. Les améliorations peuvent être répétées par bill.
+
+[hr][/hr]
+[h2]Nichrome[/h2]
+[img]URL_DIRECTE_IMAGE_NICHROME[/img]
+
+Le Nichrome ne remonte pas naturellement. Réglez la réserve cible du colon et choisissez les produits qu'il peut consommer. Tous présentent un risque de dépendance, surtout le minerai brut.
+[list]
+[*][b]Nichrome brut :[/b] restaure 100 ; modifie les seuils et augmente le risque de Nichrome Psycho pendant un jour.
+[*][b]Nichrome pur :[/b] composant principal du mod ; restaure 50.
+[*][b]Capsule coupée :[/b] restaure 10 et modifie les seuils pendant un jour.
+[*][b]Capsule normale :[/b] restaure 10.
+[*][b]Capsule pure :[/b] restaure 10 et donne +10 % de performance aux BioniXe et modules pendant un jour.
+[/list]
+La barre du colon comporte trois zones : [b]grise[/b] lorsque les performances sont réduites, [b]bleue[/b] pour le fonctionnement normal et [b]orange[/b] pour un bonus de performance accompagné d'un risque de Nichrome Psycho. Le bouton à droite choisit les produits autorisés.
+
+[hr][/hr]
+[h2]Personnalisation et compatibilité[/h2]
+[h3]Personnalisation[/h3]
+[list]
+[*]Réglez les emplacements, les raretés et la consommation de chaque BioniXe.
+[*]Modifiez les statistiques, les niveaux Mk, l'énergie et les parties compatibles de chaque module ; créez jusqu'à 32 modules personnalisés fabricables.
+[*]Configurez ou désactivez la mécanique du Nichrome.
+[/list]
+
+[hr][/hr]
+
+[h3]Compatibilité[/h3]
+[list]
+[*]Nice Bill Tab : intégration facultative qui améliore la lecture des recettes.
+[*]Humanoid Alien Races : création automatique de BioniXe pour certains nouveaux sites d'installation des races ; mode unifié disponible.
+[/list]
+
+[b]Prochaine mise à jour prévue :[/b] Combat Extended.
+
+[hr][/hr]
+[h2]Retours et crédits[/h2]
+Un bug ou un problème de compatibilité ? Laissez un commentaire avec la version du jeu, les mods concernés et, si possible, un extrait du journal d'erreurs.
+
+Mod créé par Air01 avec l'aide d'outils d'intelligence artificielle.

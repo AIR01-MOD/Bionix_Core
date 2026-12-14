@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BodyPartBase">
+    <defName>BionixModuleMeleePenetration</defName><label>Melee penetration module</label>
+    <description>Improves melee armor penetration by 10% per Mk.</description>
+    <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+    <thingCategories><li>BodyPartsBionic</li></thingCategories>
+    <graphicData><texPath>Bionix/Modules/BionixModuleArmor</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+    <costList><Steel>12</Steel><ComponentIndustrial>4</ComponentIndustrial></costList>
+    <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+    <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Work</kind><hasMk>true</hasMk><allowedParts>BionixArm,BionixHand,BionixLeg,BionixJaw</allowedParts><energyCost>20</energyCost><effectHediff>BionixWorkEffectMeleePenetration</effectHediff><workStats><MeleeArmorPenetration>10</MeleeArmorPenetration></workStats></li></modExtensions>
+  </ThingDef>
+  <HediffDef><defName>BionixWorkEffectMeleePenetration</defName><label>Melee penetration module effect</label><description>Hidden effect of an installed BioniXe melee module.</description><hediffClass>Bionix.Core.Hediff_BionixWorkEffect</hediffClass>
+    <modExtensions><li Class="Bionix.Core.BionixWorkEffectExtension"><module>BionixModuleMeleePenetration</module></li></modExtensions></HediffDef>
+  <RecipeDef><defName>BionixMakeModuleMeleePenetration</defName><label>make Melee penetration module</label><jobString>Making a BioniXe module.</jobString>
+    <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill><unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+    <ingredients><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li><li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><BionixModuleMeleePenetration>1</BionixModuleMeleePenetration></products><uiIconThing>BionixModuleMeleePenetration</uiIconThing>
+  </RecipeDef>
+
+  <ThingDef ParentName="BodyPartBase">
+    <defName>BionixModuleMeleeCooldown</defName><label>Melee cooldown module</label>
+    <description>Reduces melee attack cooldown by 10% per Mk.</description>
+    <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+    <thingCategories><li>BodyPartsBionic</li></thingCategories>
+    <graphicData><texPath>Bionix/Modules/BionixModuleMovement</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+    <costList><Steel>12</Steel><ComponentIndustrial>4</ComponentIndustrial></costList>
+    <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+    <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Work</kind><hasMk>true</hasMk><allowedParts>BionixArm,BionixHand,BionixLeg,BionixJaw</allowedParts><energyCost>20</energyCost><effectHediff>BionixWorkEffectMeleeCooldown</effectHediff><workStats><MeleeCooldownFactor>-10</MeleeCooldownFactor></workStats></li></modExtensions>
+  </ThingDef>
+  <HediffDef><defName>BionixWorkEffectMeleeCooldown</defName><label>Melee cooldown module effect</label><description>Hidden effect of an installed BioniXe melee module.</description><hediffClass>Bionix.Core.Hediff_BionixWorkEffect</hediffClass>
+    <modExtensions><li Class="Bionix.Core.BionixWorkEffectExtension"><module>BionixModuleMeleeCooldown</module></li></modExtensions></HediffDef>
+  <RecipeDef><defName>BionixMakeModuleMeleeCooldown</defName><label>make Melee cooldown module</label><jobString>Making a BioniXe module.</jobString>
+    <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill><unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+    <ingredients><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li><li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><BionixModuleMeleeCooldown>1</BionixModuleMeleeCooldown></products><uiIconThing>BionixModuleMeleeCooldown</uiIconThing>
+  </RecipeDef>
+
+  <ThingDef ParentName="BodyPartBase">
+    <defName>BionixModuleMeleeHit</defName><label>Melee hit module</label>
+    <description>Improves melee hit chance by 10% per Mk.</description>
+    <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+    <thingCategories><li>BodyPartsBionic</li></thingCategories>
+    <graphicData><texPath>Bionix/Modules/BionixModulePrecision</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+    <costList><Steel>12</Steel><ComponentIndustrial>4</ComponentIndustrial></costList>
+    <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+    <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Work</kind><hasMk>true</hasMk><allowedParts>BionixArm,BionixHand,BionixLeg,BionixJaw</allowedParts><energyCost>20</energyCost><effectHediff>BionixWorkEffectMeleeHit</effectHediff><workStats><MeleeHitChance>10</MeleeHitChance></workStats></li></modExtensions>
+  </ThingDef>
+  <HediffDef><defName>BionixWorkEffectMeleeHit</defName><label>Melee hit module effect</label><description>Hidden effect of an installed BioniXe melee module.</description><hediffClass>Bionix.Core.Hediff_BionixWorkEffect</hediffClass>
+    <modExtensions><li Class="Bionix.Core.BionixWorkEffectExtension"><module>BionixModuleMeleeHit</module></li></modExtensions></HediffDef>
+  <RecipeDef><defName>BionixMakeModuleMeleeHit</defName><label>make Melee hit module</label><jobString>Making a BioniXe module.</jobString>
+    <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill><unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+    <ingredients><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li><li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><BionixModuleMeleeHit>1</BionixModuleMeleeHit></products><uiIconThing>BionixModuleMeleeHit</uiIconThing>
+  </RecipeDef>
+
+  <ThingDef ParentName="BodyPartBase">
+    <defName>BionixModuleMeleeDps</defName><label>Melee DPS module</label>
+    <description>Improves melee damage per second by 10% per Mk.</description>
+    <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+    <thingCategories><li>BodyPartsBionic</li></thingCategories>
+    <graphicData><texPath>Bionix/Modules/BionixModuleAssembler</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+    <costList><Steel>12</Steel><ComponentIndustrial>4</ComponentIndustrial></costList>
+    <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+    <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Work</kind><hasMk>true</hasMk><allowedParts>BionixArm,BionixHand,BionixLeg,BionixJaw</allowedParts><energyCost>20</energyCost><effectHediff>BionixWorkEffectMeleeDps</effectHediff><workStats><MeleeDPS>10</MeleeDPS></workStats></li></modExtensions>
+  </ThingDef>
+  <HediffDef><defName>BionixWorkEffectMeleeDps</defName><label>Melee DPS module effect</label><description>Hidden effect of an installed BioniXe melee module.</description><hediffClass>Bionix.Core.Hediff_BionixWorkEffect</hediffClass>
+    <modExtensions><li Class="Bionix.Core.BionixWorkEffectExtension"><module>BionixModuleMeleeDps</module></li></modExtensions></HediffDef>
+  <RecipeDef><defName>BionixMakeModuleMeleeDps</defName><label>make Melee DPS module</label><jobString>Making a BioniXe module.</jobString>
+    <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill><unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+    <ingredients><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li><li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><BionixModuleMeleeDps>1</BionixModuleMeleeDps></products><uiIconThing>BionixModuleMeleeDps</uiIconThing>
+  </RecipeDef>
+</Defs>

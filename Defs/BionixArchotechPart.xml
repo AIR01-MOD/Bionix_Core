@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="ResourceBase">
+    <defName>BionixArchotechModulePart</defName>
+    <label>archotech module part</label>
+    <description>A salvaged archotech component for the highest Mk modules.</description>
+    <stackLimit>75</stackLimit>
+    <techLevel>Ultra</techLevel>
+    <graphicData><texPath>Bionix/ModuleBase</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <statBases><MarketValue>500</MarketValue><Mass>0.5</Mass></statBases>
+  </ThingDef>
+  <RecipeDef>
+    <defName>BionixSalvageArchotech</defName>
+    <label>salvage archotech bionic</label>
+    <description>Turn one archotech arm, leg, or eye into four archotech module parts.</description>
+    <jobString>Salvaging an archotech bionic.</jobString>
+    <workAmount>3000</workAmount><workSkill>Crafting</workSkill>
+    <ingredients><li><filter><thingDefs><li>ArchotechArm</li><li>ArchotechLeg</li><li>ArchotechEye</li></thingDefs></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>ArchotechArm</li><li>ArchotechLeg</li><li>ArchotechEye</li></thingDefs></fixedIngredientFilter>
+    <products><BionixArchotechModulePart>4</BionixArchotechModulePart></products>
+    <uiIconThing>BionixArchotechModulePart</uiIconThing>
+  </RecipeDef>
+</Defs>

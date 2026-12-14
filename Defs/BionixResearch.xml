@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Independent research preserves the vanilla Bionics project for other mods. -->
+  <ResearchProjectDef>
+    <defName>BionixReplacements</defName>
+    <label>BioniXe replacements</label>
+    <description>Unlocks BioniXe workbenches, the operation table and their modular implants. Research standard bionic replacements first.</description>
+    <baseCost>2000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <prerequisites><li>Bionics</li></prerequisites>
+    <researchViewX>18.20</researchViewX>
+    <researchViewY>3.60</researchViewY>
+  </ResearchProjectDef>
+</Defs>

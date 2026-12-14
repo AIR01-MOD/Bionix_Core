@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BionixMakeCore.label>fabriquer un Energy core</BionixMakeCore.label>
+  <BionixMakeArm.label>fabriquer un bras BioniXe</BionixMakeArm.label>
+  <BionixMakeLeg.label>fabriquer une jambe BioniXe</BionixMakeLeg.label>
+  <BionixMakeEye.label>fabriquer un œil BioniXe</BionixMakeEye.label>
+  <BionixMakeSpine.label>fabriquer une colonne BioniXe</BionixMakeSpine.label>
+  <BionixMakeHeart.label>fabriquer un cœur BioniXe</BionixMakeHeart.label>
+  <BionixMakeStomach.label>fabriquer un estomac BioniXe</BionixMakeStomach.label>
+  <BionixMakeEar.label>fabriquer une oreille BioniXe</BionixMakeEar.label>
+  <BionixMakeTongue.label>fabriquer une langue BioniXe</BionixMakeTongue.label>
+  <BionixMakeJaw.label>fabriquer une mâchoire BioniXe</BionixMakeJaw.label>
+  <BionixMakeNose.label>fabriquer un nez BioniXe</BionixMakeNose.label>
+  <BionixMakeHand.label>fabriquer une main BioniXe</BionixMakeHand.label>
+  <BionixMakeKidney.label>fabriquer un rein BioniXe</BionixMakeKidney.label>
+  <BionixMakeLung.label>fabriquer un poumon BioniXe</BionixMakeLung.label>
+  <BionixMakeBrain.label>fabriquer une interface cérébrale BioniXe</BionixMakeBrain.label>
+  <BionixMakeEfficiency1.label>fabriquer un module d'efficacité</BionixMakeEfficiency1.label>
+  <BionixMakePerformance1.label>fabriquer un module de performance</BionixMakePerformance1.label>
+  <BionixMakeBattery1.label>fabriquer une batterie</BionixMakeBattery1.label>
+  <BionixInstallCore.label>installer un Energy core</BionixInstallCore.label>
+  <BionixInstallArm.label>installer un bras BioniXe</BionixInstallArm.label>
+  <BionixInstallLeg.label>installer une jambe BioniXe</BionixInstallLeg.label>
+  <BionixInstallEye.label>installer un œil BioniXe</BionixInstallEye.label>
+  <BionixInstallSpine.label>installer une colonne BioniXe</BionixInstallSpine.label>
+  <BionixInstallHeart.label>installer un cœur BioniXe</BionixInstallHeart.label>
+  <BionixInstallStomach.label>installer un estomac BioniXe</BionixInstallStomach.label>
+  <BionixInstallEar.label>installer une oreille BioniXe</BionixInstallEar.label>
+  <BionixInstallTongue.label>installer une langue BioniXe</BionixInstallTongue.label>
+  <BionixInstallJaw.label>installer une mâchoire BioniXe</BionixInstallJaw.label>
+  <BionixInstallNose.label>installer un nez BioniXe</BionixInstallNose.label>
+  <BionixInstallHand.label>installer une main BioniXe</BionixInstallHand.label>
+  <BionixInstallKidney.label>installer un rein BioniXe</BionixInstallKidney.label>
+  <BionixInstallLung.label>installer un poumon BioniXe</BionixInstallLung.label>
+  <BionixInstallBrain.label>installer une interface cérébrale BioniXe</BionixInstallBrain.label>
+  <BionixChangeSlot1.label>modifier l'emplacement BioniXe 1</BionixChangeSlot1.label>
+  <BionixChangeSlot2.label>modifier l'emplacement BioniXe 2</BionixChangeSlot2.label>
+  <BionixClearSlot1.label>vider l'emplacement BioniXe 1</BionixClearSlot1.label>
+  <BionixClearSlot2.label>vider l'emplacement BioniXe 2</BionixClearSlot2.label>
+  <BionixRemove.label>retirer un implant BioniXe</BionixRemove.label>
+  <BionixConfigureSlots.label>configurer les emplacements BioniXe</BionixConfigureSlots.label>
+</LanguageData>

@@ -1,0 +1,633 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+<ThingDef ParentName="BodyPartBase">
+      <defName>BionixModuleDrill</defName><label>Drill module</label>
+      <description>Improves drill work. Each Mk raises the listed bonuses and fixed NiXe Energy use.</description>
+      <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+      <thingCategories><li>BodyPartsBionic</li></thingCategories>
+      <graphicData><texPath>Bionix/Modules/BionixModuleDrill</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+      <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+      <costList><Steel>12</Steel><ComponentIndustrial>4</ComponentIndustrial></costList>
+      <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+      <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Work</kind><hasMk>true</hasMk><allowedParts>BionixArm,BionixHand</allowedParts><energyCost>20</energyCost><effectHediff>BionixWorkEffectDrill</effectHediff><workStats><MiningSpeed>20</MiningSpeed></workStats></li></modExtensions>
+    </ThingDef>
+    <HediffDef><defName>BionixWorkEffectDrill</defName><label>Drill module effect</label><description>Internal work bonus.</description><hediffClass>Bionix.Core.Hediff_BionixWorkEffect</hediffClass>
+      <modExtensions><li Class="Bionix.Core.BionixWorkEffectExtension"><module>BionixModuleDrill</module></li></modExtensions></HediffDef>
+    <RecipeDef><defName>BionixMakeModuleDrill</defName><label>make drill module</label><jobString>Making a BioniXe module.</jobString>
+      <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill><unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+      <ingredients><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li><li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter><products><BionixModuleDrill>1</BionixModuleDrill></products>
+      <uiIconThing>BionixModuleDrill</uiIconThing></RecipeDef>
+<ThingDef ParentName="BodyPartBase">
+      <defName>BionixModuleDeepDrill</defName><label>Deep drill module</label>
+      <description>Improves deep drill work. Each Mk raises the listed bonuses and fixed NiXe Energy use.</description>
+      <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+      <thingCategories><li>BodyPartsBionic</li></thingCategories>
+      <graphicData><texPath>Bionix/Modules/BionixModuleDeepDrill</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+      <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+      <costList><Steel>12</Steel><ComponentIndustrial>4</ComponentIndustrial></costList>
+      <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+      <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Work</kind><hasMk>true</hasMk><allowedParts>BionixArm,BionixHand</allowedParts><energyCost>15</energyCost><effectHediff>BionixWorkEffectDeepDrill</effectHediff><workStats><DeepDrillingSpeed>20</DeepDrillingSpeed></workStats></li></modExtensions>
+    </ThingDef>
+    <HediffDef><defName>BionixWorkEffectDeepDrill</defName><label>Deep drill module effect</label><description>Internal work bonus.</description><hediffClass>Bionix.Core.Hediff_BionixWorkEffect</hediffClass>
+      <modExtensions><li Class="Bionix.Core.BionixWorkEffectExtension"><module>BionixModuleDeepDrill</module></li></modExtensions></HediffDef>
+    <RecipeDef><defName>BionixMakeModuleDeepDrill</defName><label>make deep drill module</label><jobString>Making a BioniXe module.</jobString>
+      <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill><unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+      <ingredients><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li><li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter><products><BionixModuleDeepDrill>1</BionixModuleDeepDrill></products>
+      <uiIconThing>BionixModuleDeepDrill</uiIconThing></RecipeDef>
+<ThingDef ParentName="BodyPartBase">
+      <defName>BionixModuleField</defName><label>Field module</label>
+      <description>Improves field work. Each Mk raises the listed bonuses and fixed NiXe Energy use.</description>
+      <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+      <thingCategories><li>BodyPartsBionic</li></thingCategories>
+      <graphicData><texPath>Bionix/Modules/BionixModuleField</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+      <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+      <costList><Steel>12</Steel><ComponentIndustrial>4</ComponentIndustrial></costList>
+      <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+      <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Work</kind><hasMk>true</hasMk><allowedParts>BionixArm,BionixHand</allowedParts><energyCost>20</energyCost><effectHediff>BionixWorkEffectField</effectHediff><workStats><PlantWorkSpeed>20</PlantWorkSpeed></workStats></li></modExtensions>
+    </ThingDef>
+    <HediffDef><defName>BionixWorkEffectField</defName><label>Field module effect</label><description>Internal work bonus.</description><hediffClass>Bionix.Core.Hediff_BionixWorkEffect</hediffClass>
+      <modExtensions><li Class="Bionix.Core.BionixWorkEffectExtension"><module>BionixModuleField</module></li></modExtensions></HediffDef>
+    <RecipeDef><defName>BionixMakeModuleField</defName><label>make field module</label><jobString>Making a BioniXe module.</jobString>
+      <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill><unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+      <ingredients><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li><li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter><products><BionixModuleField>1</BionixModuleField></products>
+      <uiIconThing>BionixModuleField</uiIconThing></RecipeDef>
+<ThingDef ParentName="BodyPartBase">
+      <defName>BionixModuleBuild</defName><label>Build module</label>
+      <description>Improves build work. Each Mk raises the listed bonuses and fixed NiXe Energy use.</description>
+      <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+      <thingCategories><li>BodyPartsBionic</li></thingCategories>
+      <graphicData><texPath>Bionix/Modules/BionixModuleBuild</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+      <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+      <costList><Steel>12</Steel><ComponentIndustrial>4</ComponentIndustrial></costList>
+      <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+      <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Work</kind><hasMk>true</hasMk><allowedParts>BionixArm,BionixHand</allowedParts><energyCost>20</energyCost><effectHediff>BionixWorkEffectBuild</effectHediff><workStats><ConstructionSpeed>20</ConstructionSpeed></workStats></li></modExtensions>
+    </ThingDef>
+    <HediffDef><defName>BionixWorkEffectBuild</defName><label>Build module effect</label><description>Internal work bonus.</description><hediffClass>Bionix.Core.Hediff_BionixWorkEffect</hediffClass>
+      <modExtensions><li Class="Bionix.Core.BionixWorkEffectExtension"><module>BionixModuleBuild</module></li></modExtensions></HediffDef>
+    <RecipeDef><defName>BionixMakeModuleBuild</defName><label>make build module</label><jobString>Making a BioniXe module.</jobString>
+      <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill><unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+      <ingredients><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li><li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter><products><BionixModuleBuild>1</BionixModuleBuild></products>
+      <uiIconThing>BionixModuleBuild</uiIconThing></RecipeDef>
+<ThingDef ParentName="BodyPartBase">
+      <defName>BionixModuleDoctor</defName><label>Doctor module</label>
+      <description>Improves doctor work. Each Mk raises the listed bonuses and fixed NiXe Energy use.</description>
+      <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+      <thingCategories><li>BodyPartsBionic</li></thingCategories>
+      <graphicData><texPath>Bionix/Modules/BionixModuleDoctor</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+      <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+      <costList><Steel>12</Steel><ComponentIndustrial>4</ComponentIndustrial></costList>
+      <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+      <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Work</kind><hasMk>true</hasMk><allowedParts>BionixArm,BionixHand</allowedParts><energyCost>25</energyCost><effectHediff>BionixWorkEffectDoctor</effectHediff><workStats><MedicalTendSpeed>15</MedicalTendSpeed><MedicalOperationSpeed>15</MedicalOperationSpeed></workStats></li></modExtensions>
+    </ThingDef>
+    <HediffDef><defName>BionixWorkEffectDoctor</defName><label>Doctor module effect</label><description>Internal work bonus.</description><hediffClass>Bionix.Core.Hediff_BionixWorkEffect</hediffClass>
+      <modExtensions><li Class="Bionix.Core.BionixWorkEffectExtension"><module>BionixModuleDoctor</module></li></modExtensions></HediffDef>
+    <RecipeDef><defName>BionixMakeModuleDoctor</defName><label>make doctor module</label><jobString>Making a BioniXe module.</jobString>
+      <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill><unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+      <ingredients><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li><li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter><products><BionixModuleDoctor>1</BionixModuleDoctor></products>
+      <uiIconThing>BionixModuleDoctor</uiIconThing></RecipeDef>
+<ThingDef ParentName="BodyPartBase">
+      <defName>BionixModuleChef</defName><label>Chef module</label>
+      <description>Improves chef work. Each Mk raises the listed bonuses and fixed NiXe Energy use.</description>
+      <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+      <thingCategories><li>BodyPartsBionic</li></thingCategories>
+      <graphicData><texPath>Bionix/Modules/BionixModuleChef</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+      <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+      <costList><Steel>12</Steel><ComponentIndustrial>4</ComponentIndustrial></costList>
+      <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+      <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Work</kind><hasMk>true</hasMk><allowedParts>BionixArm,BionixHand</allowedParts><energyCost>15</energyCost><effectHediff>BionixWorkEffectChef</effectHediff><workStats><CookSpeed>20</CookSpeed></workStats></li></modExtensions>
+    </ThingDef>
+    <HediffDef><defName>BionixWorkEffectChef</defName><label>Chef module effect</label><description>Internal work bonus.</description><hediffClass>Bionix.Core.Hediff_BionixWorkEffect</hediffClass>
+      <modExtensions><li Class="Bionix.Core.BionixWorkEffectExtension"><module>BionixModuleChef</module></li></modExtensions></HediffDef>
+    <RecipeDef><defName>BionixMakeModuleChef</defName><label>make chef module</label><jobString>Making a BioniXe module.</jobString>
+      <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill><unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+      <ingredients><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li><li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter><products><BionixModuleChef>1</BionixModuleChef></products>
+      <uiIconThing>BionixModuleChef</uiIconThing></RecipeDef>
+<ThingDef ParentName="BodyPartBase">
+      <defName>BionixModuleButcher</defName><label>Butcher module</label>
+      <description>Improves butcher work. Each Mk raises the listed bonuses and fixed NiXe Energy use.</description>
+      <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+      <thingCategories><li>BodyPartsBionic</li></thingCategories>
+      <graphicData><texPath>Bionix/Modules/BionixModuleButcher</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+      <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+      <costList><Steel>12</Steel><ComponentIndustrial>4</ComponentIndustrial></costList>
+      <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+      <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Work</kind><hasMk>true</hasMk><allowedParts>BionixArm,BionixHand</allowedParts><energyCost>15</energyCost><effectHediff>BionixWorkEffectButcher</effectHediff><workStats><ButcheryFleshSpeed>15</ButcheryFleshSpeed><ButcheryFleshEfficiency>5</ButcheryFleshEfficiency></workStats></li></modExtensions>
+    </ThingDef>
+    <HediffDef><defName>BionixWorkEffectButcher</defName><label>Butcher module effect</label><description>Internal work bonus.</description><hediffClass>Bionix.Core.Hediff_BionixWorkEffect</hediffClass>
+      <modExtensions><li Class="Bionix.Core.BionixWorkEffectExtension"><module>BionixModuleButcher</module></li></modExtensions></HediffDef>
+    <RecipeDef><defName>BionixMakeModuleButcher</defName><label>make butcher module</label><jobString>Making a BioniXe module.</jobString>
+      <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill><unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+      <ingredients><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li><li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter><products><BionixModuleButcher>1</BionixModuleButcher></products>
+      <uiIconThing>BionixModuleButcher</uiIconThing></RecipeDef>
+<ThingDef ParentName="BodyPartBase">
+      <defName>BionixModuleWorker</defName><label>Worker module</label>
+      <description>Improves worker work. Each Mk raises the listed bonuses and fixed NiXe Energy use.</description>
+      <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+      <thingCategories><li>BodyPartsBionic</li></thingCategories>
+      <graphicData><texPath>Bionix/Modules/BionixModuleWorker</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+      <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+      <costList><Steel>12</Steel><ComponentIndustrial>4</ComponentIndustrial></costList>
+      <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+      <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Work</kind><hasMk>true</hasMk><allowedParts>BionixBrain,BionixSpine</allowedParts><energyCost>30</energyCost><effectHediff>BionixWorkEffectWorker</effectHediff><workStats><WorkSpeedGlobal>5</WorkSpeedGlobal></workStats></li></modExtensions>
+    </ThingDef>
+    <HediffDef><defName>BionixWorkEffectWorker</defName><label>Worker module effect</label><description>Internal work bonus.</description><hediffClass>Bionix.Core.Hediff_BionixWorkEffect</hediffClass>
+      <modExtensions><li Class="Bionix.Core.BionixWorkEffectExtension"><module>BionixModuleWorker</module></li></modExtensions></HediffDef>
+    <RecipeDef><defName>BionixMakeModuleWorker</defName><label>make worker module</label><jobString>Making a BioniXe module.</jobString>
+      <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill><unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+      <ingredients><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li><li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter><products><BionixModuleWorker>1</BionixModuleWorker></products>
+      <uiIconThing>BionixModuleWorker</uiIconThing></RecipeDef>
+<ThingDef ParentName="BodyPartBase">
+      <defName>BionixModuleResearch</defName><label>Research module</label>
+      <description>Improves research work. Each Mk raises the listed bonuses and fixed NiXe Energy use.</description>
+      <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+      <thingCategories><li>BodyPartsBionic</li></thingCategories>
+      <graphicData><texPath>Bionix/Modules/BionixModuleResearch</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+      <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+      <costList><Steel>12</Steel><ComponentIndustrial>4</ComponentIndustrial></costList>
+      <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+      <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Work</kind><hasMk>true</hasMk><allowedParts>BionixBrain</allowedParts><energyCost>20</energyCost><effectHediff>BionixWorkEffectResearch</effectHediff><workStats><ResearchSpeed>20</ResearchSpeed></workStats></li></modExtensions>
+    </ThingDef>
+    <HediffDef><defName>BionixWorkEffectResearch</defName><label>Research module effect</label><description>Internal work bonus.</description><hediffClass>Bionix.Core.Hediff_BionixWorkEffect</hediffClass>
+      <modExtensions><li Class="Bionix.Core.BionixWorkEffectExtension"><module>BionixModuleResearch</module></li></modExtensions></HediffDef>
+    <RecipeDef><defName>BionixMakeModuleResearch</defName><label>make research module</label><jobString>Making a BioniXe module.</jobString>
+      <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill><unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+      <ingredients><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li><li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter><products><BionixModuleResearch>1</BionixModuleResearch></products>
+      <uiIconThing>BionixModuleResearch</uiIconThing></RecipeDef>
+<ThingDef ParentName="BodyPartBase">
+      <defName>BionixModuleExtractor</defName><label>Extractor module</label>
+      <description>Improves extractor work. Each Mk raises the listed bonuses and fixed NiXe Energy use.</description>
+      <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+      <thingCategories><li>BodyPartsBionic</li></thingCategories>
+      <graphicData><texPath>Bionix/Modules/BionixModuleExtractor</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+      <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+      <costList><Steel>12</Steel><ComponentIndustrial>4</ComponentIndustrial></costList>
+      <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+      <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Work</kind><hasMk>true</hasMk><allowedParts>BionixArm,BionixHand</allowedParts><energyCost>20</energyCost><effectHediff>BionixWorkEffectExtractor</effectHediff><workStats><MiningYield>5</MiningYield></workStats></li></modExtensions>
+    </ThingDef>
+    <HediffDef><defName>BionixWorkEffectExtractor</defName><label>Extractor module effect</label><description>Internal work bonus.</description><hediffClass>Bionix.Core.Hediff_BionixWorkEffect</hediffClass>
+      <modExtensions><li Class="Bionix.Core.BionixWorkEffectExtension"><module>BionixModuleExtractor</module></li></modExtensions></HediffDef>
+    <RecipeDef><defName>BionixMakeModuleExtractor</defName><label>make extractor module</label><jobString>Making a BioniXe module.</jobString>
+      <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill><unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+      <ingredients><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li><li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter><products><BionixModuleExtractor>1</BionixModuleExtractor></products>
+      <uiIconThing>BionixModuleExtractor</uiIconThing></RecipeDef>
+<ThingDef ParentName="BodyPartBase">
+      <defName>BionixModuleHarvester</defName><label>Harvester module</label>
+      <description>Improves harvester work. Each Mk raises the listed bonuses and fixed NiXe Energy use.</description>
+      <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+      <thingCategories><li>BodyPartsBionic</li></thingCategories>
+      <graphicData><texPath>Bionix/Modules/BionixModuleHarvester</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+      <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+      <costList><Steel>12</Steel><ComponentIndustrial>4</ComponentIndustrial></costList>
+      <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+      <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Work</kind><hasMk>true</hasMk><allowedParts>BionixArm,BionixHand</allowedParts><energyCost>20</energyCost><effectHediff>BionixWorkEffectHarvester</effectHediff><workStats><PlantHarvestYield>5</PlantHarvestYield></workStats></li></modExtensions>
+    </ThingDef>
+    <HediffDef><defName>BionixWorkEffectHarvester</defName><label>Harvester module effect</label><description>Internal work bonus.</description><hediffClass>Bionix.Core.Hediff_BionixWorkEffect</hediffClass>
+      <modExtensions><li Class="Bionix.Core.BionixWorkEffectExtension"><module>BionixModuleHarvester</module></li></modExtensions></HediffDef>
+    <RecipeDef><defName>BionixMakeModuleHarvester</defName><label>make harvester module</label><jobString>Making a BioniXe module.</jobString>
+      <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill><unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+      <ingredients><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li><li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter><products><BionixModuleHarvester>1</BionixModuleHarvester></products>
+      <uiIconThing>BionixModuleHarvester</uiIconThing></RecipeDef>
+<ThingDef ParentName="BodyPartBase">
+      <defName>BionixModuleTrader</defName><label>Trader module</label>
+      <description>Improves trader work. Each Mk raises the listed bonuses and fixed NiXe Energy use.</description>
+      <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+      <thingCategories><li>BodyPartsBionic</li></thingCategories>
+      <graphicData><texPath>Bionix/Modules/BionixModuleTrader</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+      <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+      <costList><Steel>12</Steel><ComponentIndustrial>4</ComponentIndustrial></costList>
+      <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+      <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Work</kind><hasMk>true</hasMk><allowedParts>BionixBrain,BionixJaw</allowedParts><energyCost>25</energyCost><effectHediff>BionixWorkEffectTrader</effectHediff><workStats><TradePriceImprovement>5</TradePriceImprovement></workStats></li></modExtensions>
+    </ThingDef>
+    <HediffDef><defName>BionixWorkEffectTrader</defName><label>Trader module effect</label><description>Internal work bonus.</description><hediffClass>Bionix.Core.Hediff_BionixWorkEffect</hediffClass>
+      <modExtensions><li Class="Bionix.Core.BionixWorkEffectExtension"><module>BionixModuleTrader</module></li></modExtensions></HediffDef>
+    <RecipeDef><defName>BionixMakeModuleTrader</defName><label>make trader module</label><jobString>Making a BioniXe module.</jobString>
+      <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill><unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+      <ingredients><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li><li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter><products><BionixModuleTrader>1</BionixModuleTrader></products>
+      <uiIconThing>BionixModuleTrader</uiIconThing></RecipeDef>
+<ThingDef ParentName="BodyPartBase">
+      <defName>BionixModulePsyfocus</defName><label>Psyfocus module</label>
+      <description>Improves psyfocus work. Each Mk raises the listed bonuses and fixed NiXe Energy use.</description>
+      <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+      <thingCategories><li>BodyPartsBionic</li></thingCategories>
+      <graphicData><texPath>Bionix/Modules/BionixModulePsyfocus</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+      <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+      <costList><Steel>12</Steel><ComponentIndustrial>4</ComponentIndustrial></costList>
+      <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+      <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Work</kind><hasMk>true</hasMk><allowedParts>BionixBrain</allowedParts><energyCost>20</energyCost><effectHediff>BionixWorkEffectPsyfocus</effectHediff><workStats><MeditationFocusGain>20</MeditationFocusGain></workStats></li></modExtensions>
+    </ThingDef>
+    <HediffDef><defName>BionixWorkEffectPsyfocus</defName><label>Psyfocus module effect</label><description>Internal work bonus.</description><hediffClass>Bionix.Core.Hediff_BionixWorkEffect</hediffClass>
+      <modExtensions><li Class="Bionix.Core.BionixWorkEffectExtension"><module>BionixModulePsyfocus</module></li></modExtensions></HediffDef>
+    <RecipeDef><defName>BionixMakeModulePsyfocus</defName><label>make psyfocus module</label><jobString>Making a BioniXe module.</jobString>
+      <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill><unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+      <ingredients><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li><li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter><products><BionixModulePsyfocus>1</BionixModulePsyfocus></products>
+      <uiIconThing>BionixModulePsyfocus</uiIconThing></RecipeDef>
+<ThingDef ParentName="BodyPartBase">
+      <defName>BionixModuleHearing</defName><label>Hearing module</label>
+      <description>Improves hearing work. Each Mk raises the listed bonuses and fixed NiXe Energy use.</description>
+      <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+      <thingCategories><li>BodyPartsBionic</li></thingCategories>
+      <graphicData><texPath>Bionix/Modules/BionixModuleHearing</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+      <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+      <costList><Steel>12</Steel><ComponentIndustrial>4</ComponentIndustrial></costList>
+      <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+      <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Work</kind><hasMk>true</hasMk><allowedParts>BionixEar</allowedParts><energyCost>15</energyCost><effectHediff>BionixWorkEffectHearing</effectHediff><capacity>Hearing</capacity><capacityPercent>10</capacityPercent></li></modExtensions>
+    </ThingDef>
+    <HediffDef><defName>BionixWorkEffectHearing</defName><label>Hearing module effect</label><description>Internal work bonus.</description><hediffClass>Bionix.Core.Hediff_BionixWorkEffect</hediffClass>
+      <modExtensions><li Class="Bionix.Core.BionixWorkEffectExtension"><module>BionixModuleHearing</module></li></modExtensions></HediffDef>
+    <RecipeDef><defName>BionixMakeModuleHearing</defName><label>make hearing module</label><jobString>Making a BioniXe module.</jobString>
+      <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill><unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+      <ingredients><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li><li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter><products><BionixModuleHearing>1</BionixModuleHearing></products>
+      <uiIconThing>BionixModuleHearing</uiIconThing></RecipeDef>
+<ThingDef ParentName="BodyPartBase">
+      <defName>BionixModulePrecision</defName><label>Precision module</label>
+      <description>Improves precision work. Each Mk raises the listed bonuses and fixed NiXe Energy use.</description>
+      <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+      <thingCategories><li>BodyPartsBionic</li></thingCategories>
+      <graphicData><texPath>Bionix/Modules/BionixModulePrecision</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+      <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+      <costList><Steel>12</Steel><ComponentIndustrial>4</ComponentIndustrial></costList>
+      <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+      <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Work</kind><hasMk>true</hasMk><allowedParts>BionixHand</allowedParts><energyCost>20</energyCost><effectHediff>BionixWorkEffectPrecision</effectHediff><capacity>Manipulation</capacity><capacityPercent>10</capacityPercent><workStats><MedicalTendQuality>10</MedicalTendQuality></workStats></li></modExtensions>
+    </ThingDef>
+    <HediffDef><defName>BionixWorkEffectPrecision</defName><label>Precision module effect</label><description>Internal work bonus.</description><hediffClass>Bionix.Core.Hediff_BionixWorkEffect</hediffClass>
+      <modExtensions><li Class="Bionix.Core.BionixWorkEffectExtension"><module>BionixModulePrecision</module></li></modExtensions></HediffDef>
+    <RecipeDef><defName>BionixMakeModulePrecision</defName><label>make precision module</label><jobString>Making a BioniXe module.</jobString>
+      <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill><unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+      <ingredients><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li><li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter><products><BionixModulePrecision>1</BionixModulePrecision></products>
+      <uiIconThing>BionixModulePrecision</uiIconThing></RecipeDef>
+<ThingDef ParentName="BodyPartBase">
+      <defName>BionixModuleCrafting</defName><label>Crafting module</label>
+      <description>Improves crafting work. Each Mk raises the listed bonuses and fixed NiXe Energy use.</description>
+      <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+      <thingCategories><li>BodyPartsBionic</li></thingCategories>
+      <graphicData><texPath>Bionix/Modules/BionixModuleCrafting</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+      <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+      <costList><Steel>12</Steel><ComponentIndustrial>4</ComponentIndustrial></costList>
+      <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+      <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Work</kind><hasMk>true</hasMk><allowedParts>BionixArm</allowedParts><energyCost>20</energyCost><effectHediff>BionixWorkEffectCrafting</effectHediff><workStats><GeneralLaborSpeed>15</GeneralLaborSpeed></workStats></li></modExtensions>
+    </ThingDef>
+    <HediffDef><defName>BionixWorkEffectCrafting</defName><label>Crafting module effect</label><description>Internal work bonus.</description><hediffClass>Bionix.Core.Hediff_BionixWorkEffect</hediffClass>
+      <modExtensions><li Class="Bionix.Core.BionixWorkEffectExtension"><module>BionixModuleCrafting</module></li></modExtensions></HediffDef>
+    <RecipeDef><defName>BionixMakeModuleCrafting</defName><label>make crafting module</label><jobString>Making a BioniXe module.</jobString>
+      <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill><unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+      <ingredients><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li><li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter><products><BionixModuleCrafting>1</BionixModuleCrafting></products>
+      <uiIconThing>BionixModuleCrafting</uiIconThing></RecipeDef>
+<ThingDef ParentName="BodyPartBase">
+      <defName>BionixModuleStability</defName><label>Stability module</label>
+      <description>Improves stability work. Each Mk raises the listed bonuses and fixed NiXe Energy use.</description>
+      <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+      <thingCategories><li>BodyPartsBionic</li></thingCategories>
+      <graphicData><texPath>Bionix/Modules/BionixModuleStability</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+      <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+      <costList><Steel>12</Steel><ComponentIndustrial>4</ComponentIndustrial></costList>
+      <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+      <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Work</kind><hasMk>true</hasMk><allowedParts>BionixSpine</allowedParts><energyCost>20</energyCost><effectHediff>BionixWorkEffectStability</effectHediff><workStats><PainShockThreshold>15</PainShockThreshold></workStats></li></modExtensions>
+    </ThingDef>
+    <HediffDef><defName>BionixWorkEffectStability</defName><label>Stability module effect</label><description>Internal work bonus.</description><hediffClass>Bionix.Core.Hediff_BionixWorkEffect</hediffClass>
+      <modExtensions><li Class="Bionix.Core.BionixWorkEffectExtension"><module>BionixModuleStability</module></li></modExtensions></HediffDef>
+    <RecipeDef><defName>BionixMakeModuleStability</defName><label>make stability module</label><jobString>Making a BioniXe module.</jobString>
+      <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill><unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+      <ingredients><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li><li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter><products><BionixModuleStability>1</BionixModuleStability></products>
+      <uiIconThing>BionixModuleStability</uiIconThing></RecipeDef>
+<ThingDef ParentName="BodyPartBase">
+      <defName>BionixModuleStamina</defName><label>Life module</label>
+      <description>Improves immunity gain speed and fertility. Each Mk raises the listed bonuses and fixed NiXe Energy use.</description>
+      <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+      <thingCategories><li>BodyPartsBionic</li></thingCategories>
+      <graphicData><texPath>Bionix/Modules/BionixModuleStamina</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+      <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+      <costList><Steel>12</Steel><ComponentIndustrial>4</ComponentIndustrial></costList>
+      <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+      <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Work</kind><hasMk>true</hasMk><allowedParts>BionixHeart</allowedParts><energyCost>25</energyCost><effectHediff>BionixWorkEffectStamina</effectHediff><workStats><ImmunityGainSpeed>10</ImmunityGainSpeed><Fertility MayRequire="ludeon.rimworld.biotech">10</Fertility></workStats></li></modExtensions>
+    </ThingDef>
+    <HediffDef><defName>BionixWorkEffectStamina</defName><label>Life module effect</label><description>Internal work bonus.</description><hediffClass>Bionix.Core.Hediff_BionixWorkEffect</hediffClass>
+      <modExtensions><li Class="Bionix.Core.BionixWorkEffectExtension"><module>BionixModuleStamina</module></li></modExtensions></HediffDef>
+    <RecipeDef><defName>BionixMakeModuleStamina</defName><label>make Life module</label><jobString>Making a BioniXe module.</jobString>
+      <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill><unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+      <ingredients><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li><li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter><products><BionixModuleStamina>1</BionixModuleStamina></products>
+      <uiIconThing>BionixModuleStamina</uiIconThing></RecipeDef>
+<ThingDef ParentName="BodyPartBase">
+      <defName>BionixModuleLearner</defName><label>Learner module</label>
+      <description>Improves learner work. Each Mk raises the listed bonuses and fixed NiXe Energy use.</description>
+      <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+      <thingCategories><li>BodyPartsBionic</li></thingCategories>
+      <graphicData><texPath>Bionix/Modules/BionixModuleLearner</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+      <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+      <costList><Steel>12</Steel><ComponentIndustrial>4</ComponentIndustrial></costList>
+      <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+      <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Work</kind><hasMk>true</hasMk><uniquePerBionix>true</uniquePerBionix><allowedParts>BionixBrain</allowedParts><energyCost>20</energyCost><effectHediff>BionixWorkEffectLearner</effectHediff><workStats><GlobalLearningFactor>10</GlobalLearningFactor></workStats></li></modExtensions>
+    </ThingDef>
+    <HediffDef><defName>BionixWorkEffectLearner</defName><label>Learner module effect</label><description>Internal work bonus.</description><hediffClass>Bionix.Core.Hediff_BionixWorkEffect</hediffClass>
+      <modExtensions><li Class="Bionix.Core.BionixWorkEffectExtension"><module>BionixModuleLearner</module></li></modExtensions></HediffDef>
+    <RecipeDef><defName>BionixMakeModuleLearner</defName><label>make learner module</label><jobString>Making a BioniXe module.</jobString>
+      <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill><unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+      <ingredients><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li><li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter><products><BionixModuleLearner>1</BionixModuleLearner></products>
+      <uiIconThing>BionixModuleLearner</uiIconThing></RecipeDef>
+<ThingDef ParentName="BodyPartBase" MayRequire="ludeon.rimworld.ideology">
+      <defName>BionixModuleConversion</defName><label>Conversion module</label>
+      <description>Improves conversion work. Each Mk raises the listed bonuses and fixed NiXe Energy use.</description>
+      <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+      <thingCategories><li>BodyPartsBionic</li></thingCategories>
+      <graphicData><texPath>Bionix/Modules/BionixModuleConversion</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+      <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+      <costList><Steel>12</Steel><ComponentIndustrial>4</ComponentIndustrial></costList>
+      <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+      <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Work</kind><hasMk>true</hasMk><allowedParts>BionixBrain</allowedParts><energyCost>20</energyCost><effectHediff>BionixWorkEffectConversion</effectHediff><workStats><ConversionPower>15</ConversionPower></workStats></li></modExtensions>
+    </ThingDef>
+    <HediffDef MayRequire="ludeon.rimworld.ideology"><defName>BionixWorkEffectConversion</defName><label>Conversion module effect</label><description>Internal work bonus.</description><hediffClass>Bionix.Core.Hediff_BionixWorkEffect</hediffClass>
+      <modExtensions><li Class="Bionix.Core.BionixWorkEffectExtension"><module>BionixModuleConversion</module></li></modExtensions></HediffDef>
+    <RecipeDef MayRequire="ludeon.rimworld.ideology"><defName>BionixMakeModuleConversion</defName><label>make conversion module</label><jobString>Making a BioniXe module.</jobString>
+      <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill><unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+      <ingredients><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li><li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter><products><BionixModuleConversion>1</BionixModuleConversion></products>
+      <uiIconThing>BionixModuleConversion</uiIconThing></RecipeDef>
+<ThingDef ParentName="BodyPartBase">
+      <defName>BionixModuleConsciousness</defName><label>Consciousness module</label>
+      <description>Improves consciousness work. Each Mk raises the listed bonuses and fixed NiXe Energy use.</description>
+      <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+      <thingCategories><li>BodyPartsBionic</li></thingCategories>
+      <graphicData><texPath>Bionix/Modules/BionixModuleConsciousness</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+      <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+      <costList><Steel>12</Steel><ComponentIndustrial>4</ComponentIndustrial></costList>
+      <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+      <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Work</kind><hasMk>true</hasMk><allowedParts>BionixBrain,BionixHeart,BionixStomach</allowedParts><energyCost>25</energyCost><effectHediff>BionixWorkEffectConsciousness</effectHediff><capacity>Consciousness</capacity><capacityPercent>10</capacityPercent></li></modExtensions>
+    </ThingDef>
+    <HediffDef><defName>BionixWorkEffectConsciousness</defName><label>Consciousness module effect</label><description>Internal work bonus.</description><hediffClass>Bionix.Core.Hediff_BionixWorkEffect</hediffClass>
+      <modExtensions><li Class="Bionix.Core.BionixWorkEffectExtension"><module>BionixModuleConsciousness</module></li></modExtensions></HediffDef>
+    <RecipeDef><defName>BionixMakeModuleConsciousness</defName><label>make consciousness module</label><jobString>Making a BioniXe module.</jobString>
+      <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill><unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+      <ingredients><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li><li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter><products><BionixModuleConsciousness>1</BionixModuleConsciousness></products>
+      <uiIconThing>BionixModuleConsciousness</uiIconThing></RecipeDef>
+<ThingDef ParentName="BodyPartBase">
+      <defName>BionixModuleHeal</defName><label>Heal module</label>
+      <description>Improves heal work. Each Mk raises the listed bonuses and fixed NiXe Energy use.</description>
+      <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+      <thingCategories><li>BodyPartsBionic</li></thingCategories>
+      <graphicData><texPath>Bionix/Modules/BionixModuleHeal</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+      <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+      <costList><Steel>12</Steel><ComponentIndustrial>4</ComponentIndustrial></costList>
+      <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+      <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Work</kind><hasMk>true</hasMk><allowedParts>BionixBrain,BionixHeart,BionixStomach</allowedParts><energyCost>20</energyCost><effectHediff>BionixWorkEffectHeal</effectHediff><workStats><ImmunityGainSpeed>20</ImmunityGainSpeed></workStats></li></modExtensions>
+    </ThingDef>
+    <HediffDef><defName>BionixWorkEffectHeal</defName><label>Heal module effect</label><description>Internal work bonus.</description><hediffClass>Bionix.Core.Hediff_BionixWorkEffect</hediffClass>
+      <modExtensions><li Class="Bionix.Core.BionixWorkEffectExtension"><module>BionixModuleHeal</module></li></modExtensions></HediffDef>
+    <RecipeDef><defName>BionixMakeModuleHeal</defName><label>make heal module</label><jobString>Making a BioniXe module.</jobString>
+      <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill><unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+      <ingredients><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li><li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter><products><BionixModuleHeal>1</BionixModuleHeal></products>
+      <uiIconThing>BionixModuleHeal</uiIconThing></RecipeDef>
+<ThingDef ParentName="BodyPartBase">
+      <defName>BionixModuleAntiPain</defName><label>Anti-pain module</label>
+      <description>Improves anti-pain work. Each Mk raises the listed bonuses and fixed NiXe Energy use.</description>
+      <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+      <thingCategories><li>BodyPartsBionic</li></thingCategories>
+      <graphicData><texPath>Bionix/Modules/BionixModuleAntiPain</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+      <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+      <costList><Steel>12</Steel><ComponentIndustrial>4</ComponentIndustrial></costList>
+      <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+      <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Work</kind><hasMk>true</hasMk><uniquePerBionix>true</uniquePerBionix><allowedParts>BionixBrain</allowedParts><energyCost>20</energyCost><effectHediff>BionixWorkEffectAntiPain</effectHediff><painReductionPercent>10</painReductionPercent></li></modExtensions>
+    </ThingDef>
+    <HediffDef><defName>BionixWorkEffectAntiPain</defName><label>Anti-pain module effect</label><description>Internal work bonus.</description><hediffClass>Bionix.Core.Hediff_BionixWorkEffect</hediffClass>
+      <modExtensions><li Class="Bionix.Core.BionixWorkEffectExtension"><module>BionixModuleAntiPain</module></li></modExtensions></HediffDef>
+    <RecipeDef><defName>BionixMakeModuleAntiPain</defName><label>make anti-pain module</label><jobString>Making a BioniXe module.</jobString>
+      <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill><unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+      <ingredients><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li><li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter><products><BionixModuleAntiPain>1</BionixModuleAntiPain></products>
+      <uiIconThing>BionixModuleAntiPain</uiIconThing></RecipeDef>
+<ThingDef ParentName="BodyPartBase">
+      <defName>BionixModuleCarrying</defName><label>Carrying module</label>
+      <description>Improves carrying work. Each Mk raises the listed bonuses and fixed NiXe Energy use.</description>
+      <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+      <thingCategories><li>BodyPartsBionic</li></thingCategories>
+      <graphicData><texPath>Bionix/Modules/BionixModuleCarrying</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+      <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+      <costList><Steel>12</Steel><ComponentIndustrial>4</ComponentIndustrial></costList>
+      <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+      <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Work</kind><hasMk>true</hasMk><allowedParts>BionixSpine</allowedParts><energyCost>20</energyCost><effectHediff>BionixWorkEffectCarrying</effectHediff><workStats><CarryingCapacity>20</CarryingCapacity></workStats></li></modExtensions>
+    </ThingDef>
+    <HediffDef><defName>BionixWorkEffectCarrying</defName><label>Carrying module effect</label><description>Internal work bonus.</description><hediffClass>Bionix.Core.Hediff_BionixWorkEffect</hediffClass>
+      <modExtensions><li Class="Bionix.Core.BionixWorkEffectExtension"><module>BionixModuleCarrying</module></li></modExtensions></HediffDef>
+    <RecipeDef><defName>BionixMakeModuleCarrying</defName><label>make carrying module</label><jobString>Making a BioniXe module.</jobString>
+      <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill><unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+      <ingredients><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li><li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter><products><BionixModuleCarrying>1</BionixModuleCarrying></products>
+      <uiIconThing>BionixModuleCarrying</uiIconThing></RecipeDef>
+<ThingDef ParentName="BodyPartBase">
+      <defName>BionixModuleMoving</defName><label>Moving module</label>
+      <description>Improves moving work. Each Mk raises the listed bonuses and fixed NiXe Energy use.</description>
+      <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+      <thingCategories><li>BodyPartsBionic</li></thingCategories>
+      <graphicData><texPath>Bionix/Modules/BionixModuleMoving</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+      <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+      <costList><Steel>12</Steel><ComponentIndustrial>4</ComponentIndustrial></costList>
+      <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+      <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Work</kind><hasMk>true</hasMk><allowedParts>BionixSpine,BionixLung</allowedParts><energyCost>20</energyCost><effectHediff>BionixWorkEffectMoving</effectHediff><capacity>Moving</capacity><capacityPercent>10</capacityPercent></li></modExtensions>
+    </ThingDef>
+    <HediffDef><defName>BionixWorkEffectMoving</defName><label>Moving module effect</label><description>Internal work bonus.</description><hediffClass>Bionix.Core.Hediff_BionixWorkEffect</hediffClass>
+      <modExtensions><li Class="Bionix.Core.BionixWorkEffectExtension"><module>BionixModuleMoving</module></li></modExtensions></HediffDef>
+    <RecipeDef><defName>BionixMakeModuleMoving</defName><label>make moving module</label><jobString>Making a BioniXe module.</jobString>
+      <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill><unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+      <ingredients><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li><li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter><products><BionixModuleMoving>1</BionixModuleMoving></products>
+      <uiIconThing>BionixModuleMoving</uiIconThing></RecipeDef>
+<ThingDef ParentName="BodyPartBase">
+      <defName>BionixModuleArmor</defName><label>Armor module</label>
+      <description>Improves armor work. Each Mk raises the listed bonuses and fixed NiXe Energy use.</description>
+      <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+      <thingCategories><li>BodyPartsBionic</li></thingCategories>
+      <graphicData><texPath>Bionix/Modules/BionixModuleArmor</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+      <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+      <costList><Steel>12</Steel><ComponentIndustrial>4</ComponentIndustrial></costList>
+      <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+      <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Work</kind><hasMk>true</hasMk><allowedParts>BionixSpine,BionixJaw</allowedParts><energyCost>25</energyCost><effectHediff>BionixWorkEffectArmor</effectHediff><armorPercent>10</armorPercent></li></modExtensions>
+    </ThingDef>
+    <HediffDef><defName>BionixWorkEffectArmor</defName><label>Armor module effect</label><description>Internal work bonus.</description><hediffClass>Bionix.Core.Hediff_BionixWorkEffect</hediffClass>
+      <modExtensions><li Class="Bionix.Core.BionixWorkEffectExtension"><module>BionixModuleArmor</module></li></modExtensions></HediffDef>
+    <RecipeDef><defName>BionixMakeModuleArmor</defName><label>make armor module</label><jobString>Making a BioniXe module.</jobString>
+      <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill><unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+      <ingredients><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li><li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter><products><BionixModuleArmor>1</BionixModuleArmor></products>
+      <uiIconThing>BionixModuleArmor</uiIconThing></RecipeDef>
+<ThingDef ParentName="BodyPartBase">
+      <defName>BionixModuleManipulation</defName><label>Manipulation module</label>
+      <description>Improves manipulation work. Each Mk raises the listed bonuses and fixed NiXe Energy use.</description>
+      <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+      <thingCategories><li>BodyPartsBionic</li></thingCategories>
+      <graphicData><texPath>Bionix/Modules/BionixModuleManipulation</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+      <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+      <costList><Steel>12</Steel><ComponentIndustrial>4</ComponentIndustrial></costList>
+      <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+      <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Work</kind><hasMk>true</hasMk><allowedParts>BionixSpine,BionixKidney</allowedParts><energyCost>20</energyCost><effectHediff>BionixWorkEffectManipulation</effectHediff><capacity>Manipulation</capacity><capacityPercent>10</capacityPercent></li></modExtensions>
+    </ThingDef>
+    <HediffDef><defName>BionixWorkEffectManipulation</defName><label>Manipulation module effect</label><description>Internal work bonus.</description><hediffClass>Bionix.Core.Hediff_BionixWorkEffect</hediffClass>
+      <modExtensions><li Class="Bionix.Core.BionixWorkEffectExtension"><module>BionixModuleManipulation</module></li></modExtensions></HediffDef>
+    <RecipeDef><defName>BionixMakeModuleManipulation</defName><label>make manipulation module</label><jobString>Making a BioniXe module.</jobString>
+      <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill><unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+      <ingredients><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li><li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter><products><BionixModuleManipulation>1</BionixModuleManipulation></products>
+      <uiIconThing>BionixModuleManipulation</uiIconThing></RecipeDef>
+<ThingDef ParentName="BodyPartBase">
+      <defName>BionixModuleMovement</defName><label>Movement module</label>
+      <description>Improves movement work. Each Mk raises the listed bonuses and fixed NiXe Energy use.</description>
+      <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+      <thingCategories><li>BodyPartsBionic</li></thingCategories>
+      <graphicData><texPath>Bionix/Modules/BionixModuleMovement</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+      <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+      <costList><Steel>12</Steel><ComponentIndustrial>4</ComponentIndustrial></costList>
+      <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+      <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Work</kind><hasMk>true</hasMk><allowedParts>BionixLeg</allowedParts><energyCost>20</energyCost><effectHediff>BionixWorkEffectMovement</effectHediff><workStats><MoveSpeed>10</MoveSpeed></workStats></li></modExtensions>
+    </ThingDef>
+    <HediffDef><defName>BionixWorkEffectMovement</defName><label>Movement module effect</label><description>Internal work bonus.</description><hediffClass>Bionix.Core.Hediff_BionixWorkEffect</hediffClass>
+      <modExtensions><li Class="Bionix.Core.BionixWorkEffectExtension"><module>BionixModuleMovement</module></li></modExtensions></HediffDef>
+    <RecipeDef><defName>BionixMakeModuleMovement</defName><label>make movement module</label><jobString>Making a BioniXe module.</jobString>
+      <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill><unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+      <ingredients><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li><li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter><products><BionixModuleMovement>1</BionixModuleMovement></products>
+      <uiIconThing>BionixModuleMovement</uiIconThing></RecipeDef>
+<ThingDef ParentName="BodyPartBase">
+      <defName>BionixModuleDodge</defName><label>Dodge module</label>
+      <description>Improves dodge work. Each Mk raises the listed bonuses and fixed NiXe Energy use.</description>
+      <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+      <thingCategories><li>BodyPartsBionic</li></thingCategories>
+      <graphicData><texPath>Bionix/Modules/BionixModuleDodge</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+      <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+      <costList><Steel>12</Steel><ComponentIndustrial>4</ComponentIndustrial></costList>
+      <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+      <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Work</kind><hasMk>true</hasMk><allowedParts>BionixLeg</allowedParts><energyCost>20</energyCost><effectHediff>BionixWorkEffectDodge</effectHediff><workStats><MeleeDodgeChance>10</MeleeDodgeChance></workStats></li></modExtensions>
+    </ThingDef>
+    <HediffDef><defName>BionixWorkEffectDodge</defName><label>Dodge module effect</label><description>Internal work bonus.</description><hediffClass>Bionix.Core.Hediff_BionixWorkEffect</hediffClass>
+      <modExtensions><li Class="Bionix.Core.BionixWorkEffectExtension"><module>BionixModuleDodge</module></li></modExtensions></HediffDef>
+    <RecipeDef><defName>BionixMakeModuleDodge</defName><label>make dodge module</label><jobString>Making a BioniXe module.</jobString>
+      <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill><unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+      <ingredients><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li><li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter><products><BionixModuleDodge>1</BionixModuleDodge></products>
+      <uiIconThing>BionixModuleDodge</uiIconThing></RecipeDef>
+<ThingDef ParentName="BodyPartBase">
+      <defName>BionixModuleToxic</defName><label>Toxic module</label>
+      <description>Improves toxic work. Each Mk raises the listed bonuses and fixed NiXe Energy use.</description>
+      <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+      <thingCategories><li>BodyPartsBionic</li></thingCategories>
+      <graphicData><texPath>Bionix/Modules/BionixModuleToxic</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+      <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+      <costList><Steel>12</Steel><ComponentIndustrial>4</ComponentIndustrial></costList>
+      <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+      <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Work</kind><hasMk>true</hasMk><allowedParts>BionixLung,BionixStomach,BionixKidney</allowedParts><energyCost>20</energyCost><effectHediff>BionixWorkEffectToxic</effectHediff><workStats><ToxicEnvironmentResistance>15</ToxicEnvironmentResistance></workStats></li></modExtensions>
+    </ThingDef>
+    <HediffDef><defName>BionixWorkEffectToxic</defName><label>Toxic module effect</label><description>Internal work bonus.</description><hediffClass>Bionix.Core.Hediff_BionixWorkEffect</hediffClass>
+      <modExtensions><li Class="Bionix.Core.BionixWorkEffectExtension"><module>BionixModuleToxic</module></li></modExtensions></HediffDef>
+    <RecipeDef><defName>BionixMakeModuleToxic</defName><label>make toxic module</label><jobString>Making a BioniXe module.</jobString>
+      <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill><unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+      <ingredients><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li><li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter><products><BionixModuleToxic>1</BionixModuleToxic></products>
+      <uiIconThing>BionixModuleToxic</uiIconThing></RecipeDef>
+<ThingDef ParentName="BodyPartBase">
+      <defName>BionixModuleBlood</defName><label>Blood module</label>
+      <description>Improves blood work. Each Mk raises the listed bonuses and fixed NiXe Energy use.</description>
+      <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+      <thingCategories><li>BodyPartsBionic</li></thingCategories>
+      <graphicData><texPath>Bionix/Modules/BionixModuleBlood</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+      <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+      <costList><Steel>12</Steel><ComponentIndustrial>4</ComponentIndustrial></costList>
+      <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+      <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Work</kind><hasMk>true</hasMk><allowedParts>BionixLung,BionixHeart,BionixStomach,BionixKidney</allowedParts><energyCost>20</energyCost><effectHediff>BionixWorkEffectBlood</effectHediff><capacity>BloodFiltration,BloodPumping</capacity><capacityPercent>10</capacityPercent></li></modExtensions>
+    </ThingDef>
+    <HediffDef><defName>BionixWorkEffectBlood</defName><label>Blood module effect</label><description>Internal work bonus.</description><hediffClass>Bionix.Core.Hediff_BionixWorkEffect</hediffClass>
+      <modExtensions><li Class="Bionix.Core.BionixWorkEffectExtension"><module>BionixModuleBlood</module></li></modExtensions></HediffDef>
+    <RecipeDef><defName>BionixMakeModuleBlood</defName><label>make blood module</label><jobString>Making a BioniXe module.</jobString>
+      <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill><unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+      <ingredients><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li><li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter><products><BionixModuleBlood>1</BionixModuleBlood></products>
+      <uiIconThing>BionixModuleBlood</uiIconThing></RecipeDef>
+<ThingDef ParentName="BodyPartBase">
+      <defName>BionixModuleShooting</defName><label>Shooting module</label>
+      <description>Improves shooting work. Each Mk raises the listed bonuses and fixed NiXe Energy use.</description>
+      <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+      <thingCategories><li>BodyPartsBionic</li></thingCategories>
+      <graphicData><texPath>Bionix/Modules/BionixModuleShooting</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+      <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+      <costList><Steel>12</Steel><ComponentIndustrial>4</ComponentIndustrial></costList>
+      <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+      <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Work</kind><hasMk>true</hasMk><allowedParts>BionixEye</allowedParts><energyCost>20</energyCost><effectHediff>BionixWorkEffectShooting</effectHediff><workStats><ShootingAccuracyPawn>10</ShootingAccuracyPawn></workStats></li></modExtensions>
+    </ThingDef>
+    <HediffDef><defName>BionixWorkEffectShooting</defName><label>Shooting module effect</label><description>Internal work bonus.</description><hediffClass>Bionix.Core.Hediff_BionixWorkEffect</hediffClass>
+      <modExtensions><li Class="Bionix.Core.BionixWorkEffectExtension"><module>BionixModuleShooting</module></li></modExtensions></HediffDef>
+    <RecipeDef><defName>BionixMakeModuleShooting</defName><label>make shooting module</label><jobString>Making a BioniXe module.</jobString>
+      <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill><unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+      <ingredients><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li><li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter><products><BionixModuleShooting>1</BionixModuleShooting></products>
+      <uiIconThing>BionixModuleShooting</uiIconThing></RecipeDef>
+<ThingDef ParentName="BodyPartBase">
+      <defName>BionixModuleAiming</defName><label>Aiming module</label>
+      <description>Improves aiming work. Each Mk raises the listed bonuses and fixed NiXe Energy use.</description>
+      <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+      <thingCategories><li>BodyPartsBionic</li></thingCategories>
+      <graphicData><texPath>Bionix/Modules/BionixModuleAiming</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+      <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+      <costList><Steel>12</Steel><ComponentIndustrial>4</ComponentIndustrial></costList>
+      <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+      <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Work</kind><hasMk>true</hasMk><uniquePerBionix>true</uniquePerBionix><allowedParts>BionixArm,BionixHand</allowedParts><energyCost>20</energyCost><effectHediff>BionixWorkEffectAiming</effectHediff><workStats><AimingDelayFactor>-3</AimingDelayFactor></workStats></li></modExtensions>
+    </ThingDef>
+    <HediffDef><defName>BionixWorkEffectAiming</defName><label>Aiming module effect</label><description>Internal work bonus.</description><hediffClass>Bionix.Core.Hediff_BionixWorkEffect</hediffClass>
+      <modExtensions><li Class="Bionix.Core.BionixWorkEffectExtension"><module>BionixModuleAiming</module></li></modExtensions></HediffDef>
+    <RecipeDef><defName>BionixMakeModuleAiming</defName><label>make aiming module</label><jobString>Making a BioniXe module.</jobString>
+      <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill><unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+      <ingredients><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li><li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter><products><BionixModuleAiming>1</BionixModuleAiming></products>
+      <uiIconThing>BionixModuleAiming</uiIconThing></RecipeDef>
+<ThingDef ParentName="BodyPartBase">
+      <defName>BionixModuleAssembler</defName><label>Assembler module</label>
+      <description>Improves assembler work. Each Mk raises the listed bonuses and fixed NiXe Energy use.</description>
+      <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+      <thingCategories><li>BodyPartsBionic</li></thingCategories>
+      <graphicData><texPath>Bionix/Modules/BionixModuleAssembler</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+      <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+      <costList><Steel>12</Steel><ComponentIndustrial>4</ComponentIndustrial></costList>
+      <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+      <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Work</kind><hasMk>true</hasMk><allowedParts>BionixArm,BionixHand</allowedParts><energyCost>25</energyCost><effectHediff>BionixWorkEffectAssembler</effectHediff><workStats><BionixCraftSpeed>10</BionixCraftSpeed></workStats></li></modExtensions>
+    </ThingDef>
+    <HediffDef><defName>BionixWorkEffectAssembler</defName><label>Assembler module effect</label><description>Internal work bonus.</description><hediffClass>Bionix.Core.Hediff_BionixWorkEffect</hediffClass>
+      <modExtensions><li Class="Bionix.Core.BionixWorkEffectExtension"><module>BionixModuleAssembler</module></li></modExtensions></HediffDef>
+    <RecipeDef><defName>BionixMakeModuleAssembler</defName><label>make assembler module</label><jobString>Making a BioniXe module.</jobString>
+      <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill><unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+      <ingredients><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li><li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter><products><BionixModuleAssembler>1</BionixModuleAssembler></products>
+      <uiIconThing>BionixModuleAssembler</uiIconThing></RecipeDef>
+<ThingDef ParentName="BodyPartBase">
+      <defName>BionixModuleCalibration</defName><label>Calibration module</label>
+      <description>Improves calibration work. Each Mk raises the listed bonuses and fixed NiXe Energy use.</description>
+      <techLevel>Spacer</techLevel><stackLimit>1</stackLimit><useHitPoints>false</useHitPoints>
+      <thingCategories><li>BodyPartsBionic</li></thingCategories>
+      <graphicData><texPath>Bionix/Modules/BionixModuleCalibration</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+      <statBases><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+      <costList><Steel>12</Steel><ComponentIndustrial>4</ComponentIndustrial></costList>
+      <comps><li Class="Bionix.Core.CompProperties_BionixModuleLevel"/></comps>
+      <modExtensions><li Class="Bionix.Core.BionixModuleExtension"><kind>Work</kind><hasMk>true</hasMk><uniquePerBionix>true</uniquePerBionix><allowedParts>BionixBrain</allowedParts><energyCost>25</energyCost><effectHediff>BionixWorkEffectCalibration</effectHediff><workStats><BionixQuality>10</BionixQuality></workStats></li></modExtensions>
+    </ThingDef>
+    <HediffDef><defName>BionixWorkEffectCalibration</defName><label>Calibration module effect</label><description>Internal work bonus.</description><hediffClass>Bionix.Core.Hediff_BionixWorkEffect</hediffClass>
+      <modExtensions><li Class="Bionix.Core.BionixWorkEffectExtension"><module>BionixModuleCalibration</module></li></modExtensions></HediffDef>
+    <RecipeDef><defName>BionixMakeModuleCalibration</defName><label>make calibration module</label><jobString>Making a BioniXe module.</jobString>
+      <workAmount>2000</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill><unfinishedThingDef>BionixUnfinishedWork</unfinishedThingDef>
+      <ingredients><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>12</count></li><li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li></ingredients>
+      <fixedIngredientFilter><thingDefs><li>Steel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter><products><BionixModuleCalibration>1</BionixModuleCalibration></products>
+      <uiIconThing>BionixModuleCalibration</uiIconThing></RecipeDef>
+</Defs>

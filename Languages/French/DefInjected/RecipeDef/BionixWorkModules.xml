@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+<BionixMakeModuleDrill.label>fabriquer un module drill</BionixMakeModuleDrill.label>
+<BionixMakeModuleDeepDrill.label>fabriquer un module deep drill</BionixMakeModuleDeepDrill.label>
+<BionixMakeModuleField.label>fabriquer un module field</BionixMakeModuleField.label>
+<BionixMakeModuleBuild.label>fabriquer un module build</BionixMakeModuleBuild.label>
+<BionixMakeModuleDoctor.label>fabriquer un module doctor</BionixMakeModuleDoctor.label>
+<BionixMakeModuleChef.label>fabriquer un module chef</BionixMakeModuleChef.label>
+<BionixMakeModuleButcher.label>fabriquer un module butcher</BionixMakeModuleButcher.label>
+<BionixMakeModuleWorker.label>fabriquer un module worker</BionixMakeModuleWorker.label>
+<BionixMakeModuleResearch.label>fabriquer un module research</BionixMakeModuleResearch.label>
+<BionixMakeModuleExtractor.label>fabriquer un module extractor</BionixMakeModuleExtractor.label>
+<BionixMakeModuleHarvester.label>fabriquer un module harvester</BionixMakeModuleHarvester.label>
+<BionixMakeModuleTrader.label>fabriquer un module trader</BionixMakeModuleTrader.label>
+<BionixMakeModulePsyfocus.label>fabriquer un module psyfocus</BionixMakeModulePsyfocus.label>
+<BionixMakeModuleHearing.label>fabriquer un module hearing</BionixMakeModuleHearing.label>
+<BionixMakeModulePrecision.label>fabriquer un module precision</BionixMakeModulePrecision.label>
+<BionixMakeModuleCrafting.label>fabriquer un module crafting</BionixMakeModuleCrafting.label>
+<BionixMakeModuleStability.label>fabriquer un module stability</BionixMakeModuleStability.label>
+<BionixMakeModuleStamina.label>fabriquer un Life module</BionixMakeModuleStamina.label>
+<BionixMakeModuleLearner.label>fabriquer un module learner</BionixMakeModuleLearner.label>
+<BionixMakeModuleConversion.label>fabriquer un module conversion</BionixMakeModuleConversion.label>
+<BionixMakeModuleConsciousness.label>fabriquer un module consciousness</BionixMakeModuleConsciousness.label>
+<BionixMakeModuleHeal.label>fabriquer un module heal</BionixMakeModuleHeal.label>
+<BionixMakeModuleAntiPain.label>fabriquer un module anti-pain</BionixMakeModuleAntiPain.label>
+<BionixMakeModuleCarrying.label>fabriquer un module carrying</BionixMakeModuleCarrying.label>
+<BionixMakeModuleMoving.label>fabriquer un module moving</BionixMakeModuleMoving.label>
+<BionixMakeModuleArmor.label>fabriquer un module armor</BionixMakeModuleArmor.label>
+<BionixMakeModuleManipulation.label>fabriquer un module manipulation</BionixMakeModuleManipulation.label>
+<BionixMakeModuleMovement.label>fabriquer un module movement</BionixMakeModuleMovement.label>
+<BionixMakeModuleDodge.label>fabriquer un module dodge</BionixMakeModuleDodge.label>
+<BionixMakeModuleToxic.label>fabriquer un module toxic</BionixMakeModuleToxic.label>
+<BionixMakeModuleBlood.label>fabriquer un module blood</BionixMakeModuleBlood.label>
+<BionixMakeModuleShooting.label>fabriquer un module shooting</BionixMakeModuleShooting.label>
+<BionixMakeModuleAiming.label>fabriquer un module aiming</BionixMakeModuleAiming.label>
+<BionixMakeModuleAssembler.label>fabriquer un module assembler</BionixMakeModuleAssembler.label>
+<BionixMakeModuleCalibration.label>fabriquer un module calibration</BionixMakeModuleCalibration.label>
+</LanguageData>

@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BionixReplaceVanilla>Remplacer les bioniques vanilla</BionixReplaceVanilla>
+  <BionixReplaceVanillaTip>Désactive les implants bioniques avancés et archotech officiels, leur fabrication et leurs opérations après redémarrage. Désactivé, les recettes BioniXe utilisent le bionique d'origine correspondant lorsqu'il existe.</BionixReplaceVanillaTip>
+  <BionixReplaceRestart>Nécessite un redémarrage du jeu. Les implants déjà installés restent dans les sauvegardes.</BionixReplaceRestart>
+  <BionixEfficiency>Module d'efficacité</BionixEfficiency>
+  <BionixPerformance>Module de performance</BionixPerformance>
+  <BionixBattery>Batterie</BionixBattery>
+  <BionixPerLevel>par niveau</BionixPerLevel>
+  <BionixMaxLevel>Niveau maximal</BionixMaxLevel>
+  <BionixImmunity>Immunité</BionixImmunity>
+  <BionixHunger>faim</BionixHunger>
+  <BionixFoodPoisoning>intoxication alimentaire</BionixFoodPoisoning>
+  <BionixHealing>guérison</BionixHealing>
+  <BionixBleeding>saignement</BionixBleeding>
+  <BionixMeleeDamage>dégâts au corps à corps</BionixMeleeDamage>
+  <BionixNoEffect>Aucun effet avec les réglages actuels</BionixNoEffect>
+  <BionixSpecialScaleTip>Effets spéciaux Mk : 100 = valeur vanilla par niveau. Seul Mk.1 est fabricable pour l'instant.</BionixSpecialScaleTip>
+  <BionixEnergy>NiXe Energy</BionixEnergy>
+  <BionixEnergyShort>Énergie</BionixEnergyShort>
+  <BionixNichrome>Nichrome</BionixNichrome>
+  <BionixNichromeSettings>Nichrome</BionixNichromeSettings>
+  <BionixNichromeConsumptionGroup>Réserve et consommation</BionixNichromeConsumptionGroup>
+  <BionixNichromeMarginsGroup>Seuils de performance</BionixNichromeMarginsGroup>
+  <BionixNichromePsychoGroup>Nichrome Psycho</BionixNichromePsychoGroup>
+  <BionixNichromeEnabled>Activer Nichrome</BionixNichromeEnabled>
+  <BionixNichromeLowMargin>Seuil de carence (%)</BionixNichromeLowMargin>
+  <BionixNichromeHighMargin>Seuil de surcharge (%)</BionixNichromeHighMargin>
+  <BionixSettingsResetNichrome>Réinitialiser Nichrome</BionixSettingsResetNichrome>
+  <BionixNichromeTargetWarning>La limite choisie atteint la zone de surcharge. Elle augmente les performances, mais peut provoquer Nichrome Psycho.</BionixNichromeTargetWarning>
+  <BionixNichromeDisabledTip>Nichrome est désactivé.</BionixNichromeDisabledTip>
+  <BionixNichromeSupplyMenu>Choisir les objets pour le ravitaillement automatique de Nichrome. Les cubes de Nichrome brut et pur sont désactivés par défaut.</BionixNichromeSupplyMenu>
+  <BionixNichromeTakeMultiple>Prendre plusieurs capsules de Nichrome…</BionixNichromeTakeMultiple>
+  <BionixNichromeTakeCount>Prendre {0} capsules de Nichrome</BionixNichromeTakeCount>
+  <BionixNichromeNeedsCore>Un Energy core fonctionnel et Nichrome actif sont nécessaires.</BionixNichromeNeedsCore>
+  <BionixNichromeUseMult>Consommation de Nichrome multipliée par ×{0}</BionixNichromeUseMult>
+  <BionixNichromeRestored>Nichrome restauré</BionixNichromeRestored>
+  <BionixNichromePerformance>Performance BioniXe</BionixNichromePerformance>
+  <BionixNichromeRiskMargin>Effet sur les seuils</BionixNichromeRiskMargin>
+  <BionixNichromeCutMargin>Seuil de carence +10 / surcharge −10 pendant un jour</BionixNichromeCutMargin>
+  <BionixNichromeRawMargin>Seuil de carence +20 / surcharge −20, risque de Nichrome Psycho +20 % pendant un jour</BionixNichromeRawMargin>
+  <BionixNichromeAddictionChance>Risque de dépendance</BionixNichromeAddictionChance>
+  <BionixNichromeCrisisHours>Heures avant le bonus maximal</BionixNichromeCrisisHours>
+  <BionixNichromeCrisisPeak>Bonus maximal de Nichrome Psycho (%)</BionixNichromeCrisisPeak>
+  <BionixNichromeCrisisEnabled>Activer Nichrome Psycho</BionixNichromeCrisisEnabled>
+  <BionixNichromeCrisisExplodes>Explosion quand le Nichrome atteint zéro</BionixNichromeCrisisExplodes>
+  <BionixNichromeExplosionChance>Chance d'explosion (%)</BionixNichromeExplosionChance>
+  <BionixNichromeCrisisDrops>Faire tomber les BioniXe et l'Energy core lors de l'explosion</BionixNichromeCrisisDrops>
+  <BionixDebugFillPawn>DEBUG : remplir le patient</BionixDebugFillPawn>
+  <BionixDebugFillPawnDesc>Installe tous les BioniXe compatibles avec le corps du patient et remplit leurs emplacements avec les modules compatibles au Mk maximal. Aucun objet n'est consommé.</BionixDebugFillPawnDesc>
+  <BionixDebugFillPawnDone>Test : {0} BioniXe installés ; {1}/{2} types de modules actifs utilisés.</BionixDebugFillPawnDone>
+  <BionixNichromeDebugTitle>DEBUG : Nichrome</BionixNichromeDebugTitle>
+  <BionixNichromeDebugCurrent>Nichrome actuel</BionixNichromeDebugCurrent>
+  <BionixNichromeDebugApply>Appliquer les valeurs</BionixNichromeDebugApply>
+  <BionixNichromeDebugCrisis>Déclencher Nichrome Psycho</BionixNichromeDebugCrisis>
+  <BionixNichromeCapacity>Nichrome maximal</BionixNichromeCapacity>
+  <BionixNichromePartCost>Consommation par BioniXe / jour</BionixNichromePartCost>
+  <BionixNichromeModuleCost>Consommation par module / jour</BionixNichromeModuleCost>
+  <BionixNichromeBerserk>Risque de Nichrome Psycho en surcharge / jour (%)</BionixNichromeBerserk>
+  <BionixNichromeBerserkReason>Nichrome Psycho</BionixNichromeBerserkReason>
+  <BionixNichromeTip>Nichrome : {0} / {1}&#10;Consommation : {2} / jour&#10;Approvisionnement cible : {3} %&#10;Carence : jusqu'à {4} % (gris, performances −40 %)&#10;Zone stable : bleu&#10;Surcharge : dès {5} % (orange, performances +20 %, risque de Nichrome Psycho {6} % / jour)&#10;Nichrome Psycho : au moins 200 Nichrome / jour ; bonus maximal après {7} heures. Se termine à zéro avec un risque d'explosion.&#10;À zéro : performances −80 %.</BionixNichromeTip>
+  <BionixSystemGlobalEnergy>Consommation globale d'énergie</BionixSystemGlobalEnergy>
+  <BionixSystemNichromeUse>Consommation de Nichrome</BionixSystemNichromeUse>
+  <BionixSystemMargin>Seuils de Nichrome</BionixSystemMargin>
+  <BionixSystemPsychoRisk>Risque de Nichrome Psycho</BionixSystemPsychoRisk>
+  <BionixModuleOnlyOne>Un seul exemplaire de ce module peut être installé dans chaque BioniXe.</BionixModuleOnlyOne>
+  <BionixModuleUniquePerPart>Un seul par BioniXe</BionixModuleUniquePerPart>
+  <BionixModuleUniquePerPartDesc>Autorise un exemplaire dans chaque pièce BioniXe. Les autres pièces peuvent chacune en recevoir un.</BionixModuleUniquePerPartDesc>
+  <BionixMarketModuleBase>Valeur de base du module</BionixMarketModuleBase>
+  <BionixMarketUpgrades>Matériaux des améliorations</BionixMarketUpgrades>
+  <BionixMarketPartBase>Valeur de base du BioniXe</BionixMarketPartBase>
+  <BionixMarketModules>Modules installés</BionixMarketModules>
+  <BionixEnergyDetailedTip>Energy use : {0} / {1} maximum. La consommation peut dépasser le maximum ; cela augmente la consommation de Nichrome.</BionixEnergyDetailedTip>
+  <BionixBaseUse>NiXe Energy de base</BionixBaseUse>
+  <BionixTotalUse>NiXe Energy use</BionixTotalUse>
+  <BionixEnergyMax>NiXe Energy max</BionixEnergyMax>
+  <BionixUnlockedSlots>Emplacements débloqués</BionixUnlockedSlots>
+  <BionixLockedSlot>Verrouillé</BionixLockedSlot>
+  <BionixSlotBoost>Cet emplacement multiplie les bonus du module par ×{0}. Son coût NiXe Energy ne change pas.</BionixSlotBoost>
+  <BionixSlotQualitySettings>Chance de base par qualité d'emplacement ; la compétence Fabrication et la qualité BioniXe multiplient ces chances :</BionixSlotQualitySettings>
+  <BionixUnlockMaterials>Matériaux pour débloquer les emplacements choisis</BionixUnlockMaterials>
+  <BionixUnlockAction>Débloquer les emplacements</BionixUnlockAction>
+  <BionixCancelUnlock>Annuler le déblocage de l'emplacement</BionixCancelUnlock>
+  <BionixAddModule>Ajouter un module à l'emplacement</BionixAddModule>
+  <BionixEfficiencyReduction>Réduction de NiXe Energy</BionixEfficiencyReduction>
+  <BionixPerformanceBonus>Bonus de performance</BionixPerformanceBonus>
+  <BionixBaseCapacity>Capacité NiXe Energy de base</BionixBaseCapacity>
+  <BionixBatteryBonus>Bonus de batterie NiXe Energy</BionixBatteryBonus>
+  <BionixTotalCapacity>Capacité totale de NiXe Energy</BionixTotalCapacity>
+  <BionixUnloadedEfficiency>Efficacité sans surcharge</BionixUnloadedEfficiency>
+  <BionixEffectiveEfficiency>Efficacité prévue</BionixEffectiveEfficiency>
+  <BionixOverloaded>SURCHARGE</BionixOverloaded>
+  <BionixNotEnoughEnergy>NiXe Energy insuffisante — modules désactivés</BionixNotEnoughEnergy>
+  <BionixTotals>Stats totales avec les add-ons prévus</BionixTotals>
+  <BionixUsed>utilisés</BionixUsed>
+  <BionixSlot>Emplacement</BionixSlot>
+  <BionixProjected>Après installation</BionixProjected>
+  <BionixEnergyTip>NiXe Energy restante = maximum − utilisation. Utilisation actuelle : {0}.</BionixEnergyTip>
+  <BionixConfigure>Configurer les add-ons</BionixConfigure>
+  <BionixConfigureDesc>Choisir un implant BioniXe et configurer ses deux emplacements en une tâche.</BionixConfigureDesc>
+  <BionixDebugTitle>Éditeur direct BioniXe</BionixDebugTitle>
+  <BionixDebugEdit>DEBUG : modifier BioniXe</BionixDebugEdit>
+  <BionixDebugApply>Appliquer directement</BionixDebugApply>
+  <BionixDebugApplied>Add-ons BioniXe modifiés directement.</BionixDebugApplied>
+  <BionixModuleAlreadyUsed>Cet add-on est déjà prévu pour l'autre emplacement.</BionixModuleAlreadyUsed>
+  <BionixPlanSurgery>Planifier une opération BioniXe</BionixPlanSurgery>
+  <BionixPlanSurgeryDesc>Installer ou retirer des implants et modifier leurs modules par opération médicale.</BionixPlanSurgeryDesc>
+  <BionixCancelTask>Annuler la tâche d'assemblage</BionixCancelTask>
+  <BionixNoMap>Carte indisponible.</BionixNoMap>
+  <BionixMedicalTitle>Table d'opération BioniXe</BionixMedicalTitle>
+  <BionixWorkshopTitle>Établi BioniXe</BionixWorkshopTitle>
+  <BionixPatient>Patient</BionixPatient>
+  <BionixInventory>Implants disponibles</BionixInventory>
+  <BionixInstalled>Implants installés</BionixInstalled>
+  <BionixModules>Add-ons disponibles</BionixModules>
+  <BionixRemoveModule>Retirer le module de l'emplacement choisi</BionixRemoveModule>
+  <BionixDebugCatalog>Afficher tous les bioniques, même absents de la carte (debug).</BionixDebugCatalog>
+  <BionixDebugModules>Afficher tous les modules compatibles, même absents de la carte (debug).</BionixDebugModules>
+  <BionixDirectCraft>DEBUG : fabriquer directement</BionixDirectCraft>
+  <BionixDirectInstall>DEBUG : installer directement</BionixDirectInstall>
+  <BionixDirectRemove>DEBUG : retirer</BionixDirectRemove>
+  <BionixDirectModify>DEBUG : modifier</BionixDirectModify>
+  <BionixDirectRemoveDone>Bionique retiré directement.</BionixDirectRemoveDone>
+  <BionixUpgradeTitle>Amélioration des modules BioniXe</BionixUpgradeTitle>
+  <BionixUpgradeGizmoDesc>Choisir un module et un Mk cible, puis planifier une amélioration répétée.</BionixUpgradeGizmoDesc>
+  <BionixUpgradeSelect>Choisir un module à gauche.</BionixUpgradeSelect>
+  <BionixUpgradeMax>Niveau Mk maximal atteint.</BionixUpgradeMax>
+  <BionixUpgradeFinalStats>Statistiques après amélioration</BionixUpgradeFinalStats>
+  <BionixUpgradeIngredients>Ingrédients nécessaires</BionixUpgradeIngredients>
+  <BionixUpgradePlan>Planifier l'amélioration en série</BionixUpgradePlan>
+  <BionixUpgradeDirect>DEBUG : fabriquer directement</BionixUpgradeDirect>
+  <BionixUpgradeInvalid>Amélioration BioniXe invalide.</BionixUpgradeInvalid>
+  <BionixUpgradeAlreadyPlanned>Cette amélioration est déjà planifiée.</BionixUpgradeAlreadyPlanned>
+  <BionixUpgradePlanned>Facture d'amélioration ajoutée. Elle reste active pour les prochains modules.</BionixUpgradePlanned>
+  <BionixUpgradeDirectDone>Module amélioré directement.</BionixUpgradeDirectDone>
+  <BionixDirectCraftDone>Bionique créé directement.</BionixDirectCraftDone>
+  <BionixDirectInstallDone>Bionique installé directement.</BionixDirectInstallDone>
+  <BionixDebugPreview>Objet absent de la carte : action planifiée indisponible.</BionixDebugPreview>
+  <BionixModuleEnergy>NiXe Energy utilisée par ce module.</BionixModuleEnergy>
+  <BionixDebugQuality>Qualité debug de l'emplacement : ×{0}. Clic : normal → ×1,25 → ×1,5 → ×2 → normal.</BionixDebugQuality>
+  <BionixSelectImplant>Choisir un implant à gauche.</BionixSelectImplant>
+  <BionixEmptySlot>vide</BionixEmptySlot>
+  <BionixClearSlot>Vider l'emplacement choisi</BionixClearSlot>
+  <BionixInstall>Planifier l'installation</BionixInstall>
+  <BionixRemove>Planifier le retrait</BionixRemove>
+  <BionixValidate>Valider la modification</BionixValidate>
+  <BionixTaskPending>Une tâche d'assemblage est déjà en attente.</BionixTaskPending>
+  <BionixInvalidTask>Prévoir au moins une modification valide sur un implant disponible.</BionixInvalidTask>
+  <BionixTaskQueued>Tâche BioniXe créée.</BionixTaskQueued>
+  <BionixNoPart>Aucune partie du corps compatible.</BionixNoPart>
+  <BionixSettingsGeneral>Général</BionixSettingsGeneral>
+  <BionixDuplicatePenalty>Les modules identiques multiplient leur consommation totale</BionixDuplicatePenalty>
+  <BionixDuplicatePenaltyRate>Surcoût par doublon (%)</BionixDuplicatePenaltyRate>
+  <BionixDisabled>Désactivé</BionixDisabled>
+  <BionixDuplicateUseWarning>Modules identiques : consommation multipliée ({0})</BionixDuplicateUseWarning>
+  <BionixSettingsResetGeneral>Réinitialiser Général</BionixSettingsResetGeneral>
+  <BionixSettingsParts>BioniXe</BionixSettingsParts>
+  <BionixSettingsModules>Modules</BionixSettingsModules>
+  <BionixSettingsExtensions>Extensions</BionixSettingsExtensions>
+  <BionixSettingsRecipes>Recettes</BionixSettingsRecipes>
+  <BionixRecipesReset>Réinitialiser les recettes</BionixRecipesReset>
+  <BionixRecipesRefining>Nichrome pur</BionixRecipesRefining>
+  <BionixRecipesRaw>Nichrome brut par cube</BionixRecipesRaw>
+  <BionixRecipesSilver>Argent par cube</BionixRecipesSilver>
+  <BionixRecipesBionix>Fabrication des BioniXe</BionixRecipesBionix>
+  <BionixRecipesAdvanced>Composants avancés</BionixRecipesAdvanced>
+  <BionixRecipesPlasteel>Plastacier</BionixRecipesPlasteel>
+  <BionixRecipesPure>Nichrome pur</BionixRecipesPure>
+  <BionixRecipesSmallDivisor>Diviseur du coût pour les BioniXe à 3 emplacements</BionixRecipesSmallDivisor>
+  <BionixRecipesModule>Fabrication des modules Mk.1</BionixRecipesModule>
+  <BionixRecipesModulePure>Nichrome pur</BionixRecipesModulePure>
+  <BionixRecipesSteel>Acier</BionixRecipesSteel>
+  <BionixRecipesUpgrades>Améliorations des modules</BionixRecipesUpgrades>
+  <BionixRecipesSetOne>Set acier (%)</BionixRecipesSetOne>
+  <BionixRecipesSetTwo>Set avancé (%)</BionixRecipesSetTwo>
+  <BionixRecipesSetThree>Set archotech : {0} %</BionixRecipesSetThree>
+  <BionixRecipesPureInterval>+1 Nichrome pur tous les N Mk.</BionixRecipesPureInterval>
+  <BionixRecipesSteelStep>Acier par étape</BionixRecipesSteelStep>
+  <BionixRecipesAdvancedStep>Composants avancés par étape</BionixRecipesAdvancedStep>
+  <BionixRecipesPlasteelFirst>Plastacier à la première étape avancée</BionixRecipesPlasteelFirst>
+  <BionixRecipesPlasteelStep>Plastacier par étape suivante</BionixRecipesPlasteelStep>
+  <BionixRecipesArchotech>Pièces archotech par étape</BionixRecipesArchotech>
+  <BionixRecipesGoldStep>Or par étape</BionixRecipesGoldStep>
+  <BionixInstallSites>Emplacements d'installation</BionixInstallSites>
+  <BionixInstallSiteRaces>Race : {0}</BionixInstallSiteRaces>
+  <BionixUnifyAlienParts>Version unifiée</BionixUnifyAlienParts>
+  <BionixUnifyAlienPartsDesc>Fusionne les BioniXe des races qui s'installent sur une partie du corps portant le même nom. Désactivé : un BioniXe par emplacement de race.</BionixUnifyAlienPartsDesc>
+  <BionixExtensionGenerated>BioniXe de races actifs / définis</BionixExtensionGenerated>
+  <BionixExtensionNoParts>Aucune pièce de race détectée. Vérifiez le chargement des mods de race et redémarrez le jeu.</BionixExtensionNoParts>
+  <BionixExtensionFramework>Framework de races détecté</BionixExtensionFramework>
+  <BionixExtensionIcons>Icônes bioniques utilisées</BionixExtensionIcons>
+  <BionixExtensionBills>Interface des recettes utilisée</BionixExtensionBills>
+  <BionixExtensionHarmony>Bibliothèque d'interface utilisée</BionixExtensionHarmony>
+  <BionixExtensionRace>Source de BioniXe de race</BionixExtensionRace>
+  <BionixSettingsResetAllModules>Tout réinitialiser</BionixSettingsResetAllModules>
+  <BionixSettingsResetParts>Tout réinitialiser</BionixSettingsResetParts>
+  <BionixSettingsBaseEnergy>NiXe Energy de base utilisée</BionixSettingsBaseEnergy>
+  <BionixSettingsApply>Appliquer</BionixSettingsApply>
+  <BionixSettingsReset>Réinitialiser</BionixSettingsReset>
+  <BionixSettingsStatStrength>Force des stats (% de base)</BionixSettingsStatStrength>
+  <BionixSettingsEnergyPerMk>NiXe Energy utilisée par Mk</BionixSettingsEnergyPerMk>
+  <BionixSettingsMaxMk>Mk maximum</BionixSettingsMaxMk>
+  <BionixSettingsCompatibleParts>Parties BioniXe compatibles</BionixSettingsCompatibleParts>
+  <BionixSettingsResetModule>Réinitialiser le module</BionixSettingsResetModule>
+  <BionixSettingsPerMk>par Mk (%)</BionixSettingsPerMk>
+  <BionixSettingsMaxSockets>Nombre maximal de sockets</BionixSettingsMaxSockets>
+  <BionixSettingsInitialSockets>Débloqués au départ</BionixSettingsInitialSockets>
+  <BionixSettingsResetPart>Réinitialiser ce BioniXe</BionixSettingsResetPart>
+  <BionixSettingsBonusPerMk>Bonus de stat par Mk (%)</BionixSettingsBonusPerMk>
+  <BionixSettingsBatteryPerMk>Capacité d'énergie par Mk</BionixSettingsBatteryPerMk>
+  <BionixRareSlotChance>Chance de socket rare (%)</BionixRareSlotChance>
+  <BionixRareSlotDecay>Baisse après réussite (%)</BionixRareSlotDecay>
+  <BionixRarityWeights>Chances des raretés (total 100 %)</BionixRarityWeights>
+  <BionixRarityProc>Chance %</BionixRarityProc>
+  <BionixRarityPerformance>Bonus %</BionixRarityPerformance>
+  <BionixRarityTotal>Total</BionixRarityTotal>
+  <BionixRarityAdd>Ajouter une rareté</BionixRarityAdd>
+  <BionixCustomAdd>Ajouter un module</BionixCustomAdd>
+  <BionixCustomDelete>Supprimer le module</BionixCustomDelete>
+  <BionixCustomDeleteConfirm>Supprimer {0} des modules personnalisés ? Les objets déjà fabriqués restent dans les sauvegardes.</BionixCustomDeleteConfirm>
+  <BionixCustomLimit>Maximum de 32 modules personnalisés atteint.</BionixCustomLimit>
+  <BionixCustomAddStat>Ajouter une stat</BionixCustomAddStat>
+  <BionixCustomChooseStat>Choisir une stat du pawn</BionixCustomChooseStat>
+  <BionixSettingsSearch>Rechercher...</BionixSettingsSearch>
+  <BionixUninstallButton>Désinstaller BioniXe d'une sauvegarde</BionixUninstallButton>
+  <BionixUninstallShortDescription>Choisir une sauvegarde et créer une copie sans BioniXe. Les membres naturels sont restaurés.</BionixUninstallShortDescription>
+  <BionixUninstallTitle>Désinstaller BioniXe d'une sauvegarde</BionixUninstallTitle>
+  <BionixUninstallExplanation>Choisis une sauvegarde. L'original reste intact. La copie retire les implants, objets et bâtiments BioniXe et restaure les membres naturels. Garde les mods de race utilisés par cette partie.</BionixUninstallExplanation>
+  <BionixUninstallSelect>Choisir</BionixUninstallSelect>
+  <BionixUninstallNoSaves>Aucune sauvegarde RimWorld trouvée.</BionixUninstallNoSaves>
+  <BionixUninstallMissingSave>La sauvegarde sélectionnée n'existe plus.</BionixUninstallMissingSave>
+  <BionixUninstallConfirm>Créer {1} à partir de {0} ? La sauvegarde originale restera intacte.</BionixUninstallConfirm>
+  <BionixUninstallDone>{0} créée. {1} membres naturels restaurés et {2} objets BioniXe retirés.</BionixUninstallDone>
+  <BionixUninstallFailed>Impossible de créer la sauvegarde nettoyée : {0}</BionixUninstallFailed>
+</LanguageData>

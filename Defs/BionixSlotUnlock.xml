@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+
+  <RecipeDef ParentName="SurgeryFlesh">
+    <defName>BionixUnlockSlot2</defName><label>unlock BioniXe slot 2</label>
+    <workerClass>Bionix.Core.Recipe_ConfigureBionix</workerClass>
+    <workAmount>2200</workAmount><workSkill>Medicine</workSkill><workSpeedStat>MedicalOperationSpeed</workSpeedStat>
+    <surgeryOutcomeEffect>SurgeryOutcomeBase</surgeryOutcomeEffect>
+    <jobString>Unlocking a BioniXe slot.</jobString>
+    <ingredients>
+      <li><filter><categories><li>Medicine</li></categories></filter><count>1</count></li>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>10</count></li>
+      <li><filter><thingDefs><li>ComponentSpacer</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><categories><li>Medicine</li></categories><thingDefs><li>Gold</li><li>ComponentSpacer</li></thingDefs></fixedIngredientFilter>
+    <appliedOnFixedBodyParts><li>BionixEnergySocket</li><li>Shoulder</li><li>Leg</li><li>Eye</li><li>Spine</li><li>Heart</li><li>Stomach</li><li>Ear</li><li>Tongue</li><li>Jaw</li><li>Nose</li><li>Hand</li><li>Kidney</li><li>Lung</li><li>Brain</li></appliedOnFixedBodyParts>
+  </RecipeDef>
+
+  <RecipeDef ParentName="SurgeryFlesh">
+    <defName>BionixUnlockSlot3</defName><label>unlock BioniXe slot 3</label>
+    <workerClass>Bionix.Core.Recipe_ConfigureBionix</workerClass>
+    <workAmount>2500</workAmount><workSkill>Medicine</workSkill><workSpeedStat>MedicalOperationSpeed</workSpeedStat>
+    <surgeryOutcomeEffect>SurgeryOutcomeBase</surgeryOutcomeEffect>
+    <jobString>Unlocking a BioniXe slot.</jobString>
+    <ingredients>
+      <li><filter><categories><li>Medicine</li></categories></filter><count>1</count></li>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>10</count></li>
+      <li><filter><thingDefs><li>ComponentSpacer</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><categories><li>Medicine</li></categories><thingDefs><li>Gold</li><li>ComponentSpacer</li></thingDefs></fixedIngredientFilter>
+    <appliedOnFixedBodyParts><li>BionixEnergySocket</li><li>Shoulder</li><li>Leg</li><li>Eye</li><li>Spine</li><li>Heart</li><li>Stomach</li><li>Ear</li><li>Tongue</li><li>Jaw</li><li>Nose</li><li>Hand</li><li>Kidney</li><li>Lung</li><li>Brain</li></appliedOnFixedBodyParts>
+  </RecipeDef>
+
+  <RecipeDef ParentName="SurgeryFlesh">
+    <defName>BionixUnlockSlot4</defName><label>unlock BioniXe slot 4</label>
+    <workerClass>Bionix.Core.Recipe_ConfigureBionix</workerClass>
+    <workAmount>2800</workAmount><workSkill>Medicine</workSkill><workSpeedStat>MedicalOperationSpeed</workSpeedStat>
+    <surgeryOutcomeEffect>SurgeryOutcomeBase</surgeryOutcomeEffect>
+    <jobString>Unlocking a BioniXe slot.</jobString>
+    <ingredients>
+      <li><filter><categories><li>Medicine</li></categories></filter><count>1</count></li>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>10</count></li>
+      <li><filter><thingDefs><li>ComponentSpacer</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><categories><li>Medicine</li></categories><thingDefs><li>Gold</li><li>ComponentSpacer</li></thingDefs></fixedIngredientFilter>
+    <appliedOnFixedBodyParts><li>BionixEnergySocket</li><li>Shoulder</li><li>Leg</li><li>Eye</li><li>Spine</li><li>Heart</li><li>Stomach</li><li>Ear</li><li>Tongue</li><li>Jaw</li><li>Nose</li><li>Hand</li><li>Kidney</li><li>Lung</li><li>Brain</li></appliedOnFixedBodyParts>
+  </RecipeDef>
+
+  <RecipeDef ParentName="SurgeryFlesh">
+    <defName>BionixUnlockSlot5</defName><label>unlock BioniXe slot 5</label>
+    <workerClass>Bionix.Core.Recipe_ConfigureBionix</workerClass>
+    <workAmount>3100</workAmount><workSkill>Medicine</workSkill><workSpeedStat>MedicalOperationSpeed</workSpeedStat>
+    <surgeryOutcomeEffect>SurgeryOutcomeBase</surgeryOutcomeEffect>
+    <jobString>Unlocking a BioniXe slot.</jobString>
+    <ingredients>
+      <li><filter><categories><li>Medicine</li></categories></filter><count>1</count></li>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>10</count></li>
+      <li><filter><thingDefs><li>ComponentSpacer</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><categories><li>Medicine</li></categories><thingDefs><li>Gold</li><li>ComponentSpacer</li></thingDefs></fixedIngredientFilter>
+    <appliedOnFixedBodyParts><li>BionixEnergySocket</li><li>Shoulder</li><li>Leg</li><li>Eye</li><li>Spine</li><li>Heart</li><li>Stomach</li><li>Ear</li><li>Tongue</li><li>Jaw</li><li>Nose</li><li>Hand</li><li>Kidney</li><li>Lung</li><li>Brain</li></appliedOnFixedBodyParts>
+  </RecipeDef>
+
+  <RecipeDef ParentName="SurgeryFlesh">
+    <defName>BionixUnlockSlots1</defName><label>unlock 1 BioniXe slot(s)</label>
+    <workerClass>Bionix.Core.Recipe_ConfigureBionix</workerClass>
+    <workAmount>2200</workAmount><workSkill>Medicine</workSkill><workSpeedStat>MedicalOperationSpeed</workSpeedStat>
+    <surgeryOutcomeEffect>SurgeryOutcomeBase</surgeryOutcomeEffect>
+    <jobString>Unlocking BioniXe slots.</jobString>
+    <ingredients>
+      <li><filter><categories><li>Medicine</li></categories></filter><count>1</count></li>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>10</count></li>
+      <li><filter><thingDefs><li>ComponentSpacer</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><categories><li>Medicine</li></categories><thingDefs><li>Gold</li><li>ComponentSpacer</li></thingDefs></fixedIngredientFilter>
+    <appliedOnFixedBodyParts><li>BionixEnergySocket</li><li>Shoulder</li><li>Leg</li><li>Eye</li><li>Spine</li><li>Heart</li><li>Stomach</li><li>Ear</li><li>Tongue</li><li>Jaw</li><li>Nose</li><li>Hand</li><li>Kidney</li><li>Lung</li><li>Brain</li></appliedOnFixedBodyParts>
+  </RecipeDef>
+
+  <RecipeDef ParentName="SurgeryFlesh">
+    <defName>BionixUnlockSlots2</defName><label>unlock 2 BioniXe slot(s)</label>
+    <workerClass>Bionix.Core.Recipe_ConfigureBionix</workerClass>
+    <workAmount>2500</workAmount><workSkill>Medicine</workSkill><workSpeedStat>MedicalOperationSpeed</workSpeedStat>
+    <surgeryOutcomeEffect>SurgeryOutcomeBase</surgeryOutcomeEffect>
+    <jobString>Unlocking BioniXe slots.</jobString>
+    <ingredients>
+      <li><filter><categories><li>Medicine</li></categories></filter><count>1</count></li>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>20</count></li>
+      <li><filter><thingDefs><li>ComponentSpacer</li></thingDefs></filter><count>4</count></li>
+    </ingredients>
+    <fixedIngredientFilter><categories><li>Medicine</li></categories><thingDefs><li>Gold</li><li>ComponentSpacer</li></thingDefs></fixedIngredientFilter>
+    <appliedOnFixedBodyParts><li>BionixEnergySocket</li><li>Shoulder</li><li>Leg</li><li>Eye</li><li>Spine</li><li>Heart</li><li>Stomach</li><li>Ear</li><li>Tongue</li><li>Jaw</li><li>Nose</li><li>Hand</li><li>Kidney</li><li>Lung</li><li>Brain</li></appliedOnFixedBodyParts>
+  </RecipeDef>
+
+  <RecipeDef ParentName="SurgeryFlesh">
+    <defName>BionixUnlockSlots3</defName><label>unlock 3 BioniXe slot(s)</label>
+    <workerClass>Bionix.Core.Recipe_ConfigureBionix</workerClass>
+    <workAmount>2800</workAmount><workSkill>Medicine</workSkill><workSpeedStat>MedicalOperationSpeed</workSpeedStat>
+    <surgeryOutcomeEffect>SurgeryOutcomeBase</surgeryOutcomeEffect>
+    <jobString>Unlocking BioniXe slots.</jobString>
+    <ingredients>
+      <li><filter><categories><li>Medicine</li></categories></filter><count>1</count></li>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>30</count></li>
+      <li><filter><thingDefs><li>ComponentSpacer</li></thingDefs></filter><count>6</count></li>
+    </ingredients>
+    <fixedIngredientFilter><categories><li>Medicine</li></categories><thingDefs><li>Gold</li><li>ComponentSpacer</li></thingDefs></fixedIngredientFilter>
+    <appliedOnFixedBodyParts><li>BionixEnergySocket</li><li>Shoulder</li><li>Leg</li><li>Eye</li><li>Spine</li><li>Heart</li><li>Stomach</li><li>Ear</li><li>Tongue</li><li>Jaw</li><li>Nose</li><li>Hand</li><li>Kidney</li><li>Lung</li><li>Brain</li></appliedOnFixedBodyParts>
+  </RecipeDef>
+
+  <RecipeDef ParentName="SurgeryFlesh">
+    <defName>BionixUnlockSlots4</defName><label>unlock 4 BioniXe slot(s)</label>
+    <workerClass>Bionix.Core.Recipe_ConfigureBionix</workerClass>
+    <workAmount>3100</workAmount><workSkill>Medicine</workSkill><workSpeedStat>MedicalOperationSpeed</workSpeedStat>
+    <surgeryOutcomeEffect>SurgeryOutcomeBase</surgeryOutcomeEffect>
+    <jobString>Unlocking BioniXe slots.</jobString>
+    <ingredients>
+      <li><filter><categories><li>Medicine</li></categories></filter><count>1</count></li>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>40</count></li>
+      <li><filter><thingDefs><li>ComponentSpacer</li></thingDefs></filter><count>8</count></li>
+    </ingredients>
+    <fixedIngredientFilter><categories><li>Medicine</li></categories><thingDefs><li>Gold</li><li>ComponentSpacer</li></thingDefs></fixedIngredientFilter>
+    <appliedOnFixedBodyParts><li>BionixEnergySocket</li><li>Shoulder</li><li>Leg</li><li>Eye</li><li>Spine</li><li>Heart</li><li>Stomach</li><li>Ear</li><li>Tongue</li><li>Jaw</li><li>Nose</li><li>Hand</li><li>Kidney</li><li>Lung</li><li>Brain</li></appliedOnFixedBodyParts>
+  </RecipeDef>
+</Defs>

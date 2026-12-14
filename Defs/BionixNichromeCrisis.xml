@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <MentalStateDef ParentName="Berserk">
+    <defName>BionixNichromeBerserk</defName>
+    <label>Nichrome Psycho</label>
+    <description>A violent Nichrome Psycho episode. BioniXe performance rises while Nichrome drains rapidly. At zero Nichrome the episode ends, with a configurable chance of explosion and implant loss.</description>
+    <stateClass>Bionix.Core.MentalState_BionixNichromeBerserk</stateClass>
+    <beginLetterDef>ThreatBig</beginLetterDef>
+    <nameColor>(1,0.2,0.2)</nameColor>
+    <recoverFromSleep>false</recoverFromSleep>
+    <minTicksBeforeRecovery>99999999</minTicksBeforeRecovery>
+    <maxTicksBeforeRecovery>99999999</maxTicksBeforeRecovery>
+    <recoveryMtbDays>99999999</recoveryMtbDays>
+  </MentalStateDef>
+</Defs>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/BodyDef[defName="Human"]/corePart/parts</xpath>
+    <value>
+      <li>
+        <def>BionixEnergySocket</def>
+        <coverage>0.001</coverage>
+        <depth>Inside</depth>
+        <groups><li>Torso</li></groups>
+      </li>
+    </value>
+  </Operation>
+</Patch>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Le socket est un organe distinct. Le core est un implant qui ne remplace ni le torse ni ce socket. -->
+  <BodyPartDef>
+    <defName>BionixEnergySocket</defName>
+    <label>Energy socket</label>
+    <hitPoints>10</hitPoints>
+    <skinCovered>true</skinCovered>
+    <canSuggestAmputation>false</canSuggestAmputation>
+  </BodyPartDef>
+</Defs>

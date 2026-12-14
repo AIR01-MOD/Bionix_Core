@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BionixCore.label>Energy core</BionixCore.label>
+  <BionixCore.description>Core thoracique fournissant 500 unités de NiXe Energy maximale.</BionixCore.description>
+  <BionixArm.label>bras BioniXe</BionixArm.label>
+  <BionixArm.description>Bras installé : 100 NiXe Energy consommée et 100 % d'efficacité de base.</BionixArm.description>
+  <BionixLeg.label>jambe BioniXe</BionixLeg.label>
+  <BionixLeg.description>Jambe installée : 100 NiXe Energy consommée et 100 % d'efficacité de base.</BionixLeg.description>
+  <BionixEye.label>œil BioniXe</BionixEye.label>
+  <BionixSpine.label>colonne BioniXe</BionixSpine.label>
+  <BionixHeart.label>cœur BioniXe</BionixHeart.label>
+  <BionixStomach.label>estomac BioniXe</BionixStomach.label>
+  <BionixEar.label>oreille BioniXe</BionixEar.label>
+  <BionixTongue.label>langue BioniXe</BionixTongue.label>
+  <BionixJaw.label>mâchoire BioniXe</BionixJaw.label>
+  <BionixNose.label>nez BioniXe</BionixNose.label>
+  <BionixHand.label>main BioniXe</BionixHand.label>
+  <BionixKidney.label>rein BioniXe</BionixKidney.label>
+  <BionixLung.label>poumon BioniXe</BionixLung.label>
+  <BionixBrain.label>interface cérébrale BioniXe</BionixBrain.label>
+</LanguageData>

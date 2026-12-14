@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BionixCraftSpeed.label>vitesse de fabrication BioniXe</BionixCraftSpeed.label>
+  <BionixCraftSpeed.description>Vitesse de fabrication des implants et modules BioniXe, d'assemblage des emplacements et d'amélioration des modules.</BionixCraftSpeed.description>
+  <BionixQuality.label>qualité BioniXe</BionixQuality.label>
+  <BionixQuality.description>Multiplie les chances d'obtenir un emplacement BioniXe amélioré. La compétence Fabrication augmente aussi ces chances.</BionixQuality.description>
+</LanguageData>

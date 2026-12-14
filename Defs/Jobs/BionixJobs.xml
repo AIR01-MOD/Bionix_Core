@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <JobDef>
+    <defName>BionixAssemble</defName>
+    <driverClass>Bionix.Core.JobDriver_BionixAssemble</driverClass>
+    <reportString>Configuring BioniXe add-on.</reportString>
+  </JobDef>
+  <JobDef>
+    <defName>BionixCraftSelectedModule</defName>
+    <driverClass>Bionix.Core.JobDriver_BionixCraftSelectedModule</driverClass>
+    <reportString>Upgrading a BioniXe module.</reportString>
+  </JobDef>
+  <WorkGiverDef>
+    <defName>BionixCraftSelectedModuleWork</defName>
+    <label>upgrade selected BioniXe module</label>
+    <giverClass>Bionix.Core.WorkGiver_BionixCraftSelectedModule</giverClass>
+    <workType>Crafting</workType><priorityInType>106</priorityInType>
+    <verb>upgrade at</verb><gerund>upgrading at</gerund>
+    <requiredCapacities><li>Manipulation</li></requiredCapacities>
+  </WorkGiverDef>
+  <WorkGiverDef>
+    <defName>BionixAssembleWork</defName>
+    <label>configure BioniXe implants</label>
+    <giverClass>Bionix.Core.WorkGiver_BionixAssemble</giverClass>
+    <workType>Crafting</workType><priorityInType>105</priorityInType>
+    <verb>configure</verb><gerund>configuring</gerund>
+    <requiredCapacities><li>Manipulation</li></requiredCapacities>
+  </WorkGiverDef>
+  <WorkGiverDef>
+    <defName>BionixCraftWork</defName>
+    <label>craft BioniXe items</label>
+    <giverClass>WorkGiver_DoBill</giverClass>
+    <workType>Crafting</workType><priorityInType>80</priorityInType>
+    <fixedBillGiverDefs><li>BionixWorkbench</li><li>BionixModuleWorkbench</li></fixedBillGiverDefs>
+    <verb>craft at</verb><gerund>crafting at</gerund>
+    <requiredCapacities><li>Manipulation</li></requiredCapacities>
+  </WorkGiverDef>
+</Defs>

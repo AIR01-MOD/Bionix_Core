@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BionixModuleMeleePenetration.label>module de pénétration en mêlée</BionixModuleMeleePenetration.label>
+  <BionixModuleMeleePenetration.description>Augmente la pénétration d’armure en mêlée de 10 % par Mk.</BionixModuleMeleePenetration.description>
+  <BionixModuleMeleeCooldown.label>module de récupération en mêlée</BionixModuleMeleeCooldown.label>
+  <BionixModuleMeleeCooldown.description>Réduit le délai entre les attaques de mêlée de 10 % par Mk.</BionixModuleMeleeCooldown.description>
+  <BionixModuleMeleeHit.label>module de précision en mêlée</BionixModuleMeleeHit.label>
+  <BionixModuleMeleeHit.description>Augmente les chances de toucher en mêlée de 10 % par Mk.</BionixModuleMeleeHit.description>
+  <BionixModuleMeleeDps.label>module de dégâts par seconde en mêlée</BionixModuleMeleeDps.label>
+  <BionixModuleMeleeDps.description>Augmente les dégâts par seconde en mêlée de 10 % par Mk.</BionixModuleMeleeDps.description>
+</LanguageData>

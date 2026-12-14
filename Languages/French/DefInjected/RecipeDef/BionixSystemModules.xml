@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BionixMakeModuleGlobalEnergy.label>fabriquer un module d'efficacité globale</BionixMakeModuleGlobalEnergy.label>
+  <BionixMakeModuleNichromeUse.label>fabriquer un module d'économie de Nichrome</BionixMakeModuleNichromeUse.label>
+  <BionixMakeModuleNichromeMargin.label>fabriquer un module de seuils Nichrome</BionixMakeModuleNichromeMargin.label>
+  <BionixMakeModuleNichromeRisk.label>fabriquer un module stabilisateur Nichrome</BionixMakeModuleNichromeRisk.label>
+  <BionixUpgradeBionixModuleGlobalEnergy.label>améliorer le module d'efficacité globale</BionixUpgradeBionixModuleGlobalEnergy.label>
+  <BionixUpgradeBionixModuleNichromeUse.label>améliorer le module d'économie de Nichrome</BionixUpgradeBionixModuleNichromeUse.label>
+  <BionixUpgradeBionixModuleNichromeMargin.label>améliorer le module de seuils Nichrome</BionixUpgradeBionixModuleNichromeMargin.label>
+  <BionixUpgradeBionixModuleNichromeRisk.label>améliorer le module stabilisateur Nichrome</BionixUpgradeBionixModuleNichromeRisk.label>
+</LanguageData>

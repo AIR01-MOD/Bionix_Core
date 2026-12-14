@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BenchBase">
+    <defName>BionixWorkbench</defName>
+    <label>BioniXe workbench</label>
+    <description>Crafts BioniXe implants and configures their module slots before installation.</description>
+    <thingClass>Bionix.Core.Building_BionixWorkbench</thingClass>
+    <size>(3,1)</size>
+    <graphicData><texPath>Bionix/Buildings/BionixWorkbench</texPath><graphicClass>Graphic_Multi</graphicClass><drawSize>(3,1)</drawSize></graphicData>
+    <statBases><MaxHitPoints>220</MaxHitPoints><WorkToBuild>2800</WorkToBuild><Flammability>1</Flammability></statBases>
+    <costList><ComponentSpacer>1</ComponentSpacer><Plasteel>60</Plasteel><BionixNichromeRaw>100</BionixNichromeRaw></costList>
+    <comps>
+      <li Class="CompProperties_Power"><compClass>CompPowerTrader</compClass><basePowerConsumption>150</basePowerConsumption></li>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="CompProperties_Breakdownable"/>
+    </comps>
+    <inspectorTabs><li>ITab_Bills</li></inspectorTabs>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset><hasInteractionCell>true</hasInteractionCell>
+    <designationCategory>Production</designationCategory><researchPrerequisites><li>BionixReplacements</li></researchPrerequisites>
+    <recipes>
+      <li>BionixMakeNichromeRefined</li><li>BionixMakeNichromeCut</li><li>BionixMakeNichromeCapsule</li><li>BionixMakeNichromePure</li><li>BionixMakeCore</li><li>BionixMakeArm</li><li>BionixMakeLeg</li>
+      <li>BionixMakeEye</li><li>BionixMakeSpine</li><li>BionixMakeHeart</li>
+      <li>BionixMakeStomach</li><li>BionixMakeEar</li><li>BionixMakeTongue</li><li>BionixMakeJaw</li>
+      <li>BionixMakeNose</li><li>BionixMakeHand</li><li>BionixMakeKidney</li>
+      <li>BionixMakeLung</li><li>BionixMakeBrain</li>
+    </recipes>
+  </ThingDef>
+
+  <ThingDef ParentName="BenchBase">
+    <defName>BionixModuleWorkbench</defName>
+    <label>BioniXe module workbench</label>
+      <description>Builds Mk.1 add-ons and upgrades existing modules to higher Mk levels.</description>
+    <thingClass>Bionix.Core.Building_BionixModuleWorkbench</thingClass>
+    <size>(2,1)</size>
+    <graphicData><texPath>Bionix/Buildings/BionixModuleWorkbench</texPath><graphicClass>Graphic_Multi</graphicClass><drawSize>(2,1)</drawSize></graphicData>
+    <statBases><MaxHitPoints>180</MaxHitPoints><WorkToBuild>2400</WorkToBuild><Flammability>1</Flammability></statBases>
+    <costList><ComponentSpacer>1</ComponentSpacer><Plasteel>40</Plasteel><BionixNichromeRefined>5</BionixNichromeRefined></costList>
+    <comps>
+      <li Class="CompProperties_Power"><compClass>CompPowerTrader</compClass><basePowerConsumption>100</basePowerConsumption></li>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="CompProperties_Breakdownable"/>
+    </comps>
+    <inspectorTabs><li>ITab_Bills</li></inspectorTabs>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset><hasInteractionCell>true</hasInteractionCell>
+    <designationCategory>Production</designationCategory><researchPrerequisites><li>BionixReplacements</li></researchPrerequisites>
+    <recipes><li>BionixSalvageArchotech</li><li>BionixMakeEfficiency1</li><li>BionixMakePerformance1</li><li>BionixMakeBattery1</li><li>BionixMakeModuleGlobalEnergy</li><li>BionixMakeModuleNichromeUse</li><li>BionixMakeModuleNichromeMargin</li><li>BionixMakeModuleNichromeRisk</li><li>BionixMakeModuleDrill</li><li>BionixMakeModuleDeepDrill</li><li>BionixMakeModuleField</li><li>BionixMakeModuleBuild</li><li>BionixMakeModuleDoctor</li><li>BionixMakeModuleChef</li><li>BionixMakeModuleButcher</li><li>BionixMakeModuleWorker</li><li>BionixMakeModuleResearch</li><li>BionixMakeModuleExtractor</li><li>BionixMakeModuleHarvester</li><li>BionixMakeModuleTrader</li><li>BionixMakeModulePsyfocus</li><li>BionixMakeModuleHearing</li><li>BionixMakeModulePrecision</li><li>BionixMakeModuleCrafting</li><li>BionixMakeModuleStability</li><li>BionixMakeModuleStamina</li><li>BionixMakeModuleLearner</li><li MayRequire="ludeon.rimworld.ideology">BionixMakeModuleConversion</li><li>BionixMakeModuleConsciousness</li><li>BionixMakeModuleHeal</li><li>BionixMakeModuleAntiPain</li><li>BionixMakeModuleCarrying</li><li>BionixMakeModuleMoving</li><li>BionixMakeModuleArmor</li><li>BionixMakeModuleManipulation</li><li>BionixMakeModuleMovement</li><li>BionixMakeModuleDodge</li><li>BionixMakeModuleToxic</li><li>BionixMakeModuleBlood</li><li>BionixMakeModuleShooting</li><li>BionixMakeModuleAiming</li><li>BionixMakeModuleAssembler</li><li>BionixMakeModuleCalibration</li><li>BionixMakeModuleMeleePenetration</li><li>BionixMakeModuleMeleeCooldown</li><li>BionixMakeModuleMeleeHit</li><li>BionixMakeModuleMeleeDps</li></recipes>
+  </ThingDef>
+
+  <ThingDef ParentName="BedWithQualityBase">
+    <defName>BionixOperationTable</defName>
+    <label>BioniXe operation table</label>
+    <description>A medical bed with a BioniXe planning console. Operations are performed by doctors using the normal medical work system.</description>
+    <thingClass>Bionix.Core.Building_BionixOperationTable</thingClass>
+    <size>(1,2)</size>
+    <graphicData><texPath>Bionix/Buildings/BionixOperationTable</texPath><graphicClass>Graphic_Multi</graphicClass><shaderType>CutoutComplex</shaderType><drawSize>(1,2)</drawSize></graphicData>
+    <statBases><MaxHitPoints>170</MaxHitPoints><WorkToBuild>3200</WorkToBuild><Mass>45</Mass><BedRestEffectiveness>1</BedRestEffectiveness><Comfort>0.8</Comfort><SurgerySuccessChanceFactor>1.1</SurgerySuccessChanceFactor></statBases>
+    <costList><ComponentIndustrial>5</ComponentIndustrial><BionixNichromeRefined>2</BionixNichromeRefined></costList>
+    <!-- BedWithQualityBase has a facility placement worker: it needs this comp. -->
+    <comps>
+      <li Class="CompProperties_AffectedByFacilities">
+        <linkableFacilities>
+          <li>VitalsMonitor</li>
+          <li>EndTable</li>
+          <li>Dresser</li>
+        </linkableFacilities>
+      </li>
+    </comps>
+    <!-- A bed is not a facility. The inherited placement worker calls CompFacility on it. -->
+    <placeWorkers Inherit="false" />
+    <building><bed_showSleeperBody>false</bed_showSleeperBody><bed_defaultMedical>true</bed_defaultMedical><bed_healPerDay>10</bed_healPerDay><buildingSizeCategory>Small</buildingSizeCategory></building>
+    <designationCategory>Production</designationCategory><researchPrerequisites><li>BionixReplacements</li></researchPrerequisites>
+  </ThingDef>
+</Defs>

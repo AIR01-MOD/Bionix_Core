@@ -1,0 +1,7 @@
+Source/bin/
+Source/obj/
+Assemblies/*.pdb
+Assets.zip
+Assets.zip.fingerprint
+Assets.zip.roles
+Assets.zip.stamps

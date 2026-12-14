@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="Bionix.Core.PatchOperation_BionixAlienRaces, Bionix.Core"/>
+</Patch>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="UnfinishedBase">
+    <defName>BionixUnfinishedWork</defName>
+    <label>unfinished BioniXe work</label>
+    <thingClass>Bionix.Core.Thing_BionixUnfinished</thingClass>
+    <graphicData><texPath>Bionix/UnfinishedModule</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <stuffCategories Inherit="false" />
+  </ThingDef>
+</Defs>

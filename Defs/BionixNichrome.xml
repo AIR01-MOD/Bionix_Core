@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="DrugPillBase">
+    <defName>BionixNichromeRefined</defName><label>pure Nichrome</label>
+    <description>Raw Nichrome refined into a smooth, dense cube for manufacturing BioniXe and modules. Taking it restores 50 Nichrome without a temporary performance effect.</description>
+    <graphicData><texPath>Bionix/Nichrome/NichromeRefined</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <thingCategories Inherit="False"><li>ResourcesRaw</li></thingCategories>
+    <statBases><MarketValue>100</MarketValue><Mass>0.15</Mass><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+    <stackLimit>75</stackLimit><useHitPoints>false</useHitPoints>
+    <comps><li Class="CompProperties_Drug"><chemical>BionixNichrome</chemical><addictiveness>0.010</addictiveness><existingAddictionSeverityOffset>0.20</existingAddictionSeverityOffset><needLevelOffset>0.9</needLevelOffset><listOrder>1005</listOrder></li><li Class="Bionix.Core.CompProperties_BionixNichromeInfo"/></comps>
+    <ingestible><drugCategory>Medical</drugCategory><maxNumToIngestAtOnce>1</maxNumToIngestAtOnce><defaultNumToIngestAtOnce>1</defaultNumToIngestAtOnce><outcomeDoers><li Class="Bionix.Core.IngestionOutcomeDoer_BionixNichrome"><kind>Refined</kind></li></outcomeDoers></ingestible>
+  </ThingDef>
+
+  <RecipeDef>
+    <defName>BionixMakeNichromeRefined</defName><label>refine pure Nichrome</label><jobString>Refining Nichrome.</jobString>
+    <workAmount>700</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+    <ingredients><li><filter><thingDefs><li>BionixNichromeRaw</li></thingDefs></filter><count>12</count></li><li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>BionixNichromeRaw</li><li>Silver</li></thingDefs></fixedIngredientFilter>
+    <products><BionixNichromeRefined>1</BionixNichromeRefined></products><uiIconThing>BionixNichromeRefined</uiIconThing>
+  </RecipeDef>
+
+  <ThingDef ParentName="DrugPillBase">
+    <defName>BionixNichromeRaw</defName><label>raw Nichrome</label>
+    <description>A pale metallic mineral. Ingesting it restores 100 Nichrome, shifts both thresholds by 20 points, and raises the chance of Nichrome Psycho for one day.</description>
+    <graphicData><texPath>Bionix/Nichrome/NichromeRaw</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <thingCategories Inherit="False"><li>ResourcesRaw</li></thingCategories>
+    <deepCommonality>2</deepCommonality><deepCountPerPortion>40</deepCountPerPortion><deepLumpSizeRange>10~20</deepLumpSizeRange>
+    <statBases><MarketValue>5</MarketValue><Mass>0.10</Mass><DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability></statBases>
+    <comps><li Class="CompProperties_Drug"><chemical>BionixNichrome</chemical><addictiveness>0.10</addictiveness><existingAddictionSeverityOffset>0.10</existingAddictionSeverityOffset><needLevelOffset>0.8</needLevelOffset><listOrder>1010</listOrder></li><li Class="Bionix.Core.CompProperties_BionixNichromeInfo"/></comps>
+    <ingestible><drugCategory>Medical</drugCategory><maxNumToIngestAtOnce>1</maxNumToIngestAtOnce><outcomeDoers><li Class="Bionix.Core.IngestionOutcomeDoer_BionixNichrome"><kind>Raw</kind></li></outcomeDoers></ingestible>
+  </ThingDef>
+
+  <ThingDef ParentName="DrugPillBase">
+    <defName>BionixNichromeCut</defName><label>cut Nichrome capsule</label>
+    <thingClass>Bionix.Core.Thing_BionixNichromeCapsule</thingClass>
+    <description>Restores 10 Nichrome and shifts the performance margins by 10 points for one day.</description>
+    <graphicData><texPath>Bionix/Nichrome/NichromeCut</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <statBases><MarketValue>10</MarketValue><Mass>0.02</Mass></statBases>
+    <comps><li Class="CompProperties_Drug"><chemical>BionixNichrome</chemical><addictiveness>0.05</addictiveness><existingAddictionSeverityOffset>0.08</existingAddictionSeverityOffset><needLevelOffset>0.8</needLevelOffset><listOrder>1020</listOrder></li><li Class="Bionix.Core.CompProperties_BionixNichromeInfo"/></comps>
+    <ingestible><drugCategory>Medical</drugCategory><maxNumToIngestAtOnce>10</maxNumToIngestAtOnce><outcomeDoers><li Class="Bionix.Core.IngestionOutcomeDoer_BionixNichrome"><kind>Cut</kind></li></outcomeDoers></ingestible>
+  </ThingDef>
+
+  <ThingDef ParentName="DrugPillBase">
+    <defName>BionixNichromeCapsule</defName><label>Nichrome capsule</label>
+    <thingClass>Bionix.Core.Thing_BionixNichromeCapsule</thingClass>
+    <description>Restores 10 Nichrome without changing performance margins.</description>
+    <graphicData><texPath>Bionix/Nichrome/NichromeCapsule</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <statBases><MarketValue>13</MarketValue><Mass>0.02</Mass></statBases>
+    <comps><li Class="CompProperties_Drug"><chemical>BionixNichrome</chemical><addictiveness>0.010</addictiveness><existingAddictionSeverityOffset>0.20</existingAddictionSeverityOffset><needLevelOffset>0.9</needLevelOffset><listOrder>1030</listOrder></li><li Class="Bionix.Core.CompProperties_BionixNichromeInfo"/></comps>
+    <ingestible><drugCategory>Medical</drugCategory><maxNumToIngestAtOnce>10</maxNumToIngestAtOnce><outcomeDoers><li Class="Bionix.Core.IngestionOutcomeDoer_BionixNichrome"><kind>Standard</kind></li></outcomeDoers></ingestible>
+  </ThingDef>
+
+  <ThingDef ParentName="DrugPillBase">
+    <defName>BionixNichromePure</defName><label>pure Nichrome capsule</label>
+    <thingClass>Bionix.Core.Thing_BionixNichromeCapsule</thingClass>
+    <description>Restores 10 Nichrome and raises all BioniXe and module performance by 10% for one day.</description>
+    <graphicData><texPath>Bionix/Nichrome/NichromePure</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <statBases><MarketValue>35</MarketValue><Mass>0.02</Mass></statBases>
+    <comps><li Class="CompProperties_Drug"><chemical>BionixNichrome</chemical><addictiveness>0.010</addictiveness><existingAddictionSeverityOffset>0.20</existingAddictionSeverityOffset><needLevelOffset>0.9</needLevelOffset><listOrder>1040</listOrder></li><li Class="Bionix.Core.CompProperties_BionixNichromeInfo"/></comps>
+    <ingestible><drugCategory>Medical</drugCategory><maxNumToIngestAtOnce>10</maxNumToIngestAtOnce><outcomeDoers><li Class="Bionix.Core.IngestionOutcomeDoer_BionixNichrome"><kind>Pure</kind></li></outcomeDoers></ingestible>
+  </ThingDef>
+
+  <ThingDef ParentName="RockBase">
+    <defName>BionixMineableNichrome</defName><label>compacted Nichrome</label>
+    <description>A vein of pale Nichrome ore.</description>
+    <graphicData><texPath>Things/Building/Linked/RockFlecked_Atlas</texPath><graphicClass>Graphic_Single</graphicClass><shaderType>CutoutComplex</shaderType><color>(175,180,185)</color><colorTwo>(220,225,230)</colorTwo></graphicData>
+    <statBases><MaxHitPoints>2000</MaxHitPoints></statBases>
+    <building><isResourceRock>true</isResourceRock><mineableThing>BionixNichromeRaw</mineableThing><mineableYield>40</mineableYield><mineableScatterCommonality>0.5</mineableScatterCommonality><mineableScatterLumpSizeRange>10~20</mineableScatterLumpSizeRange><veinMineable>true</veinMineable></building>
+  </ThingDef>
+
+  <RecipeDef>
+    <defName>BionixMakeNichromeCut</defName><label>make 5 cut Nichrome capsules</label><jobString>Making 5 cut Nichrome capsules.</jobString>
+    <workAmount>700</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+    <ingredients><li><filter><thingDefs><li>BionixNichromeRaw</li></thingDefs></filter><count>5</count></li><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>5</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>BionixNichromeRaw</li><li>Steel</li></thingDefs></fixedIngredientFilter>
+    <products><BionixNichromeCut>5</BionixNichromeCut></products><uiIconThing>BionixNichromeCut</uiIconThing>
+  </RecipeDef>
+  <RecipeDef>
+    <defName>BionixMakeNichromeCapsule</defName><label>make 5 Nichrome capsules</label><jobString>Making 5 Nichrome capsules.</jobString>
+    <workAmount>600</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+    <ingredients><li><filter><thingDefs><li>BionixNichromeRaw</li></thingDefs></filter><count>10</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>BionixNichromeRaw</li></thingDefs></fixedIngredientFilter>
+    <products><BionixNichromeCapsule>5</BionixNichromeCapsule></products><uiIconThing>BionixNichromeCapsule</uiIconThing>
+  </RecipeDef>
+  <RecipeDef>
+    <defName>BionixMakeNichromePure</defName><label>make 5 pure Nichrome capsules</label><jobString>Making 5 pure Nichrome capsules.</jobString>
+    <workAmount>850</workAmount><workSpeedStat>BionixCraftSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+    <ingredients><li><filter><thingDefs><li>BionixNichromeRefined</li></thingDefs></filter><count>1</count></li><li><filter><thingDefs><li>Plasteel</li></thingDefs></filter><count>5</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>BionixNichromeRefined</li><li>Plasteel</li></thingDefs></fixedIngredientFilter>
+    <products><BionixNichromePure>5</BionixNichromePure></products><uiIconThing>BionixNichromePure</uiIconThing>
+  </RecipeDef>
+
+  <ChemicalDef>
+    <defName>BionixNichrome</defName><label>Nichrome</label>
+    <addictionHediff>BionixNichromeAddiction</addictionHediff>
+    <generateAddictionGenes>false</generateAddictionGenes>
+  </ChemicalDef>
+  <NeedDef ParentName="DrugAddictionNeedBase">
+    <defName>Chemical_BionixNichrome</defName><needClass>Need_Chemical</needClass>
+    <label>Nichrome</label>
+    <description>A dependence on Nichrome causes withdrawal when the pawn goes without it.</description>
+    <listPriority>30</listPriority>
+  </NeedDef>
+  <HediffDef ParentName="AddictionBase">
+    <defName>BionixNichromeAddiction</defName><label>Nichrome dependence</label>
+    <description>The pawn has developed a dependence on Nichrome. Without another dose, withdrawal lowers performance.</description>
+    <hediffClass>Hediff_Addiction</hediffClass><chemicalNeed>Chemical_BionixNichrome</chemicalNeed>
+    <comps><li Class="HediffCompProperties_SeverityPerDay"><severityPerDay>-0.05</severityPerDay><showDaysToRecover>true</showDaysToRecover></li></comps>
+    <stages><li/><li><label>withdrawal</label><capMods><li><capacity>Consciousness</capacity><offset>-0.10</offset></li></capMods></li></stages>
+  </HediffDef>
+</Defs>
